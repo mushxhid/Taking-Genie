@@ -22,7 +22,7 @@ function AssistantPage() {
   const welcomeMessage = {
     id: 1,
     sender: 'genie',
-    reply: { text: 'Assalam o Alaikum ' + getFirstName(user.name) + '! Mic dabayein aur Roman Urdu ya English mein kuch bhi poochein.', cardType: null, cardData: null },
+    reply: { text: 'Hello ' + getFirstName(user.name) + '! Press the mic and ask me anything in English or Roman Urdu.', cardType: null, cardData: null },
   }
   const [messages, setMessages] = useState([welcomeMessage])
   const [isThinking, setIsThinking] = useState(false)

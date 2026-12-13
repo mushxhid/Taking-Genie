@@ -54,10 +54,6 @@ body {
   color: white;
 }
 
-.text-genie {
-  color: var(--genie-accent);
-}
-
 .table > thead th {
   font-size: 0.78rem;
   font-weight: 600;
@@ -79,22 +75,66 @@ body {
   font-size: 1.05rem;
 }
 
+/* Genie bar: same look as the home page bar (white, dark line under it) */
 .genie-header {
   background-color: white;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 3px solid var(--genie-ink);
   padding: 10px 20px;
 }
 
-.brand-mark {
-  width: 30px;
-  height: 30px;
-  border-radius: 4px;
-  display: inline-flex;
+/* Talkly Genie logo (the black sphere) - small, next to the name */
+.genie-icon {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+/* Logged-in user in the top bar: icon + name/role, with a thin line on both sides */
+.header-user {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  color: white;
-  background-color: var(--genie-ink);
+  gap: 8px;
+  padding: 0 16px;
+  border-left: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+}
+
+/* Buttons in the top bars never break their text into two lines */
+.portal-header .btn,
+.genie-header .btn {
+  white-space: nowrap;
+}
+
+/* On the navy Portal bar the lines are light, so they can be seen */
+.header-user.on-dark {
+  border-left-color: rgba(255, 255, 255, 0.3);
+  border-right-color: rgba(255, 255, 255, 0.3);
+}
+
+/* A bigger logo, used on the dark home page bar (white logo there) */
+.genie-icon.large {
+  width: 40px;
+  height: 40px;
+}
+
+/* Home page bar is white with a dark line under it, so the black logo shows clearly */
+.home-header {
+  background-color: white;
+  border-bottom: 3px solid var(--genie-ink);
+  padding: 10px 20px;
+}
+
+/* Logo at the top of each panel on the home page */
+.system-logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+/* Big logo with the name, on the Genie login page */
+.genie-login-logo {
+  width: 96px;
+  height: auto;
 }
 
 .app-shell {
@@ -181,6 +221,9 @@ body {
   border-radius: 4px;
   padding: 18px;
   margin-bottom: 20px;
+  /* If a table is wider than the screen (phones), it scrolls INSIDE the card,
+     so the whole page does not move sideways */
+  overflow-x: auto;
 }
 
 .stat-card {
@@ -229,6 +272,21 @@ body {
   border-radius: 4px;
   padding: 24px;
   height: 100%;
+  /* Column layout, so the button can be pushed to the bottom of the panel */
+  display: flex;
+  flex-direction: column;
+}
+
+/* The description always takes the space of 2 lines,
+   so the bullet lists of both panels start on the same line */
+.system-description {
+  min-height: 3em;
+}
+
+/* The button sits at the bottom, so both panels have their buttons on the same line */
+.system-panel .btn {
+  margin-top: auto;
+  align-self: flex-start;
 }
 
 .system-panel.genie {
@@ -380,7 +438,8 @@ body {
   }
 
   .portal-header,
-  .genie-header {
+  .genie-header,
+  .home-header {
     padding: 8px 12px;
   }
 

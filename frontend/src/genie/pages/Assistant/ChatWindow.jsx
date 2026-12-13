@@ -32,7 +32,7 @@ function ChatWindow(props) {
       {props.isThinking && (
         <div className="text-muted small">
           <span className="spinner-border spinner-border-sm me-2"></span>
-          Genie soch raha hai...
+          Genie is thinking...
         </div>
       )}
     </div>

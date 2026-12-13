@@ -14,7 +14,7 @@ function CalendarExportCard() {
     <div className="content-card">
       <h6 className="fw-bold"><i className="bi bi-calendar-plus me-2"></i>Class Reminders</h6>
       <p className="small text-muted">
-        Apni {slots.length} weekly classes ko phone ya Google Calendar mein add karein. Har class se 15 minute pehle reminder aayega.
+        Add your {slots.length} weekly classes to your phone or Google Calendar. You will get a reminder 15 minutes before every class.
       </p>
       <button className="btn w-100 btn-genie" onClick={function () { downloadCalendarFile(slots) }}>
         <i className="bi bi-download"></i> Download calendar (.ics)

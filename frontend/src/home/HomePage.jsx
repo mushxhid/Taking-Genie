@@ -7,6 +7,8 @@ import HomeHeader from './HomeHeader.jsx'
 import HomeHero from './HomeHero.jsx'
 import SystemCard from './SystemCard.jsx'
 import HomeFooter from './HomeFooter.jsx'
+import collegeLogo from '../assets/college-logo.png'
+import genieIcon from '../assets/genie-icon.png'
 
 const PORTAL_POINTS = [
   'Admin, teacher and student panels',
@@ -32,6 +34,7 @@ function HomePage() {
           <div className="col-md-6">
             <SystemCard
               type="portal"
+              logo={collegeLogo}
               subtitle="Mock university CRM / LMS"
               title="Campus Portal"
               description="The college's own record system. We built it because the real university CRM is not available to us."
@@ -43,6 +46,7 @@ function HomePage() {
           <div className="col-md-6">
             <SystemCard
               type="genie"
+              logo={genieIcon}
               subtitle="Our final year project"
               title="Talkly Genie"
               description="The voice assistant. It has no data of its own; it reads and updates the Campus Portal."

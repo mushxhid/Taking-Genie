@@ -6,7 +6,7 @@
 //          (e.g. call the university's API). Nothing else in Genie changes.
 // CALLED BY: genie/services/replies/*, alertService, QuizGenerator page
 
-import { getStudentById, getClassName } from '../../portal/services/studentService.js'
+import { getStudentById } from '../../portal/services/studentService.js'
 import { getAllTeachers, getTeacherById, findTeacherInText } from '../../portal/services/teacherService.js'
 import { getOfferingsForClass, getOfferingsForTeacher, describeOffering } from '../../portal/services/courseService.js'
 import { getTimetableForClass, getTimetableForTeacher, filterSlotsByDay, TIME_SLOTS } from '../../portal/services/timetableService.js'
@@ -20,11 +20,6 @@ import { getAllNotices } from '../../portal/services/noticeService.js'
 import { publishQuiz, getQuizzesForStudent, getAttempt } from '../../portal/services/quizService.js'
 
 // ---------- People ----------
-export function getStudentProfile(studentId) {
-  const student = getStudentById(studentId)
-  return { ...student, className: getClassName(student.semester, student.section) }
-}
-
 // One teacher's full record (name, office hours, room...).
 export function getTeacherProfile(teacherId) {
   return getTeacherById(teacherId)

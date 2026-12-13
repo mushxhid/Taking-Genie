@@ -15,7 +15,7 @@ import DemoStatusTable from './DemoStatusTable.jsx'
 function HowItWorksPage() {
   return (
     <div>
-      <header className="genie-header"><GenieBrand /></header>
+      <header className="genie-header d-flex align-items-center"><GenieBrand /></header>
       <div className="container py-4">
         <PageHeader title="How Talkly Genie Works" subtitle="Architecture of the project">
           <Link to="/" className="btn btn-sm btn-outline-secondary">Home</Link>

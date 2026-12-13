@@ -49,7 +49,7 @@ function SettingsPage() {
 
         <div className="d-flex gap-2 align-items-center">
           <button className="btn btn-primary" onClick={handleSave}><i className="bi bi-save"></i> Save</button>
-          <button className="btn btn-outline-secondary" onClick={function () { speak('Assalam o Alaikum! Main Talkly Genie hoon.', settings.speechRate) }}>
+          <button className="btn btn-outline-secondary" onClick={function () { speak('Hello! I am Talkly Genie.', settings.speechRate) }}>
             <i className="bi bi-volume-up"></i> Test voice
           </button>
           {savedMessage !== '' && <span className="text-success">{savedMessage}</span>}

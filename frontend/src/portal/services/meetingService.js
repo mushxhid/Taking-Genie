@@ -25,20 +25,6 @@ export function getMeetingsForTeacher(teacherId) {
 }
 
 /**
- * Returns the meetings booked by one student.
- */
-export function getMeetingsForStudent(studentId) {
-  const meetings = readTable('meetings')
-  const result = []
-  for (const meeting of meetings) {
-    if (meeting.studentId === studentId) {
-      result.push(meeting)
-    }
-  }
-  return result
-}
-
-/**
  * Books a new meeting (status starts as "Pending" until the teacher accepts it).
  */
 export function addMeeting(teacherId, studentId, studentName, dateText, startTime, purpose) {

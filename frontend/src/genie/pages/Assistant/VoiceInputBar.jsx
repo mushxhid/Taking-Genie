@@ -45,7 +45,7 @@ function VoiceInputBar(props) {
       <form className="flex-grow-1 d-flex gap-2" onSubmit={handleSubmit}>
         <input
           className="form-control form-control-lg"
-          placeholder={isListening ? 'Sun raha hoon... boliye' : 'Ya yahan likhein, e.g. "Kal meri classes kab hain?"'}
+          placeholder={isListening ? 'Listening... please speak' : 'Or type here, e.g. "When are my classes tomorrow?"'}
           value={typedText}
           onChange={function (e) { setTypedText(e.target.value) }}
         />

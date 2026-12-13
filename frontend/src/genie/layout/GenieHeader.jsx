@@ -20,13 +20,22 @@ function GenieHeader() {
   return (
     <header className="genie-header d-flex justify-content-between align-items-center">
       <GenieBrand />
-      <div className="d-flex align-items-center gap-2">
-        <Link to={'/portal/' + user.role} className="btn btn-sm btn-outline-secondary">Campus Portal</Link>
-        <span className="small ms-2 text-end hide-on-phone">
-          {user.name}
-          <span className="d-block text-muted text-capitalize">{user.role}</span>
-        </span>
-        <button className="btn btn-sm btn-outline-dark ms-2" onClick={handleLogout}>Logout</button>
+      {/* gap-3 keeps clear space between the three parts on the right */}
+      <div className="d-flex align-items-center gap-3">
+        <Link to={'/portal/' + user.role} className="btn btn-sm btn-outline-secondary">
+          <i className="bi bi-building me-1"></i>Campus Portal
+        </Link>
+        {/* User name + role, with a thin line on its left to separate it from the button */}
+        <div className="header-user hide-on-phone">
+          <i className="bi bi-person-circle fs-4 text-secondary"></i>
+          <div className="lh-sm">
+            <div className="small fw-semibold">{user.name}</div>
+            <div className="small text-muted text-capitalize">{user.role}</div>
+          </div>
+        </div>
+        <button className="btn btn-sm btn-outline-dark" onClick={handleLogout}>
+          <i className="bi bi-box-arrow-right me-1"></i>Logout
+        </button>
       </div>
     </header>
   )

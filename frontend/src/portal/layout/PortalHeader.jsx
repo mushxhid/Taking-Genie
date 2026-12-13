@@ -20,15 +20,28 @@ function PortalHeader() {
 
   return (
     <CollegeHeader>
-      <span className="small opacity-75 me-2 hide-on-phone">Session: {CURRENT_SESSION}</span>
-      {user.role !== 'admin' && (
-        <Link to="/genie" className="btn btn-sm btn-outline-light">Talkly Genie</Link>
-      )}
-      <span className="small ms-2 text-end hide-on-phone">
-        {user.name}
-        <span className="d-block opacity-75 text-capitalize">{user.role}</span>
-      </span>
-      <button className="btn btn-sm btn-light ms-2" onClick={handleLogout}>Logout</button>
+      {/* gap-3 keeps clear space between the parts on the right (same as the Genie bar) */}
+      <div className="d-flex align-items-center gap-3">
+        <span className="small opacity-75 hide-on-phone">
+          <i className="bi bi-calendar3 me-1"></i>Session: {CURRENT_SESSION}
+        </span>
+        {user.role !== 'admin' && (
+          <Link to="/genie" className="btn btn-sm btn-outline-light">
+            <i className="bi bi-mic me-1"></i>Talkly Genie
+          </Link>
+        )}
+        {/* User name + role, with thin lines on both sides ("on-dark" = light lines for the navy bar) */}
+        <div className="header-user on-dark hide-on-phone">
+          <i className="bi bi-person-circle fs-4"></i>
+          <div className="lh-sm">
+            <div className="small fw-semibold">{user.name}</div>
+            <div className="small opacity-75 text-capitalize">{user.role}</div>
+          </div>
+        </div>
+        <button className="btn btn-sm btn-light" onClick={handleLogout}>
+          <i className="bi bi-box-arrow-right me-1"></i>Logout
+        </button>
+      </div>
     </CollegeHeader>
   )
 }

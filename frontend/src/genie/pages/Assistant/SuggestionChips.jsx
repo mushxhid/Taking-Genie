@@ -6,28 +6,28 @@
 import { useState } from 'react'
 
 const STUDENT_QUESTIONS = [
-  'Aaj meri classes kab hain?',
-  'Aaj DSA ki lab kis hall mein hai?',
-  'Meri attendance kitni hai?',
-  'Mere marks batao',
-  'Meri CGPA kitni hai?',
-  'Meri kaunsi assignments pending hain?',
-  'Meri assignment submit kar do',
-  'Kal ke liye room book karna hai',
-  'Sir Ali se meeting book kar do',
-  'Meri fee jama hui hai?',
-  'Agar mid exam miss ho jaye to kya hoga?',
-  'Lecture 4 slide 12 par merge sort ke main steps kya hain?',
+  'When are my classes today?',
+  'Where is the DSA lab today?',
+  'What is my attendance?',
+  'Show my marks',
+  'What is my CGPA?',
+  'Which assignments are pending?',
+  'Submit my assignment',
+  'Book a room for tomorrow',
+  'Book a meeting with Sir Ali',
+  'Is my fee paid?',
+  'What happens if I miss the mid exam?',
+  'What are the main steps of merge sort in lecture 4 slide 12?',
 ]
 
 const TEACHER_QUESTIONS = [
-  'Aaj meri classes kab hain?',
-  'Kin students ki attendance kam hai?',
-  'Sorting par quiz banao',
-  'Kal ke liye lab book karni hai',
-  'Meri meetings kitni pending hain?',
-  'Makeup exam ki policy kya hai?',
-  'Taaza notice kya hai?',
+  'When are my classes today?',
+  'Which students have low attendance?',
+  'Make a quiz on sorting',
+  'Book a lab for tomorrow',
+  'How many meetings are pending?',
+  'What is the makeup exam policy?',
+  'What is the latest notice?',
 ]
 
 // How many questions to show before the "More questions" button is pressed.

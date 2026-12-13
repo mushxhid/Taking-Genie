@@ -21,7 +21,12 @@ function PortalLoginPage() {
 
   return (
     <div>
-      <CollegeHeader />
+      {/* Things inside CollegeHeader are shown on the right side of the navy bar */}
+      <CollegeHeader>
+        <Link to="/" className="btn btn-sm btn-outline-light">
+          <i className="bi bi-arrow-left me-1"></i>Back to home
+        </Link>
+      </CollegeHeader>
       <div className="login-page">
         <div className="login-box">
           <div className="text-center mb-3">
@@ -31,9 +36,6 @@ function PortalLoginPage() {
           <h1 className="h5 fw-semibold mb-1">Sign in to Campus Portal</h1>
           <p className="text-muted small mb-4">Use your college email or registration number.</p>
           <LoginForm roles={['admin', 'teacher', 'student']} onLoginSuccess={goToDashboard} buttonClass="btn-primary" />
-          <div className="mt-3 small">
-            <Link to="/">Back to home</Link>
-          </div>
         </div>
       </div>
     </div>

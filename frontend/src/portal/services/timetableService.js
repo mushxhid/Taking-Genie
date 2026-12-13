@@ -99,11 +99,3 @@ export function filterSlotsByDay(slots, dayName) {
   return result
 }
 
-/**
- * Returns all timetable slots (raw) of a given day, for every class.
- * Used to check if a room is free.
- */
-export function getAllSlotsOfDay(dayName) {
-  const allSlots = readTable('timetable')
-  return filterSlotsByDay(allSlots, dayName)
-}

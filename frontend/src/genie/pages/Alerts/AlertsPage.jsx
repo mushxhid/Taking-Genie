@@ -19,7 +19,7 @@ function AlertsPage() {
 
   // Reads a short summary of all alerts aloud.
   function readAlertsAloud() {
-    let text = 'Aap ke liye ' + alerts.length + ' alerts hain. '
+    let text = 'You have ' + alerts.length + ' alerts. '
     for (const alert of alerts) {
       text = text + alert.title + '. '
     }
@@ -35,7 +35,7 @@ function AlertsPage() {
       </PageHeader>
       <div className="row g-3">
         <div className="col-lg-8">
-          {alerts.length === 0 && <div className="content-card"><EmptyState icon="bi-emoji-smile" message="Sab theek hai! Koi alert nahi." /></div>}
+          {alerts.length === 0 && <div className="content-card"><EmptyState icon="bi-emoji-smile" message="All good! You have no alerts." /></div>}
           {alerts.map(function (alert, index) {
             return <AlertItem key={index} alert={alert} />
           })}

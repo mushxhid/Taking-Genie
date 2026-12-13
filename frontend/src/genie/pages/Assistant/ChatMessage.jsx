@@ -30,7 +30,7 @@ function ChatMessage(props) {
           className="btn btn-sm btn-link text-muted p-0 mt-1 text-decoration-none"
           onClick={function () { speak(message.reply.text, getSettings().speechRate) }}
         >
-          <i className="bi bi-volume-up"></i> Suniye
+          <i className="bi bi-volume-up"></i> Listen
         </button>
       </div>
     </div>

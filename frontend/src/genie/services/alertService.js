@@ -23,8 +23,8 @@ function makeTodayClassesAlert(user) {
   const first = todaySlots[0]
   return {
     level: 'info', icon: 'bi-clock',
-    title: 'Aaj ' + todaySlots.length + ' classes hain',
-    message: 'Pehli class ' + first.courseTitle + ' ' + first.startTime + ' baje ' + first.roomName + ' mein hai.',
+    title: 'You have ' + todaySlots.length + ' classes today',
+    message: 'First class: ' + first.courseTitle + ' at ' + first.startTime + ' in ' + first.roomName + '.',
     link: null,
   }
 }
@@ -40,7 +40,7 @@ function getStudentAlerts(user) {
       alerts.push({
         level: 'danger', icon: 'bi-exclamation-triangle',
         title: row.courseTitle + ': attendance ' + row.percentage + '%',
-        message: '75% tak pohanchne ke liye agli ' + row.classesNeeded + ' classes lagataar attend karein, warna final exam nahi de sakenge.',
+        message: 'Attend the next ' + row.classesNeeded + ' classes without a break to reach 75%, or you cannot sit the final exam.',
         link: '/portal/student/attendance',
       })
     }
@@ -51,7 +51,7 @@ function getStudentAlerts(user) {
       alerts.push({
         level: 'warning', icon: 'bi-file-earmark-text',
         title: assignment.courseTitle + ' - ' + assignment.title,
-        message: 'Last date ' + formatDate(assignment.dueDate) + ' hai. Abhi tak submit nahi hui.',
+        message: 'Last date is ' + formatDate(assignment.dueDate) + '. It is not submitted yet.',
         link: '/portal/student/assignments',
       })
     }
@@ -61,8 +61,8 @@ function getStudentAlerts(user) {
   if (fee !== null && fee.status === 'Unpaid') {
     alerts.push({
       level: 'danger', icon: 'bi-cash-stack',
-      title: 'Fee jama nahi hui',
-      message: 'Late fee Rs. ' + fee.lateFee.toLocaleString() + ' ho chuki hai. Fee ke baghair admit card nahi milega.',
+      title: 'Fee not paid',
+      message: 'Late fee is now Rs. ' + fee.lateFee.toLocaleString() + '. You will not get your admit card without paying the fee.',
       link: '/portal/student/fees',
     })
   }
@@ -71,8 +71,8 @@ function getStudentAlerts(user) {
     if (!quiz.attempted) {
       alerts.push({
         level: 'info', icon: 'bi-patch-question',
-        title: 'Naya quiz: ' + quiz.title,
-        message: quiz.courseTitle + ' ka quiz portal par available hai.',
+        title: 'New quiz: ' + quiz.title,
+        message: 'A quiz for ' + quiz.courseTitle + ' is available on the portal.',
         link: '/portal/student/quizzes/' + quiz.id,
       })
     }
@@ -87,8 +87,8 @@ function getTeacherAlerts(user) {
   if (lowRows.length > 0) {
     alerts.push({
       level: 'warning', icon: 'bi-people',
-      title: lowRows.length + ' students ki attendance 75% se kam hai',
-      message: 'In students ko warning dein ya counselling ke liye bulayein.',
+      title: lowRows.length + ' students are below 75% attendance',
+      message: 'Warn these students or call them for counselling.',
       link: '/portal/teacher',
     })
   }
@@ -102,7 +102,7 @@ function getTeacherAlerts(user) {
     alerts.push({
       level: 'warning', icon: 'bi-calendar-event',
       title: pending + ' meeting requests pending',
-      message: 'Students ne aap ki office hours mein meeting maangi hai.',
+      message: 'Students have asked for meetings in your office hours.',
       link: '/portal/teacher/meetings',
     })
   }

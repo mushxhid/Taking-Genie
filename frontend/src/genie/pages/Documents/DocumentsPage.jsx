@@ -19,7 +19,7 @@ function DocumentsPage() {
       <PageHeader icon="bi-file-earmark-pdf" title="Documents (RAG)" subtitle="Genie answers policy and course questions ONLY from these documents" />
       <div className="alert alert-light border small">
         <i className="bi bi-lightbulb text-warning"></i> Try asking on the Assistant page:
-        <i> "Lecture 4 slide 12 par merge sort ke main steps kya hain?"</i> or <i>"Library se kitni books le sakte hain?"</i>
+        <i> "What are the main steps of merge sort in lecture 4 slide 12?"</i> or <i>"How many books can I borrow from the library?"</i>
       </div>
       <div className="row g-3">
         <div className="col-lg-4"><UploadDocumentForm onUploaded={function () { setDocuments(getDocuments()) }} /></div>
