@@ -408,3 +408,27 @@ body {
     font-size: 20px;
   }
 }
+
+/* ---------- College logo (Portal only) ---------- */
+/* The logo has a white background, so it sits in a white circle on the navy bar. */
+.college-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: white;
+  padding: 2px;
+  object-fit: contain;
+}
+
+.login-logo {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+}
+
+@media (max-width: 767px) {
+  .college-logo {
+    width: 36px;
+    height: 36px;
+  }
+}

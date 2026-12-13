@@ -1,9 +1,9 @@
 // FILE: src/home/HomePage.jsx
 // PURPOSE: The first page ("/"). It shows the two systems of our project:
 //          the Campus Portal (mock CRM) and Talkly Genie (the voice assistant).
-// SECTIONS: CollegeHeader, HomeHero (intro) + two SystemCards + HomeFooter
+// SECTIONS: HomeHeader, HomeHero (intro) + two SystemCards + HomeFooter
 
-import CollegeHeader from '../shared/components/CollegeHeader.jsx'
+import HomeHeader from './HomeHeader.jsx'
 import HomeHero from './HomeHero.jsx'
 import SystemCard from './SystemCard.jsx'
 import HomeFooter from './HomeFooter.jsx'
@@ -25,7 +25,7 @@ const GENIE_POINTS = [
 function HomePage() {
   return (
     <div>
-      <CollegeHeader />
+      <HomeHeader />
       <HomeHero />
       <div className="container my-4">
         <div className="row g-4">

@@ -1,9 +1,11 @@
 // FILE: src/shared/collegeInfo.js
-// PURPOSE: The name of our (sample) college and the current session, written in ONE place.
-//          Change it here and every header and login page changes with it.
-// USED IN: headers, login pages, home page
+// PURPOSE: The name of our college and the current session, written in ONE place.
+//          Change it here and every Portal header and the Portal login page change with it.
+//          The college logo is the file src/assets/college-logo.png.
+// USED IN: Portal header + login page, home page, shared/utils/dateUtils.js
 
-export const COLLEGE_NAME = 'City College of Information Technology'
+// Shown only in the Portal (the college's own system), not in Talkly Genie.
+export const COLLEGE_NAME = 'FG Allama Iqbal Degree College'
 export const SYSTEM_NAME = 'Campus Management System'
 export const CURRENT_SESSION = 'Fall 2026'
 export const PROGRAM_NAME = 'BS Information Technology'

@@ -1,11 +1,11 @@
 // FILE: src/portal/layout/PortalHeader.jsx
-// PURPOSE: Top bar of the Portal: college name (left); session, Genie link, user and logout (right).
+// PURPOSE: Top bar of the Portal: college logo and name (left); session, Genie link, user and logout (right).
 // USED IN: PortalLayout.jsx
 
 import { useNavigate, Link } from 'react-router-dom'
 import { getCurrentUser, logout } from '../../shared/services/authService.js'
 import { CURRENT_SESSION } from '../../shared/collegeInfo.js'
-import CollegeHeader from '../../shared/components/CollegeHeader.jsx'
+import CollegeHeader from '../components/CollegeHeader.jsx'
 
 // Section component: React calls this function and shows the JSX (HTML-like code) it returns.
 function PortalHeader() {
