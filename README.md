@@ -29,6 +29,17 @@ To use the real date, write `''` for `DEMO_TODAY` in `frontend/src/shared/colleg
 
 To make fresh sample data, run `python tools/generate_sample_data.py`, then press **Reset Demo Data** in the app.
 
+## Putting it online (Vercel)
+
+1. Import the GitHub repo on vercel.com.
+2. Set **Root Directory** to `frontend`. Vercel then finds Vite by itself
+   (build command `npm run build`, output folder `dist`). No environment variables are needed.
+3. `frontend/vercel.json` sends every address (e.g. `/portal/login`) to `index.html`,
+   so React Router can show the right page. Without it, refreshing a page gives a 404 error.
+
+The sample data and changes are saved in each visitor's own browser, so every visitor sees the
+same fresh demo data. The microphone works online because Vercel uses https.
+
 ## Demo accounts
 
 | Role | Login | Password |
