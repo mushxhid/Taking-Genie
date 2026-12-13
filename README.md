@@ -17,7 +17,7 @@ The file does everything by itself:
 The first run needs internet and takes 1-2 minutes. Keep the black window open while using the app;
 press `Ctrl + C` to stop it. Use Chrome or Edge, because the microphone works best there.
 
-**Manual way** (if you prefer typing the commands):
+**Manual way** (if you prefer typing the commands)
 ```
 cd frontend
 npm install
