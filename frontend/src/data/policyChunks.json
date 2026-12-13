@@ -1,0 +1,324 @@
+[
+ {
+  "id": "C01",
+  "documentId": "D1",
+  "page": 3,
+  "title": "Attendance Requirement",
+  "text": "A student must attend at least 75% of the lectures in every course. A student with less than 75% attendance is marked SA (Short Attendance) and is not allowed to sit in the final term exam of that course.",
+  "keywords": [
+   "attendance",
+   "75",
+   "short attendance",
+   "haazri",
+   "hazri",
+   "allowed",
+   "final exam",
+   "sa"
+  ]
+ },
+ {
+  "id": "C02",
+  "documentId": "D1",
+  "page": 4,
+  "title": "Leave Application",
+  "text": "A student who misses classes due to illness must submit a leave application with a medical certificate to the class in-charge within 3 working days. Approved medical leave is counted for attendance up to a maximum of 10% of lectures.",
+  "keywords": [
+   "leave",
+   "medical",
+   "sick",
+   "bimar",
+   "application",
+   "chutti",
+   "certificate"
+  ]
+ },
+ {
+  "id": "C03",
+  "documentId": "D1",
+  "page": 6,
+  "title": "Grading Scale",
+  "text": "Grades are awarded as: 85 and above A (4.00), 80-84 A- (3.66), 75-79 B+ (3.33), 71-74 B (3.00), 68-70 B- (2.66), 64-67 C+ (2.33), 61-63 C (2.00), 58-60 C- (1.66), 54-57 D+ (1.33), 50-53 D (1.00) and below 50 F (0.00).",
+  "keywords": [
+   "grade",
+   "grading",
+   "scale",
+   "grade points",
+   "a grade",
+   "percentage"
+  ]
+ },
+ {
+  "id": "C04",
+  "documentId": "D1",
+  "page": 7,
+  "title": "Marks Distribution",
+  "text": "Every theory course is marked out of 100: Sessional work 20 marks (quizzes and assignments), Mid Term exam 30 marks and Final Term exam 50 marks.",
+  "keywords": [
+   "distribution",
+   "weightage",
+   "sessional",
+   "kitne marks",
+   "out of",
+   "breakdown"
+  ]
+ },
+ {
+  "id": "C05",
+  "documentId": "D1",
+  "page": 8,
+  "title": "Passing Criteria and Probation",
+  "text": "Minimum passing marks in a course are 50. A student whose CGPA falls below 2.00 is placed on probation for one semester. A student who remains below 2.00 after the probation semester is dropped from the program.",
+  "keywords": [
+   "pass",
+   "passing",
+   "fail",
+   "probation",
+   "drop",
+   "minimum"
+  ]
+ },
+ {
+  "id": "C06",
+  "documentId": "D1",
+  "page": 9,
+  "title": "Course Repeat and Grade Improvement",
+  "text": "A student who fails a course must repeat it when it is offered again. A student may improve a grade of C or below once by repeating the course; the better grade is counted in CGPA.",
+  "keywords": [
+   "repeat",
+   "improve",
+   "improvement",
+   "dobara",
+   "re-take",
+   "retake"
+  ]
+ },
+ {
+  "id": "C07",
+  "documentId": "D1",
+  "page": 11,
+  "title": "Course Withdrawal",
+  "text": "A student may withdraw from a course before the end of the 10th week of the semester by submitting a withdrawal form to the department. A W grade is shown on the transcript and it is not counted in GPA.",
+  "keywords": [
+   "withdraw",
+   "withdrawal",
+   "drop course",
+   "chorna"
+  ]
+ },
+ {
+  "id": "C08",
+  "documentId": "D1",
+  "page": 12,
+  "title": "Semester Freeze",
+  "text": "A student may freeze a semester for a valid reason (illness, family emergency) by applying to the Principal before the mid term exam. A maximum of two semesters can be frozen during the whole degree.",
+  "keywords": [
+   "freeze",
+   "break",
+   "gap",
+   "semester off"
+  ]
+ },
+ {
+  "id": "C09",
+  "documentId": "D1",
+  "page": 15,
+  "title": "Dress Code",
+  "text": "Students must wear decent and simple dress in the college. College ID card must be displayed at all times inside the campus.",
+  "keywords": [
+   "dress",
+   "uniform",
+   "kapray",
+   "id card"
+  ]
+ },
+ {
+  "id": "C10",
+  "documentId": "D1",
+  "page": 17,
+  "title": "Plagiarism Policy",
+  "text": "Copying an assignment from another student or from the internet is plagiarism. On the first offence the student gets zero marks in that assignment. A repeated offence is sent to the discipline committee.",
+  "keywords": [
+   "plagiarism",
+   "copy",
+   "cheating",
+   "nakal",
+   "copied"
+  ]
+ },
+ {
+  "id": "C11",
+  "documentId": "D1",
+  "page": 18,
+  "title": "Use of Mobile Phones",
+  "text": "Mobile phones must be on silent mode during classes. Mobile phones are not allowed inside the examination hall.",
+  "keywords": [
+   "mobile",
+   "phone",
+   "silent"
+  ]
+ },
+ {
+  "id": "C12",
+  "documentId": "D2",
+  "page": 2,
+  "title": "Mid and Final Term Exams",
+  "text": "Mid term exams are held in the 8th week and final term exams after the 16th week of the semester. The date sheet is published on the portal at least one week before the exams.",
+  "keywords": [
+   "date sheet",
+   "datesheet",
+   "exam schedule",
+   "exams kab",
+   "paper kab",
+   "final exam kab"
+  ]
+ },
+ {
+  "id": "C13",
+  "documentId": "D2",
+  "page": 4,
+  "title": "Makeup (Special) Exam",
+  "text": "A student who misses a mid term exam for a genuine reason may apply for a makeup exam within 3 working days with a fee of Rs. 1,000. No makeup exam is held for final exams except a medical emergency approved by the Principal.",
+  "keywords": [
+   "makeup",
+   "make up",
+   "missed",
+   "miss",
+   "special exam",
+   "reh gaya",
+   "rehgaya"
+  ]
+ },
+ {
+  "id": "C14",
+  "documentId": "D2",
+  "page": 6,
+  "title": "Examination Hall Rules",
+  "text": "Students must bring their admit card and college ID card. Entry is not allowed 15 minutes after the paper starts. Use of unfair means results in cancellation of the paper.",
+  "keywords": [
+   "admit card",
+   "exam hall",
+   "late entry",
+   "unfair means",
+   "roll number slip"
+  ]
+ },
+ {
+  "id": "C15",
+  "documentId": "D2",
+  "page": 8,
+  "title": "Rechecking of Papers",
+  "text": "A student can apply for rechecking of a final exam paper within 7 days of the result with a fee of Rs. 500 per paper. Only the totalling of marks is checked.",
+  "keywords": [
+   "recheck",
+   "rechecking",
+   "re-check",
+   "result galat"
+  ]
+ },
+ {
+  "id": "C16",
+  "documentId": "D3",
+  "page": 2,
+  "title": "Fee Deadline and Late Fee",
+  "text": "Semester fee must be paid before the due date printed on the voucher. A late fee of Rs. 50 per day is charged after the due date. Students with unpaid fee are not issued admit cards.",
+  "keywords": [
+   "late fee",
+   "fine",
+   "fee deadline",
+   "due date",
+   "fee policy"
+  ]
+ },
+ {
+  "id": "C17",
+  "documentId": "D3",
+  "page": 3,
+  "title": "Fee Installments",
+  "text": "Fee can be paid in two installments with the approval of the accounts office. The first installment must be at least 50% of the total fee.",
+  "keywords": [
+   "installment",
+   "installments",
+   "qist",
+   "aqsaat"
+  ]
+ },
+ {
+  "id": "C18",
+  "documentId": "D3",
+  "page": 5,
+  "title": "Scholarships",
+  "text": "Merit scholarships are given to the top 3 students of each class with CGPA 3.50 or above. Need-based scholarship forms are available at the accounts office in the first month of every semester.",
+  "keywords": [
+   "scholarship",
+   "merit",
+   "need based",
+   "financial aid"
+  ]
+ },
+ {
+  "id": "C19",
+  "documentId": "D4",
+  "page": 1,
+  "title": "Library Borrowing Rules",
+  "text": "Students can borrow up to 2 books for 14 days. A fine of Rs. 10 per day is charged for late return. The library is open from 8:00 AM to 4:00 PM, Monday to Friday.",
+  "keywords": [
+   "library",
+   "book",
+   "books",
+   "borrow",
+   "kitaab",
+   "library timing"
+  ]
+ },
+ {
+  "id": "C20",
+  "documentId": "D5",
+  "page": 1,
+  "title": "DSA Course Outline",
+  "text": "IT-201 Data Structures & Algorithms covers arrays, linked lists, stacks, queues, recursion, sorting (bubble, insertion, selection, merge, quick), searching, trees, binary search trees, heaps and graphs.",
+  "keywords": [
+   "outline",
+   "syllabus",
+   "course content",
+   "topics"
+  ]
+ },
+ {
+  "id": "C21",
+  "documentId": "D6",
+  "page": 12,
+  "title": "Merge Sort - Main Steps (Slide 12)",
+  "text": "Merge Sort works in three main steps: (1) divide the array into two halves, (2) sort each half using recursion, (3) merge the two sorted halves into one sorted array. Its time complexity is O(n log n).",
+  "keywords": [
+   "merge sort",
+   "merge",
+   "slide 12",
+   "lecture 4"
+  ]
+ },
+ {
+  "id": "C22",
+  "documentId": "D6",
+  "page": 7,
+  "title": "Bubble Sort (Slide 7)",
+  "text": "Bubble Sort repeatedly compares two neighbouring elements and swaps them if they are in the wrong order. Its worst case time complexity is O(n^2).",
+  "keywords": [
+   "bubble sort",
+   "bubble",
+   "slide 7"
+  ]
+ },
+ {
+  "id": "C23",
+  "documentId": "D7",
+  "page": 1,
+  "title": "Database Past Paper - Question 1",
+  "text": "Question 1 of the Fall 2025 Database Systems paper: Define normalization. Explain 1NF, 2NF and 3NF with one example each. (10 marks)",
+  "keywords": [
+   "past paper",
+   "normalization",
+   "paper",
+   "pichla paper"
+  ]
+ }
+]

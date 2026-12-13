@@ -1,0 +1,7202 @@
+[
+ {
+  "studentId": "S001",
+  "offeringId": "OF01",
+  "quiz1": 4.0,
+  "quiz2": 4.2,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S001",
+  "offeringId": "OF02",
+  "quiz1": 5.0,
+  "quiz2": 3.7,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S001",
+  "offeringId": "OF03",
+  "quiz1": 4.1,
+  "quiz2": 4.2,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S001",
+  "offeringId": "OF04",
+  "quiz1": 4.8,
+  "quiz2": 4.9,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S001",
+  "offeringId": "OF05",
+  "quiz1": 4.8,
+  "quiz2": 4.2,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S001",
+  "offeringId": "OF06",
+  "quiz1": 2.6,
+  "quiz2": 5,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S002",
+  "offeringId": "OF01",
+  "quiz1": 4.1,
+  "quiz2": 3.6,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S002",
+  "offeringId": "OF02",
+  "quiz1": 5,
+  "quiz2": 4.8,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S002",
+  "offeringId": "OF03",
+  "quiz1": 2.8,
+  "quiz2": 4.6,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S002",
+  "offeringId": "OF04",
+  "quiz1": 3.6,
+  "quiz2": 3.2,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S002",
+  "offeringId": "OF05",
+  "quiz1": 3.7,
+  "quiz2": 3.8,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S002",
+  "offeringId": "OF06",
+  "quiz1": 4.2,
+  "quiz2": 3.7,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S003",
+  "offeringId": "OF01",
+  "quiz1": 3.6,
+  "quiz2": 4.3,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S003",
+  "offeringId": "OF02",
+  "quiz1": 4.6,
+  "quiz2": 4.0,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S003",
+  "offeringId": "OF03",
+  "quiz1": 4.5,
+  "quiz2": 4.8,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S003",
+  "offeringId": "OF04",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S003",
+  "offeringId": "OF05",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S003",
+  "offeringId": "OF06",
+  "quiz1": 4.3,
+  "quiz2": 4.6,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S004",
+  "offeringId": "OF01",
+  "quiz1": 3.7,
+  "quiz2": 4.8,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S004",
+  "offeringId": "OF02",
+  "quiz1": 3.3,
+  "quiz2": 3.3,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S004",
+  "offeringId": "OF03",
+  "quiz1": 3.4,
+  "quiz2": 2.8,
+  "assignment1": 5.0,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S004",
+  "offeringId": "OF04",
+  "quiz1": 3.9,
+  "quiz2": 3.7,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S004",
+  "offeringId": "OF05",
+  "quiz1": 4.5,
+  "quiz2": 3.2,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S004",
+  "offeringId": "OF06",
+  "quiz1": 3.9,
+  "quiz2": 3.8,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S005",
+  "offeringId": "OF01",
+  "quiz1": 3.7,
+  "quiz2": 3.7,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S005",
+  "offeringId": "OF02",
+  "quiz1": 3.5,
+  "quiz2": 5,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S005",
+  "offeringId": "OF03",
+  "quiz1": 3.4,
+  "quiz2": 4.5,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S005",
+  "offeringId": "OF04",
+  "quiz1": 4.6,
+  "quiz2": 5,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S005",
+  "offeringId": "OF05",
+  "quiz1": 2.0,
+  "quiz2": 4.4,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S005",
+  "offeringId": "OF06",
+  "quiz1": 4.1,
+  "quiz2": 4.2,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S006",
+  "offeringId": "OF01",
+  "quiz1": 5,
+  "quiz2": 3.5,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S006",
+  "offeringId": "OF02",
+  "quiz1": 4.3,
+  "quiz2": 4.4,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S006",
+  "offeringId": "OF03",
+  "quiz1": 5,
+  "quiz2": 3.8,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S006",
+  "offeringId": "OF04",
+  "quiz1": 4.2,
+  "quiz2": 4.8,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S006",
+  "offeringId": "OF05",
+  "quiz1": 3.7,
+  "quiz2": 4.8,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S006",
+  "offeringId": "OF06",
+  "quiz1": 3.7,
+  "quiz2": 3.1,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S007",
+  "offeringId": "OF01",
+  "quiz1": 3.5,
+  "quiz2": 1.9,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S007",
+  "offeringId": "OF02",
+  "quiz1": 2.7,
+  "quiz2": 2.4,
+  "assignment1": 2.4,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S007",
+  "offeringId": "OF03",
+  "quiz1": 3.6,
+  "quiz2": 2.7,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 10,
+  "final": null
+ },
+ {
+  "studentId": "S007",
+  "offeringId": "OF04",
+  "quiz1": 3.3,
+  "quiz2": 2.6,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S007",
+  "offeringId": "OF05",
+  "quiz1": 3.0,
+  "quiz2": 3.0,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S007",
+  "offeringId": "OF06",
+  "quiz1": 2.3,
+  "quiz2": 2.1,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S008",
+  "offeringId": "OF01",
+  "quiz1": 2.4,
+  "quiz2": 2.4,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S008",
+  "offeringId": "OF02",
+  "quiz1": 2.6,
+  "quiz2": 3.4,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S008",
+  "offeringId": "OF03",
+  "quiz1": 3.5,
+  "quiz2": 4.1,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S008",
+  "offeringId": "OF04",
+  "quiz1": 3.5,
+  "quiz2": 2.7,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S008",
+  "offeringId": "OF05",
+  "quiz1": 3.0,
+  "quiz2": 3.0,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S008",
+  "offeringId": "OF06",
+  "quiz1": 2.2,
+  "quiz2": 2.7,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S009",
+  "offeringId": "OF01",
+  "quiz1": 3.7,
+  "quiz2": 2.5,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S009",
+  "offeringId": "OF02",
+  "quiz1": 4.0,
+  "quiz2": 3.7,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S009",
+  "offeringId": "OF03",
+  "quiz1": 4.3,
+  "quiz2": 3.7,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S009",
+  "offeringId": "OF04",
+  "quiz1": 3.6,
+  "quiz2": 4.4,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S009",
+  "offeringId": "OF05",
+  "quiz1": 5,
+  "quiz2": 3.2,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S009",
+  "offeringId": "OF06",
+  "quiz1": 2.5,
+  "quiz2": 4.3,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S010",
+  "offeringId": "OF01",
+  "quiz1": 2.6,
+  "quiz2": 3.0,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S010",
+  "offeringId": "OF02",
+  "quiz1": 2.9,
+  "quiz2": 4.0,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S010",
+  "offeringId": "OF03",
+  "quiz1": 3.0,
+  "quiz2": 3.9,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S010",
+  "offeringId": "OF04",
+  "quiz1": 3.6,
+  "quiz2": 3.0,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S010",
+  "offeringId": "OF05",
+  "quiz1": 4.0,
+  "quiz2": 3.5,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S010",
+  "offeringId": "OF06",
+  "quiz1": 0.9,
+  "quiz2": 1.8,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S011",
+  "offeringId": "OF01",
+  "quiz1": 4.0,
+  "quiz2": 4.5,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S011",
+  "offeringId": "OF02",
+  "quiz1": 1.7,
+  "quiz2": 3.8,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S011",
+  "offeringId": "OF03",
+  "quiz1": 3.8,
+  "quiz2": 4.6,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S011",
+  "offeringId": "OF04",
+  "quiz1": 4.5,
+  "quiz2": 2.3,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S011",
+  "offeringId": "OF05",
+  "quiz1": 5.0,
+  "quiz2": 4.1,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S011",
+  "offeringId": "OF06",
+  "quiz1": 3.6,
+  "quiz2": 3.4,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S012",
+  "offeringId": "OF01",
+  "quiz1": 4.8,
+  "quiz2": 3.1,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S012",
+  "offeringId": "OF02",
+  "quiz1": 3.3,
+  "quiz2": 3.9,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S012",
+  "offeringId": "OF03",
+  "quiz1": 3.7,
+  "quiz2": 4.2,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S012",
+  "offeringId": "OF04",
+  "quiz1": 4.1,
+  "quiz2": 4.0,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S012",
+  "offeringId": "OF05",
+  "quiz1": 3.3,
+  "quiz2": 4.4,
+  "assignment1": 2.6,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S012",
+  "offeringId": "OF06",
+  "quiz1": 3.7,
+  "quiz2": 4.1,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S013",
+  "offeringId": "OF01",
+  "quiz1": 2.9,
+  "quiz2": 4.2,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S013",
+  "offeringId": "OF02",
+  "quiz1": 3.7,
+  "quiz2": 4.3,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S013",
+  "offeringId": "OF03",
+  "quiz1": 4.8,
+  "quiz2": 4.8,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S013",
+  "offeringId": "OF04",
+  "quiz1": 4.8,
+  "quiz2": 3.2,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S013",
+  "offeringId": "OF05",
+  "quiz1": 5,
+  "quiz2": 4.1,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S013",
+  "offeringId": "OF06",
+  "quiz1": 4.8,
+  "quiz2": 3.6,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S014",
+  "offeringId": "OF01",
+  "quiz1": 2.2,
+  "quiz2": 2.3,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S014",
+  "offeringId": "OF02",
+  "quiz1": 1.4,
+  "quiz2": 2.3,
+  "assignment1": 1.8,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S014",
+  "offeringId": "OF03",
+  "quiz1": 2.4,
+  "quiz2": 2.8,
+  "assignment1": 2.4,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S014",
+  "offeringId": "OF04",
+  "quiz1": 2.8,
+  "quiz2": 2.4,
+  "assignment1": 1.9,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S014",
+  "offeringId": "OF05",
+  "quiz1": 2.7,
+  "quiz2": 3.3,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 11,
+  "final": null
+ },
+ {
+  "studentId": "S014",
+  "offeringId": "OF06",
+  "quiz1": 2.7,
+  "quiz2": 3.1,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S015",
+  "offeringId": "OF01",
+  "quiz1": 2.4,
+  "quiz2": 4.6,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S015",
+  "offeringId": "OF02",
+  "quiz1": 3.6,
+  "quiz2": 3.2,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S015",
+  "offeringId": "OF03",
+  "quiz1": 3.2,
+  "quiz2": 4.3,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S015",
+  "offeringId": "OF04",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S015",
+  "offeringId": "OF05",
+  "quiz1": 3.7,
+  "quiz2": 3.7,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S015",
+  "offeringId": "OF06",
+  "quiz1": 3.9,
+  "quiz2": 2.8,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S016",
+  "offeringId": "OF01",
+  "quiz1": 2.0,
+  "quiz2": 3.6,
+  "assignment1": 2.8,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S016",
+  "offeringId": "OF02",
+  "quiz1": 2.6,
+  "quiz2": 4.4,
+  "assignment1": 2.8,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S016",
+  "offeringId": "OF03",
+  "quiz1": 2.8,
+  "quiz2": 2.6,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S016",
+  "offeringId": "OF04",
+  "quiz1": 3.9,
+  "quiz2": 3.4,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S016",
+  "offeringId": "OF05",
+  "quiz1": 3.7,
+  "quiz2": 4.1,
+  "assignment1": 2.3,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S016",
+  "offeringId": "OF06",
+  "quiz1": 4.0,
+  "quiz2": 2.5,
+  "assignment1": 2.6,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S017",
+  "offeringId": "OF01",
+  "quiz1": 1.7,
+  "quiz2": 3.2,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S017",
+  "offeringId": "OF02",
+  "quiz1": 3.3,
+  "quiz2": 3.6,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S017",
+  "offeringId": "OF03",
+  "quiz1": 2.4,
+  "quiz2": 4.6,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S017",
+  "offeringId": "OF04",
+  "quiz1": 3.2,
+  "quiz2": 3.1,
+  "assignment1": 5.0,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S017",
+  "offeringId": "OF05",
+  "quiz1": 3.6,
+  "quiz2": 2.5,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S017",
+  "offeringId": "OF06",
+  "quiz1": 3.7,
+  "quiz2": 2.4,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S018",
+  "offeringId": "OF01",
+  "quiz1": 4.2,
+  "quiz2": 2.8,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S018",
+  "offeringId": "OF02",
+  "quiz1": 4.3,
+  "quiz2": 3.6,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S018",
+  "offeringId": "OF03",
+  "quiz1": 3.9,
+  "quiz2": 2.5,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S018",
+  "offeringId": "OF04",
+  "quiz1": 2.7,
+  "quiz2": 4.7,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S018",
+  "offeringId": "OF05",
+  "quiz1": 3.1,
+  "quiz2": 4.0,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S018",
+  "offeringId": "OF06",
+  "quiz1": 4.2,
+  "quiz2": 2.1,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S019",
+  "offeringId": "OF01",
+  "quiz1": 3.5,
+  "quiz2": 3.9,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S019",
+  "offeringId": "OF02",
+  "quiz1": 3.2,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S019",
+  "offeringId": "OF03",
+  "quiz1": 2.8,
+  "quiz2": 4.9,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S019",
+  "offeringId": "OF04",
+  "quiz1": 3.5,
+  "quiz2": 4.0,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S019",
+  "offeringId": "OF05",
+  "quiz1": 2.8,
+  "quiz2": 3.0,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S019",
+  "offeringId": "OF06",
+  "quiz1": 3.2,
+  "quiz2": 4.0,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S020",
+  "offeringId": "OF01",
+  "quiz1": 2.9,
+  "quiz2": 3.8,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S020",
+  "offeringId": "OF02",
+  "quiz1": 3.2,
+  "quiz2": 3.2,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S020",
+  "offeringId": "OF03",
+  "quiz1": 5.0,
+  "quiz2": 4.6,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S020",
+  "offeringId": "OF04",
+  "quiz1": 3.3,
+  "quiz2": 3.6,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S020",
+  "offeringId": "OF05",
+  "quiz1": 2.9,
+  "quiz2": 4.1,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S020",
+  "offeringId": "OF06",
+  "quiz1": 3.6,
+  "quiz2": 2.4,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S021",
+  "offeringId": "OF01",
+  "quiz1": 2.8,
+  "quiz2": 4.4,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S021",
+  "offeringId": "OF02",
+  "quiz1": 4.4,
+  "quiz2": 4.4,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S021",
+  "offeringId": "OF03",
+  "quiz1": 3.1,
+  "quiz2": 4.0,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S021",
+  "offeringId": "OF04",
+  "quiz1": 3.9,
+  "quiz2": 3.3,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S021",
+  "offeringId": "OF05",
+  "quiz1": 3.6,
+  "quiz2": 4.3,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S021",
+  "offeringId": "OF06",
+  "quiz1": 3.5,
+  "quiz2": 3.5,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S022",
+  "offeringId": "OF01",
+  "quiz1": 5,
+  "quiz2": 4.3,
+  "assignment1": 5.0,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S022",
+  "offeringId": "OF02",
+  "quiz1": 4.9,
+  "quiz2": 2.7,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S022",
+  "offeringId": "OF03",
+  "quiz1": 3.9,
+  "quiz2": 2.7,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S022",
+  "offeringId": "OF04",
+  "quiz1": 3.8,
+  "quiz2": 5,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S022",
+  "offeringId": "OF05",
+  "quiz1": 3.5,
+  "quiz2": 3.6,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S022",
+  "offeringId": "OF06",
+  "quiz1": 3.8,
+  "quiz2": 2.7,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S023",
+  "offeringId": "OF01",
+  "quiz1": 2.2,
+  "quiz2": 2.8,
+  "assignment1": 2.6,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S023",
+  "offeringId": "OF02",
+  "quiz1": 1.6,
+  "quiz2": 3.4,
+  "assignment1": 2.8,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S023",
+  "offeringId": "OF03",
+  "quiz1": 2.7,
+  "quiz2": 2.5,
+  "assignment1": 2.4,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S023",
+  "offeringId": "OF04",
+  "quiz1": 1.5,
+  "quiz2": 3.1,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S023",
+  "offeringId": "OF05",
+  "quiz1": 2.2,
+  "quiz2": 2.2,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S023",
+  "offeringId": "OF06",
+  "quiz1": 2.0,
+  "quiz2": 2.3,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S024",
+  "offeringId": "OF01",
+  "quiz1": 3.3,
+  "quiz2": 4.5,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S024",
+  "offeringId": "OF02",
+  "quiz1": 2.9,
+  "quiz2": 2.6,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S024",
+  "offeringId": "OF03",
+  "quiz1": 2.8,
+  "quiz2": 4.0,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S024",
+  "offeringId": "OF04",
+  "quiz1": 3.3,
+  "quiz2": 3.4,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S024",
+  "offeringId": "OF05",
+  "quiz1": 2.6,
+  "quiz2": 4.7,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S024",
+  "offeringId": "OF06",
+  "quiz1": 2.1,
+  "quiz2": 3.5,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S025",
+  "offeringId": "OF01",
+  "quiz1": 2.3,
+  "quiz2": 2.5,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S025",
+  "offeringId": "OF02",
+  "quiz1": 3.1,
+  "quiz2": 2.9,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S025",
+  "offeringId": "OF03",
+  "quiz1": 1.8,
+  "quiz2": 1.0,
+  "assignment1": 2.4,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S025",
+  "offeringId": "OF04",
+  "quiz1": 3.4,
+  "quiz2": 3.3,
+  "assignment1": 2.8,
+  "assignment2": null,
+  "mid": 11,
+  "final": null
+ },
+ {
+  "studentId": "S025",
+  "offeringId": "OF05",
+  "quiz1": 2.5,
+  "quiz2": 2.7,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S025",
+  "offeringId": "OF06",
+  "quiz1": 3.6,
+  "quiz2": 1.5,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S026",
+  "offeringId": "OF01",
+  "quiz1": 2.5,
+  "quiz2": 3.3,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S026",
+  "offeringId": "OF02",
+  "quiz1": 3.9,
+  "quiz2": 4.6,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S026",
+  "offeringId": "OF03",
+  "quiz1": 3.2,
+  "quiz2": 3.4,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S026",
+  "offeringId": "OF04",
+  "quiz1": 4.8,
+  "quiz2": 3.4,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S026",
+  "offeringId": "OF05",
+  "quiz1": 4.6,
+  "quiz2": 3.9,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S026",
+  "offeringId": "OF06",
+  "quiz1": 2.5,
+  "quiz2": 3.9,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S027",
+  "offeringId": "OF01",
+  "quiz1": 2.8,
+  "quiz2": 3.6,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S027",
+  "offeringId": "OF02",
+  "quiz1": 2.9,
+  "quiz2": 3.6,
+  "assignment1": 2.3,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S027",
+  "offeringId": "OF03",
+  "quiz1": 2.6,
+  "quiz2": 3.0,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 11,
+  "final": null
+ },
+ {
+  "studentId": "S027",
+  "offeringId": "OF04",
+  "quiz1": 2.4,
+  "quiz2": 2.9,
+  "assignment1": 2.2,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S027",
+  "offeringId": "OF05",
+  "quiz1": 1.3,
+  "quiz2": 3.8,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S027",
+  "offeringId": "OF06",
+  "quiz1": 5.0,
+  "quiz2": 2.8,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S028",
+  "offeringId": "OF01",
+  "quiz1": 3.0,
+  "quiz2": 2.9,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S028",
+  "offeringId": "OF02",
+  "quiz1": 3.0,
+  "quiz2": 3.1,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S028",
+  "offeringId": "OF03",
+  "quiz1": 2.8,
+  "quiz2": 2.5,
+  "assignment1": 2.8,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S028",
+  "offeringId": "OF04",
+  "quiz1": 2.5,
+  "quiz2": 2.1,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S028",
+  "offeringId": "OF05",
+  "quiz1": 3.2,
+  "quiz2": 2.7,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S028",
+  "offeringId": "OF06",
+  "quiz1": 0.3,
+  "quiz2": 3.2,
+  "assignment1": 2.0,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S029",
+  "offeringId": "OF01",
+  "quiz1": 3.1,
+  "quiz2": 1.8,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S029",
+  "offeringId": "OF02",
+  "quiz1": 3.4,
+  "quiz2": 4.2,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S029",
+  "offeringId": "OF03",
+  "quiz1": 2.5,
+  "quiz2": 2.4,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S029",
+  "offeringId": "OF04",
+  "quiz1": 3.6,
+  "quiz2": 3.8,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S029",
+  "offeringId": "OF05",
+  "quiz1": 3.1,
+  "quiz2": 2.8,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S029",
+  "offeringId": "OF06",
+  "quiz1": 2.6,
+  "quiz2": 2.2,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S030",
+  "offeringId": "OF01",
+  "quiz1": 3.7,
+  "quiz2": 4.2,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S030",
+  "offeringId": "OF02",
+  "quiz1": 4.2,
+  "quiz2": 3.8,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S030",
+  "offeringId": "OF03",
+  "quiz1": 4.9,
+  "quiz2": 4.3,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S030",
+  "offeringId": "OF04",
+  "quiz1": 4.0,
+  "quiz2": 3.3,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S030",
+  "offeringId": "OF05",
+  "quiz1": 2.6,
+  "quiz2": 4.2,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S030",
+  "offeringId": "OF06",
+  "quiz1": 2.8,
+  "quiz2": 3.8,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S031",
+  "offeringId": "OF07",
+  "quiz1": 2.7,
+  "quiz2": 3.6,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S031",
+  "offeringId": "OF08",
+  "quiz1": 1.7,
+  "quiz2": 3.1,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S031",
+  "offeringId": "OF09",
+  "quiz1": 4.5,
+  "quiz2": 3.9,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S031",
+  "offeringId": "OF10",
+  "quiz1": 4.0,
+  "quiz2": 2.3,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S031",
+  "offeringId": "OF11",
+  "quiz1": 2.8,
+  "quiz2": 4.0,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S031",
+  "offeringId": "OF12",
+  "quiz1": 3.2,
+  "quiz2": 4.0,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S032",
+  "offeringId": "OF07",
+  "quiz1": 3.8,
+  "quiz2": 4.1,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S032",
+  "offeringId": "OF08",
+  "quiz1": 2.9,
+  "quiz2": 3.5,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S032",
+  "offeringId": "OF09",
+  "quiz1": 3.5,
+  "quiz2": 2.6,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S032",
+  "offeringId": "OF10",
+  "quiz1": 3.4,
+  "quiz2": 2.9,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S032",
+  "offeringId": "OF11",
+  "quiz1": 4.0,
+  "quiz2": 3.4,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S032",
+  "offeringId": "OF12",
+  "quiz1": 5,
+  "quiz2": 3.0,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S033",
+  "offeringId": "OF07",
+  "quiz1": 3.1,
+  "quiz2": 3.1,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S033",
+  "offeringId": "OF08",
+  "quiz1": 1.9,
+  "quiz2": 3.5,
+  "assignment1": 2.6,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S033",
+  "offeringId": "OF09",
+  "quiz1": 3.5,
+  "quiz2": 3.9,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S033",
+  "offeringId": "OF10",
+  "quiz1": 2.9,
+  "quiz2": 4.1,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S033",
+  "offeringId": "OF11",
+  "quiz1": 2.5,
+  "quiz2": 3.2,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S033",
+  "offeringId": "OF12",
+  "quiz1": 2.3,
+  "quiz2": 4.7,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S034",
+  "offeringId": "OF07",
+  "quiz1": 2.4,
+  "quiz2": 1.2,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S034",
+  "offeringId": "OF08",
+  "quiz1": 2.1,
+  "quiz2": 2.0,
+  "assignment1": 1.6,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S034",
+  "offeringId": "OF09",
+  "quiz1": 3.5,
+  "quiz2": 1.7,
+  "assignment1": 2.2,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S034",
+  "offeringId": "OF10",
+  "quiz1": 3.0,
+  "quiz2": 1.8,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S034",
+  "offeringId": "OF11",
+  "quiz1": 2.0,
+  "quiz2": 2.4,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 8,
+  "final": null
+ },
+ {
+  "studentId": "S034",
+  "offeringId": "OF12",
+  "quiz1": 2.0,
+  "quiz2": 0.8,
+  "assignment1": 2.1,
+  "assignment2": null,
+  "mid": 11,
+  "final": null
+ },
+ {
+  "studentId": "S035",
+  "offeringId": "OF07",
+  "quiz1": 3.9,
+  "quiz2": 2.9,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S035",
+  "offeringId": "OF08",
+  "quiz1": 4.7,
+  "quiz2": 2.7,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S035",
+  "offeringId": "OF09",
+  "quiz1": 2.9,
+  "quiz2": 3.3,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S035",
+  "offeringId": "OF10",
+  "quiz1": 4.2,
+  "quiz2": 2.7,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S035",
+  "offeringId": "OF11",
+  "quiz1": 3.5,
+  "quiz2": 3.4,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S035",
+  "offeringId": "OF12",
+  "quiz1": 2.8,
+  "quiz2": 2.9,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S036",
+  "offeringId": "OF07",
+  "quiz1": 3.5,
+  "quiz2": 3.6,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S036",
+  "offeringId": "OF08",
+  "quiz1": 3.6,
+  "quiz2": 2.4,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S036",
+  "offeringId": "OF09",
+  "quiz1": 2.7,
+  "quiz2": 3.6,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S036",
+  "offeringId": "OF10",
+  "quiz1": 3.8,
+  "quiz2": 3.7,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S036",
+  "offeringId": "OF11",
+  "quiz1": 3.7,
+  "quiz2": 3.7,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S036",
+  "offeringId": "OF12",
+  "quiz1": 3.8,
+  "quiz2": 3.1,
+  "assignment1": 2.8,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S037",
+  "offeringId": "OF07",
+  "quiz1": 2.9,
+  "quiz2": 3.3,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S037",
+  "offeringId": "OF08",
+  "quiz1": 3.7,
+  "quiz2": 2.4,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S037",
+  "offeringId": "OF09",
+  "quiz1": 3.9,
+  "quiz2": 3.8,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S037",
+  "offeringId": "OF10",
+  "quiz1": 3.0,
+  "quiz2": 2.2,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S037",
+  "offeringId": "OF11",
+  "quiz1": 2.7,
+  "quiz2": 2.8,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S037",
+  "offeringId": "OF12",
+  "quiz1": 3.2,
+  "quiz2": 2.4,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S038",
+  "offeringId": "OF07",
+  "quiz1": 4.0,
+  "quiz2": 4.9,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S038",
+  "offeringId": "OF08",
+  "quiz1": 3.4,
+  "quiz2": 4.5,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S038",
+  "offeringId": "OF09",
+  "quiz1": 3.1,
+  "quiz2": 2.6,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S038",
+  "offeringId": "OF10",
+  "quiz1": 4.9,
+  "quiz2": 4.4,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S038",
+  "offeringId": "OF11",
+  "quiz1": 3.2,
+  "quiz2": 1.7,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S038",
+  "offeringId": "OF12",
+  "quiz1": 4.5,
+  "quiz2": 2.5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S039",
+  "offeringId": "OF07",
+  "quiz1": 3.5,
+  "quiz2": 4.9,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S039",
+  "offeringId": "OF08",
+  "quiz1": 3.9,
+  "quiz2": 4.4,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S039",
+  "offeringId": "OF09",
+  "quiz1": 3.9,
+  "quiz2": 4.2,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S039",
+  "offeringId": "OF10",
+  "quiz1": 3.8,
+  "quiz2": 4.5,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S039",
+  "offeringId": "OF11",
+  "quiz1": 3.5,
+  "quiz2": 2.4,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S039",
+  "offeringId": "OF12",
+  "quiz1": 4.9,
+  "quiz2": 5.0,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S040",
+  "offeringId": "OF07",
+  "quiz1": 3.3,
+  "quiz2": 3.8,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S040",
+  "offeringId": "OF08",
+  "quiz1": 3.8,
+  "quiz2": 3.5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S040",
+  "offeringId": "OF09",
+  "quiz1": 2.6,
+  "quiz2": 3.3,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S040",
+  "offeringId": "OF10",
+  "quiz1": 3.1,
+  "quiz2": 3.9,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S040",
+  "offeringId": "OF11",
+  "quiz1": 3.6,
+  "quiz2": 5,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S040",
+  "offeringId": "OF12",
+  "quiz1": 3.7,
+  "quiz2": 3.6,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S041",
+  "offeringId": "OF07",
+  "quiz1": 1.8,
+  "quiz2": 2.7,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S041",
+  "offeringId": "OF08",
+  "quiz1": 4.2,
+  "quiz2": 2.4,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S041",
+  "offeringId": "OF09",
+  "quiz1": 2.8,
+  "quiz2": 2.3,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S041",
+  "offeringId": "OF10",
+  "quiz1": 1.7,
+  "quiz2": 1.9,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S041",
+  "offeringId": "OF11",
+  "quiz1": 2.6,
+  "quiz2": 2.9,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S041",
+  "offeringId": "OF12",
+  "quiz1": 2.4,
+  "quiz2": 4.7,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S042",
+  "offeringId": "OF07",
+  "quiz1": 2.8,
+  "quiz2": 3.4,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S042",
+  "offeringId": "OF08",
+  "quiz1": 4.1,
+  "quiz2": 2.9,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S042",
+  "offeringId": "OF09",
+  "quiz1": 2.6,
+  "quiz2": 2.2,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S042",
+  "offeringId": "OF10",
+  "quiz1": 3.3,
+  "quiz2": 2.8,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S042",
+  "offeringId": "OF11",
+  "quiz1": 2.3,
+  "quiz2": 2.8,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S042",
+  "offeringId": "OF12",
+  "quiz1": 1.9,
+  "quiz2": 2.8,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S043",
+  "offeringId": "OF07",
+  "quiz1": 5,
+  "quiz2": 4.7,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S043",
+  "offeringId": "OF08",
+  "quiz1": 4.7,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S043",
+  "offeringId": "OF09",
+  "quiz1": 4.0,
+  "quiz2": 4.8,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S043",
+  "offeringId": "OF10",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S043",
+  "offeringId": "OF11",
+  "quiz1": 5,
+  "quiz2": 4.3,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S043",
+  "offeringId": "OF12",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S044",
+  "offeringId": "OF07",
+  "quiz1": 3.1,
+  "quiz2": 3.5,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S044",
+  "offeringId": "OF08",
+  "quiz1": 3.8,
+  "quiz2": 3.8,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S044",
+  "offeringId": "OF09",
+  "quiz1": 2.9,
+  "quiz2": 2.8,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S044",
+  "offeringId": "OF10",
+  "quiz1": 4.4,
+  "quiz2": 3.2,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S044",
+  "offeringId": "OF11",
+  "quiz1": 5.0,
+  "quiz2": 3.6,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S044",
+  "offeringId": "OF12",
+  "quiz1": 3.6,
+  "quiz2": 3.5,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S045",
+  "offeringId": "OF07",
+  "quiz1": 2.3,
+  "quiz2": 2.7,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S045",
+  "offeringId": "OF08",
+  "quiz1": 2.0,
+  "quiz2": 2.9,
+  "assignment1": 2.3,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S045",
+  "offeringId": "OF09",
+  "quiz1": 1.7,
+  "quiz2": 1.9,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S045",
+  "offeringId": "OF10",
+  "quiz1": 2.4,
+  "quiz2": 2.0,
+  "assignment1": 2.6,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S045",
+  "offeringId": "OF11",
+  "quiz1": 1.7,
+  "quiz2": 3.4,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S045",
+  "offeringId": "OF12",
+  "quiz1": 4.5,
+  "quiz2": 2.2,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S046",
+  "offeringId": "OF07",
+  "quiz1": 3.2,
+  "quiz2": 3.6,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S046",
+  "offeringId": "OF08",
+  "quiz1": 4.4,
+  "quiz2": 4.7,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S046",
+  "offeringId": "OF09",
+  "quiz1": 2.7,
+  "quiz2": 2.4,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S046",
+  "offeringId": "OF10",
+  "quiz1": 2.2,
+  "quiz2": 4.2,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S046",
+  "offeringId": "OF11",
+  "quiz1": 2.0,
+  "quiz2": 3.9,
+  "assignment1": 2.6,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S046",
+  "offeringId": "OF12",
+  "quiz1": 3.1,
+  "quiz2": 1.9,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S047",
+  "offeringId": "OF07",
+  "quiz1": 2.6,
+  "quiz2": 4.2,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S047",
+  "offeringId": "OF08",
+  "quiz1": 4.2,
+  "quiz2": 3.6,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S047",
+  "offeringId": "OF09",
+  "quiz1": 3.1,
+  "quiz2": 3.5,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S047",
+  "offeringId": "OF10",
+  "quiz1": 3.4,
+  "quiz2": 2.9,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S047",
+  "offeringId": "OF11",
+  "quiz1": 5.0,
+  "quiz2": 3.8,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S047",
+  "offeringId": "OF12",
+  "quiz1": 3.5,
+  "quiz2": 3.1,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S048",
+  "offeringId": "OF07",
+  "quiz1": 3.3,
+  "quiz2": 2.9,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S048",
+  "offeringId": "OF08",
+  "quiz1": 4.5,
+  "quiz2": 4.8,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S048",
+  "offeringId": "OF09",
+  "quiz1": 2.8,
+  "quiz2": 3.1,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S048",
+  "offeringId": "OF10",
+  "quiz1": 5,
+  "quiz2": 4.6,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S048",
+  "offeringId": "OF11",
+  "quiz1": 4.4,
+  "quiz2": 3.1,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S048",
+  "offeringId": "OF12",
+  "quiz1": 2.8,
+  "quiz2": 3.8,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S049",
+  "offeringId": "OF07",
+  "quiz1": 4.4,
+  "quiz2": 4.8,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S049",
+  "offeringId": "OF08",
+  "quiz1": 4.0,
+  "quiz2": 3.4,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S049",
+  "offeringId": "OF09",
+  "quiz1": 3.6,
+  "quiz2": 4.1,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S049",
+  "offeringId": "OF10",
+  "quiz1": 4.7,
+  "quiz2": 4.6,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S049",
+  "offeringId": "OF11",
+  "quiz1": 4.0,
+  "quiz2": 3.2,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S049",
+  "offeringId": "OF12",
+  "quiz1": 3.5,
+  "quiz2": 4.5,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S050",
+  "offeringId": "OF07",
+  "quiz1": 2.6,
+  "quiz2": 2.8,
+  "assignment1": 2.0,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S050",
+  "offeringId": "OF08",
+  "quiz1": 4.5,
+  "quiz2": 2.0,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 10,
+  "final": null
+ },
+ {
+  "studentId": "S050",
+  "offeringId": "OF09",
+  "quiz1": 3.8,
+  "quiz2": 2.6,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S050",
+  "offeringId": "OF10",
+  "quiz1": 2.7,
+  "quiz2": 2.5,
+  "assignment1": 1.4,
+  "assignment2": null,
+  "mid": 11,
+  "final": null
+ },
+ {
+  "studentId": "S050",
+  "offeringId": "OF11",
+  "quiz1": 3.1,
+  "quiz2": 1.9,
+  "assignment1": 1.8,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S050",
+  "offeringId": "OF12",
+  "quiz1": 2.3,
+  "quiz2": 3.7,
+  "assignment1": 2.4,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S051",
+  "offeringId": "OF07",
+  "quiz1": 2.6,
+  "quiz2": 2.2,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S051",
+  "offeringId": "OF08",
+  "quiz1": 0.3,
+  "quiz2": 3.3,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 10,
+  "final": null
+ },
+ {
+  "studentId": "S051",
+  "offeringId": "OF09",
+  "quiz1": 3.3,
+  "quiz2": 1.8,
+  "assignment1": 2.2,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S051",
+  "offeringId": "OF10",
+  "quiz1": 2.0,
+  "quiz2": 1.0,
+  "assignment1": 2.0,
+  "assignment2": null,
+  "mid": 9,
+  "final": null
+ },
+ {
+  "studentId": "S051",
+  "offeringId": "OF11",
+  "quiz1": 3.4,
+  "quiz2": 2.5,
+  "assignment1": 2.2,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S051",
+  "offeringId": "OF12",
+  "quiz1": 3.0,
+  "quiz2": 2.4,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 9,
+  "final": null
+ },
+ {
+  "studentId": "S052",
+  "offeringId": "OF07",
+  "quiz1": 4.1,
+  "quiz2": 2.8,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S052",
+  "offeringId": "OF08",
+  "quiz1": 3.5,
+  "quiz2": 4.7,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S052",
+  "offeringId": "OF09",
+  "quiz1": 4.3,
+  "quiz2": 5,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S052",
+  "offeringId": "OF10",
+  "quiz1": 4.4,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S052",
+  "offeringId": "OF11",
+  "quiz1": 4.9,
+  "quiz2": 4.8,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S052",
+  "offeringId": "OF12",
+  "quiz1": 2.7,
+  "quiz2": 3.9,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S053",
+  "offeringId": "OF07",
+  "quiz1": 3.0,
+  "quiz2": 2.8,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S053",
+  "offeringId": "OF08",
+  "quiz1": 3.7,
+  "quiz2": 3.0,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S053",
+  "offeringId": "OF09",
+  "quiz1": 2.6,
+  "quiz2": 2.9,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S053",
+  "offeringId": "OF10",
+  "quiz1": 0.9,
+  "quiz2": 1.8,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S053",
+  "offeringId": "OF11",
+  "quiz1": 4.6,
+  "quiz2": 3.7,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 11,
+  "final": null
+ },
+ {
+  "studentId": "S053",
+  "offeringId": "OF12",
+  "quiz1": 4.6,
+  "quiz2": 2.7,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 7,
+  "final": null
+ },
+ {
+  "studentId": "S054",
+  "offeringId": "OF07",
+  "quiz1": 2.6,
+  "quiz2": 2.5,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S054",
+  "offeringId": "OF08",
+  "quiz1": 3.0,
+  "quiz2": 3.4,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S054",
+  "offeringId": "OF09",
+  "quiz1": 4.1,
+  "quiz2": 3.8,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S054",
+  "offeringId": "OF10",
+  "quiz1": 3.4,
+  "quiz2": 2.9,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S054",
+  "offeringId": "OF11",
+  "quiz1": 3.7,
+  "quiz2": 4.1,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S054",
+  "offeringId": "OF12",
+  "quiz1": 2.6,
+  "quiz2": 3.1,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S055",
+  "offeringId": "OF07",
+  "quiz1": 3.4,
+  "quiz2": 4.5,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S055",
+  "offeringId": "OF08",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S055",
+  "offeringId": "OF09",
+  "quiz1": 3.9,
+  "quiz2": 4.8,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S055",
+  "offeringId": "OF10",
+  "quiz1": 4.2,
+  "quiz2": 4.3,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S055",
+  "offeringId": "OF11",
+  "quiz1": 4.6,
+  "quiz2": 4.9,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S055",
+  "offeringId": "OF12",
+  "quiz1": 3.9,
+  "quiz2": 4.1,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S056",
+  "offeringId": "OF07",
+  "quiz1": 4.1,
+  "quiz2": 3.3,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S056",
+  "offeringId": "OF08",
+  "quiz1": 3.7,
+  "quiz2": 4.3,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S056",
+  "offeringId": "OF09",
+  "quiz1": 1.1,
+  "quiz2": 2.8,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S056",
+  "offeringId": "OF10",
+  "quiz1": 2.6,
+  "quiz2": 2.4,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S056",
+  "offeringId": "OF11",
+  "quiz1": 2.8,
+  "quiz2": 3.0,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S056",
+  "offeringId": "OF12",
+  "quiz1": 3.7,
+  "quiz2": 2.9,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S057",
+  "offeringId": "OF07",
+  "quiz1": 4.2,
+  "quiz2": 4.6,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S057",
+  "offeringId": "OF08",
+  "quiz1": 4.2,
+  "quiz2": 5,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S057",
+  "offeringId": "OF09",
+  "quiz1": 3.9,
+  "quiz2": 2.5,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S057",
+  "offeringId": "OF10",
+  "quiz1": 4.7,
+  "quiz2": 3.3,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S057",
+  "offeringId": "OF11",
+  "quiz1": 3.2,
+  "quiz2": 2.6,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S057",
+  "offeringId": "OF12",
+  "quiz1": 2.8,
+  "quiz2": 3.2,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S058",
+  "offeringId": "OF07",
+  "quiz1": 4.1,
+  "quiz2": 3.4,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S058",
+  "offeringId": "OF08",
+  "quiz1": 2.2,
+  "quiz2": 3.4,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S058",
+  "offeringId": "OF09",
+  "quiz1": 2.9,
+  "quiz2": 3.1,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S058",
+  "offeringId": "OF10",
+  "quiz1": 3.0,
+  "quiz2": 3.0,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S058",
+  "offeringId": "OF11",
+  "quiz1": 3.1,
+  "quiz2": 3.3,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S058",
+  "offeringId": "OF12",
+  "quiz1": 3.3,
+  "quiz2": 2.6,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S059",
+  "offeringId": "OF07",
+  "quiz1": 1.6,
+  "quiz2": 3.6,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S059",
+  "offeringId": "OF08",
+  "quiz1": 2.9,
+  "quiz2": 3.8,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S059",
+  "offeringId": "OF09",
+  "quiz1": 3.7,
+  "quiz2": 2.4,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S059",
+  "offeringId": "OF10",
+  "quiz1": 3.2,
+  "quiz2": 2.8,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S059",
+  "offeringId": "OF11",
+  "quiz1": 4.2,
+  "quiz2": 3.3,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S059",
+  "offeringId": "OF12",
+  "quiz1": 3.8,
+  "quiz2": 4.1,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S060",
+  "offeringId": "OF07",
+  "quiz1": 4.6,
+  "quiz2": 4.7,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S060",
+  "offeringId": "OF08",
+  "quiz1": 5,
+  "quiz2": 2.4,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S060",
+  "offeringId": "OF09",
+  "quiz1": 3.9,
+  "quiz2": 4.3,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S060",
+  "offeringId": "OF10",
+  "quiz1": 4.1,
+  "quiz2": 3.4,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S060",
+  "offeringId": "OF11",
+  "quiz1": 4.2,
+  "quiz2": 4.2,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S060",
+  "offeringId": "OF12",
+  "quiz1": 2.9,
+  "quiz2": 4.0,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S061",
+  "offeringId": "OF13",
+  "quiz1": 3.6,
+  "quiz2": 4.9,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S061",
+  "offeringId": "OF14",
+  "quiz1": 4.6,
+  "quiz2": 4.4,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S061",
+  "offeringId": "OF15",
+  "quiz1": 1.6,
+  "quiz2": 3.1,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S061",
+  "offeringId": "OF16",
+  "quiz1": 3.0,
+  "quiz2": 3.6,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S061",
+  "offeringId": "OF17",
+  "quiz1": 4.0,
+  "quiz2": 2.4,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S061",
+  "offeringId": "OF18",
+  "quiz1": 4.4,
+  "quiz2": 4.5,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S062",
+  "offeringId": "OF13",
+  "quiz1": 3.3,
+  "quiz2": 3.1,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S062",
+  "offeringId": "OF14",
+  "quiz1": 2.5,
+  "quiz2": 3.1,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S062",
+  "offeringId": "OF15",
+  "quiz1": 3.7,
+  "quiz2": 2.5,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S062",
+  "offeringId": "OF16",
+  "quiz1": 1.7,
+  "quiz2": 1.8,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S062",
+  "offeringId": "OF17",
+  "quiz1": 2.3,
+  "quiz2": 3.7,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S062",
+  "offeringId": "OF18",
+  "quiz1": 4.4,
+  "quiz2": 2.2,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S063",
+  "offeringId": "OF13",
+  "quiz1": 3.4,
+  "quiz2": 3.4,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S063",
+  "offeringId": "OF14",
+  "quiz1": 4.1,
+  "quiz2": 5,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S063",
+  "offeringId": "OF15",
+  "quiz1": 2.8,
+  "quiz2": 4.2,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S063",
+  "offeringId": "OF16",
+  "quiz1": 2.6,
+  "quiz2": 3.6,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S063",
+  "offeringId": "OF17",
+  "quiz1": 2.9,
+  "quiz2": 5,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S063",
+  "offeringId": "OF18",
+  "quiz1": 4.4,
+  "quiz2": 2.6,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S064",
+  "offeringId": "OF13",
+  "quiz1": 2.5,
+  "quiz2": 3.2,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S064",
+  "offeringId": "OF14",
+  "quiz1": 4.3,
+  "quiz2": 2.6,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S064",
+  "offeringId": "OF15",
+  "quiz1": 3.6,
+  "quiz2": 3.5,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S064",
+  "offeringId": "OF16",
+  "quiz1": 3.1,
+  "quiz2": 4.6,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S064",
+  "offeringId": "OF17",
+  "quiz1": 3.1,
+  "quiz2": 4.9,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S064",
+  "offeringId": "OF18",
+  "quiz1": 2.5,
+  "quiz2": 4.7,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S065",
+  "offeringId": "OF13",
+  "quiz1": 3.5,
+  "quiz2": 4.6,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S065",
+  "offeringId": "OF14",
+  "quiz1": 4.2,
+  "quiz2": 4.5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S065",
+  "offeringId": "OF15",
+  "quiz1": 3.1,
+  "quiz2": 4.0,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S065",
+  "offeringId": "OF16",
+  "quiz1": 4.1,
+  "quiz2": 2.8,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S065",
+  "offeringId": "OF17",
+  "quiz1": 4.6,
+  "quiz2": 3.4,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S065",
+  "offeringId": "OF18",
+  "quiz1": 4.1,
+  "quiz2": 5,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S066",
+  "offeringId": "OF13",
+  "quiz1": 4.6,
+  "quiz2": 3.8,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S066",
+  "offeringId": "OF14",
+  "quiz1": 4.5,
+  "quiz2": 3.4,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S066",
+  "offeringId": "OF15",
+  "quiz1": 2.6,
+  "quiz2": 3.5,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S066",
+  "offeringId": "OF16",
+  "quiz1": 4.0,
+  "quiz2": 3.2,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S066",
+  "offeringId": "OF17",
+  "quiz1": 3.8,
+  "quiz2": 4.4,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S066",
+  "offeringId": "OF18",
+  "quiz1": 2.4,
+  "quiz2": 3.2,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S067",
+  "offeringId": "OF13",
+  "quiz1": 5,
+  "quiz2": 3.1,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S067",
+  "offeringId": "OF14",
+  "quiz1": 3.6,
+  "quiz2": 5,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S067",
+  "offeringId": "OF15",
+  "quiz1": 5,
+  "quiz2": 4.3,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S067",
+  "offeringId": "OF16",
+  "quiz1": 3.9,
+  "quiz2": 3.1,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S067",
+  "offeringId": "OF17",
+  "quiz1": 4.7,
+  "quiz2": 3.3,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S067",
+  "offeringId": "OF18",
+  "quiz1": 2.5,
+  "quiz2": 3.8,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S068",
+  "offeringId": "OF13",
+  "quiz1": 5,
+  "quiz2": 4.5,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S068",
+  "offeringId": "OF14",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S068",
+  "offeringId": "OF15",
+  "quiz1": 3.9,
+  "quiz2": 4.0,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S068",
+  "offeringId": "OF16",
+  "quiz1": 3.8,
+  "quiz2": 4.9,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S068",
+  "offeringId": "OF17",
+  "quiz1": 5,
+  "quiz2": 4.2,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S068",
+  "offeringId": "OF18",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S069",
+  "offeringId": "OF13",
+  "quiz1": 4.1,
+  "quiz2": 4.5,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S069",
+  "offeringId": "OF14",
+  "quiz1": 4.7,
+  "quiz2": 4.6,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S069",
+  "offeringId": "OF15",
+  "quiz1": 2.8,
+  "quiz2": 3.3,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S069",
+  "offeringId": "OF16",
+  "quiz1": 3.9,
+  "quiz2": 4.3,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S069",
+  "offeringId": "OF17",
+  "quiz1": 4.7,
+  "quiz2": 3.1,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S069",
+  "offeringId": "OF18",
+  "quiz1": 3.4,
+  "quiz2": 4.1,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S070",
+  "offeringId": "OF13",
+  "quiz1": 3.3,
+  "quiz2": 3.8,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S070",
+  "offeringId": "OF14",
+  "quiz1": 3.5,
+  "quiz2": 3.6,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S070",
+  "offeringId": "OF15",
+  "quiz1": 4.8,
+  "quiz2": 3.3,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S070",
+  "offeringId": "OF16",
+  "quiz1": 4.0,
+  "quiz2": 3.8,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S070",
+  "offeringId": "OF17",
+  "quiz1": 3.8,
+  "quiz2": 2.4,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S070",
+  "offeringId": "OF18",
+  "quiz1": 3.5,
+  "quiz2": 2.4,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S071",
+  "offeringId": "OF13",
+  "quiz1": 3.9,
+  "quiz2": 2.6,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S071",
+  "offeringId": "OF14",
+  "quiz1": 3.9,
+  "quiz2": 3.5,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S071",
+  "offeringId": "OF15",
+  "quiz1": 3.8,
+  "quiz2": 3.6,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S071",
+  "offeringId": "OF16",
+  "quiz1": 4.9,
+  "quiz2": 3.2,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S071",
+  "offeringId": "OF17",
+  "quiz1": 4.1,
+  "quiz2": 4.2,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S071",
+  "offeringId": "OF18",
+  "quiz1": 5,
+  "quiz2": 4.1,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S072",
+  "offeringId": "OF13",
+  "quiz1": 3.3,
+  "quiz2": 1.8,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S072",
+  "offeringId": "OF14",
+  "quiz1": 4.5,
+  "quiz2": 2.8,
+  "assignment1": 2.6,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S072",
+  "offeringId": "OF15",
+  "quiz1": 3.6,
+  "quiz2": 2.3,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S072",
+  "offeringId": "OF16",
+  "quiz1": 2.9,
+  "quiz2": 3.6,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S072",
+  "offeringId": "OF17",
+  "quiz1": 2.1,
+  "quiz2": 3.2,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S072",
+  "offeringId": "OF18",
+  "quiz1": 3.7,
+  "quiz2": 3.1,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S073",
+  "offeringId": "OF13",
+  "quiz1": 3.9,
+  "quiz2": 5.0,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S073",
+  "offeringId": "OF14",
+  "quiz1": 3.8,
+  "quiz2": 4.5,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S073",
+  "offeringId": "OF15",
+  "quiz1": 4.4,
+  "quiz2": 3.0,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S073",
+  "offeringId": "OF16",
+  "quiz1": 3.8,
+  "quiz2": 3.4,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S073",
+  "offeringId": "OF17",
+  "quiz1": 4.9,
+  "quiz2": 3.4,
+  "assignment1": 2.3,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S073",
+  "offeringId": "OF18",
+  "quiz1": 3.9,
+  "quiz2": 3.4,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S074",
+  "offeringId": "OF13",
+  "quiz1": 3.6,
+  "quiz2": 4.1,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S074",
+  "offeringId": "OF14",
+  "quiz1": 4.7,
+  "quiz2": 2.8,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S074",
+  "offeringId": "OF15",
+  "quiz1": 2.0,
+  "quiz2": 4.9,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S074",
+  "offeringId": "OF16",
+  "quiz1": 3.4,
+  "quiz2": 3.2,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S074",
+  "offeringId": "OF17",
+  "quiz1": 4.2,
+  "quiz2": 2.6,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S074",
+  "offeringId": "OF18",
+  "quiz1": 4.5,
+  "quiz2": 2.5,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S075",
+  "offeringId": "OF13",
+  "quiz1": 3.1,
+  "quiz2": 4.7,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S075",
+  "offeringId": "OF14",
+  "quiz1": 2.9,
+  "quiz2": 2.9,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S075",
+  "offeringId": "OF15",
+  "quiz1": 3.2,
+  "quiz2": 3.0,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S075",
+  "offeringId": "OF16",
+  "quiz1": 3.7,
+  "quiz2": 4.0,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S075",
+  "offeringId": "OF17",
+  "quiz1": 4.3,
+  "quiz2": 1.9,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S075",
+  "offeringId": "OF18",
+  "quiz1": 3.2,
+  "quiz2": 2.6,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S076",
+  "offeringId": "OF13",
+  "quiz1": 1.9,
+  "quiz2": 1.4,
+  "assignment1": 0.8,
+  "assignment2": null,
+  "mid": 10,
+  "final": null
+ },
+ {
+  "studentId": "S076",
+  "offeringId": "OF14",
+  "quiz1": 2.6,
+  "quiz2": 1.4,
+  "assignment1": 1.5,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S076",
+  "offeringId": "OF15",
+  "quiz1": 1.6,
+  "quiz2": 1.4,
+  "assignment1": 0.3,
+  "assignment2": null,
+  "mid": 9,
+  "final": null
+ },
+ {
+  "studentId": "S076",
+  "offeringId": "OF16",
+  "quiz1": 1.3,
+  "quiz2": 1.4,
+  "assignment1": 1.8,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S076",
+  "offeringId": "OF17",
+  "quiz1": 0.5,
+  "quiz2": 0.9,
+  "assignment1": 0.5,
+  "assignment2": null,
+  "mid": 7,
+  "final": null
+ },
+ {
+  "studentId": "S076",
+  "offeringId": "OF18",
+  "quiz1": 1.6,
+  "quiz2": 2.0,
+  "assignment1": 1.5,
+  "assignment2": null,
+  "mid": 9,
+  "final": null
+ },
+ {
+  "studentId": "S077",
+  "offeringId": "OF13",
+  "quiz1": 4.6,
+  "quiz2": 4.2,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S077",
+  "offeringId": "OF14",
+  "quiz1": 2.0,
+  "quiz2": 3.9,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S077",
+  "offeringId": "OF15",
+  "quiz1": 3.6,
+  "quiz2": 4.7,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S077",
+  "offeringId": "OF16",
+  "quiz1": 4.3,
+  "quiz2": 3.9,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S077",
+  "offeringId": "OF17",
+  "quiz1": 4.5,
+  "quiz2": 4.5,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S077",
+  "offeringId": "OF18",
+  "quiz1": 5,
+  "quiz2": 2.7,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S078",
+  "offeringId": "OF13",
+  "quiz1": 2.2,
+  "quiz2": 2.0,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S078",
+  "offeringId": "OF14",
+  "quiz1": 2.3,
+  "quiz2": 2.0,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S078",
+  "offeringId": "OF15",
+  "quiz1": 2.4,
+  "quiz2": 2.6,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S078",
+  "offeringId": "OF16",
+  "quiz1": 2.8,
+  "quiz2": 2.9,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S078",
+  "offeringId": "OF17",
+  "quiz1": 1.5,
+  "quiz2": 3.3,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S078",
+  "offeringId": "OF18",
+  "quiz1": 1.2,
+  "quiz2": 3.2,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S079",
+  "offeringId": "OF13",
+  "quiz1": 3.8,
+  "quiz2": 2.8,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S079",
+  "offeringId": "OF14",
+  "quiz1": 4.6,
+  "quiz2": 5,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S079",
+  "offeringId": "OF15",
+  "quiz1": 4.3,
+  "quiz2": 4.6,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S079",
+  "offeringId": "OF16",
+  "quiz1": 3.4,
+  "quiz2": 4.6,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S079",
+  "offeringId": "OF17",
+  "quiz1": 2.6,
+  "quiz2": 4.2,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S079",
+  "offeringId": "OF18",
+  "quiz1": 3.4,
+  "quiz2": 3.3,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S080",
+  "offeringId": "OF13",
+  "quiz1": 3.5,
+  "quiz2": 1.9,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S080",
+  "offeringId": "OF14",
+  "quiz1": 3.2,
+  "quiz2": 3.8,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S080",
+  "offeringId": "OF15",
+  "quiz1": 2.1,
+  "quiz2": 3.6,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S080",
+  "offeringId": "OF16",
+  "quiz1": 4.4,
+  "quiz2": 4.2,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S080",
+  "offeringId": "OF17",
+  "quiz1": 4.3,
+  "quiz2": 4.5,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S080",
+  "offeringId": "OF18",
+  "quiz1": 1.9,
+  "quiz2": 3.2,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S081",
+  "offeringId": "OF13",
+  "quiz1": 5.0,
+  "quiz2": 3.7,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S081",
+  "offeringId": "OF14",
+  "quiz1": 4.8,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S081",
+  "offeringId": "OF15",
+  "quiz1": 3.9,
+  "quiz2": 4.3,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S081",
+  "offeringId": "OF16",
+  "quiz1": 3.5,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S081",
+  "offeringId": "OF17",
+  "quiz1": 4.6,
+  "quiz2": 3.0,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S081",
+  "offeringId": "OF18",
+  "quiz1": 5,
+  "quiz2": 4.1,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S082",
+  "offeringId": "OF13",
+  "quiz1": 5,
+  "quiz2": 4.1,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S082",
+  "offeringId": "OF14",
+  "quiz1": 4.6,
+  "quiz2": 3.8,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S082",
+  "offeringId": "OF15",
+  "quiz1": 2.6,
+  "quiz2": 2.9,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S082",
+  "offeringId": "OF16",
+  "quiz1": 4.0,
+  "quiz2": 4.3,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S082",
+  "offeringId": "OF17",
+  "quiz1": 3.2,
+  "quiz2": 4.5,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S082",
+  "offeringId": "OF18",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S083",
+  "offeringId": "OF13",
+  "quiz1": 5,
+  "quiz2": 4.2,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S083",
+  "offeringId": "OF14",
+  "quiz1": 5,
+  "quiz2": 4.5,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S083",
+  "offeringId": "OF15",
+  "quiz1": 5,
+  "quiz2": 3.1,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S083",
+  "offeringId": "OF16",
+  "quiz1": 5,
+  "quiz2": 4.6,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S083",
+  "offeringId": "OF17",
+  "quiz1": 5.0,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S083",
+  "offeringId": "OF18",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S084",
+  "offeringId": "OF13",
+  "quiz1": 3.7,
+  "quiz2": 2.9,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S084",
+  "offeringId": "OF14",
+  "quiz1": 3.9,
+  "quiz2": 4.7,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S084",
+  "offeringId": "OF15",
+  "quiz1": 3.2,
+  "quiz2": 3.0,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S084",
+  "offeringId": "OF16",
+  "quiz1": 5,
+  "quiz2": 4.5,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S084",
+  "offeringId": "OF17",
+  "quiz1": 4.5,
+  "quiz2": 4.3,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S084",
+  "offeringId": "OF18",
+  "quiz1": 3.0,
+  "quiz2": 4.3,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S085",
+  "offeringId": "OF13",
+  "quiz1": 3.9,
+  "quiz2": 4.6,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S085",
+  "offeringId": "OF14",
+  "quiz1": 4.0,
+  "quiz2": 2.7,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S085",
+  "offeringId": "OF15",
+  "quiz1": 2.4,
+  "quiz2": 2.8,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S085",
+  "offeringId": "OF16",
+  "quiz1": 4.2,
+  "quiz2": 2.0,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S085",
+  "offeringId": "OF17",
+  "quiz1": 2.9,
+  "quiz2": 4.0,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S085",
+  "offeringId": "OF18",
+  "quiz1": 3.3,
+  "quiz2": 2.7,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S086",
+  "offeringId": "OF13",
+  "quiz1": 5.0,
+  "quiz2": 3.9,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S086",
+  "offeringId": "OF14",
+  "quiz1": 4.9,
+  "quiz2": 5,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S086",
+  "offeringId": "OF15",
+  "quiz1": 5,
+  "quiz2": 3.6,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S086",
+  "offeringId": "OF16",
+  "quiz1": 5,
+  "quiz2": 3.7,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S086",
+  "offeringId": "OF17",
+  "quiz1": 3.9,
+  "quiz2": 2.7,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S086",
+  "offeringId": "OF18",
+  "quiz1": 3.8,
+  "quiz2": 4.3,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S087",
+  "offeringId": "OF13",
+  "quiz1": 1.9,
+  "quiz2": 2.4,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S087",
+  "offeringId": "OF14",
+  "quiz1": 3.1,
+  "quiz2": 0.7,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S087",
+  "offeringId": "OF15",
+  "quiz1": 2.0,
+  "quiz2": 1.6,
+  "assignment1": 2.3,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S087",
+  "offeringId": "OF16",
+  "quiz1": 3.8,
+  "quiz2": 5,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S087",
+  "offeringId": "OF17",
+  "quiz1": 3.4,
+  "quiz2": 2.2,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S087",
+  "offeringId": "OF18",
+  "quiz1": 3.3,
+  "quiz2": 1.8,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S088",
+  "offeringId": "OF13",
+  "quiz1": 4.3,
+  "quiz2": 3.8,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S088",
+  "offeringId": "OF14",
+  "quiz1": 3.5,
+  "quiz2": 3.5,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S088",
+  "offeringId": "OF15",
+  "quiz1": 2.8,
+  "quiz2": 3.2,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 10,
+  "final": null
+ },
+ {
+  "studentId": "S088",
+  "offeringId": "OF16",
+  "quiz1": 1.8,
+  "quiz2": 3.2,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S088",
+  "offeringId": "OF17",
+  "quiz1": 3.8,
+  "quiz2": 2.6,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S088",
+  "offeringId": "OF18",
+  "quiz1": 2.1,
+  "quiz2": 5.0,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S089",
+  "offeringId": "OF13",
+  "quiz1": 4.1,
+  "quiz2": 4.7,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S089",
+  "offeringId": "OF14",
+  "quiz1": 3.7,
+  "quiz2": 4.5,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S089",
+  "offeringId": "OF15",
+  "quiz1": 5,
+  "quiz2": 2.8,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S089",
+  "offeringId": "OF16",
+  "quiz1": 3.7,
+  "quiz2": 5,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S089",
+  "offeringId": "OF17",
+  "quiz1": 3.2,
+  "quiz2": 4.2,
+  "assignment1": 1.8,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S089",
+  "offeringId": "OF18",
+  "quiz1": 3.2,
+  "quiz2": 3.1,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S090",
+  "offeringId": "OF13",
+  "quiz1": 3.9,
+  "quiz2": 3.3,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S090",
+  "offeringId": "OF14",
+  "quiz1": 3.8,
+  "quiz2": 5,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S090",
+  "offeringId": "OF15",
+  "quiz1": 4.4,
+  "quiz2": 4.6,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S090",
+  "offeringId": "OF16",
+  "quiz1": 4.3,
+  "quiz2": 4.4,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S090",
+  "offeringId": "OF17",
+  "quiz1": 3.6,
+  "quiz2": 2.9,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S090",
+  "offeringId": "OF18",
+  "quiz1": 3.5,
+  "quiz2": 2.9,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S091",
+  "offeringId": "OF19",
+  "quiz1": 5,
+  "quiz2": 3.7,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S091",
+  "offeringId": "OF20",
+  "quiz1": 3.5,
+  "quiz2": 3.4,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S091",
+  "offeringId": "OF21",
+  "quiz1": 2.6,
+  "quiz2": 4.0,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S091",
+  "offeringId": "OF22",
+  "quiz1": 3.6,
+  "quiz2": 4.1,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S091",
+  "offeringId": "OF23",
+  "quiz1": 4.1,
+  "quiz2": 4.3,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S091",
+  "offeringId": "OF24",
+  "quiz1": 2.8,
+  "quiz2": 4.4,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S092",
+  "offeringId": "OF19",
+  "quiz1": 4.0,
+  "quiz2": 4.5,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S092",
+  "offeringId": "OF20",
+  "quiz1": 2.8,
+  "quiz2": 3.4,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S092",
+  "offeringId": "OF21",
+  "quiz1": 3.9,
+  "quiz2": 3.5,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S092",
+  "offeringId": "OF22",
+  "quiz1": 3.0,
+  "quiz2": 3.9,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S092",
+  "offeringId": "OF23",
+  "quiz1": 2.3,
+  "quiz2": 3.2,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S092",
+  "offeringId": "OF24",
+  "quiz1": 2.1,
+  "quiz2": 2.9,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S093",
+  "offeringId": "OF19",
+  "quiz1": 4.5,
+  "quiz2": 3.8,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S093",
+  "offeringId": "OF20",
+  "quiz1": 3.8,
+  "quiz2": 2.4,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S093",
+  "offeringId": "OF21",
+  "quiz1": 3.0,
+  "quiz2": 5,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S093",
+  "offeringId": "OF22",
+  "quiz1": 3.3,
+  "quiz2": 4.3,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S093",
+  "offeringId": "OF23",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S093",
+  "offeringId": "OF24",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S094",
+  "offeringId": "OF19",
+  "quiz1": 2.9,
+  "quiz2": 3.1,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S094",
+  "offeringId": "OF20",
+  "quiz1": 2.8,
+  "quiz2": 5.0,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S094",
+  "offeringId": "OF21",
+  "quiz1": 3.3,
+  "quiz2": 3.0,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S094",
+  "offeringId": "OF22",
+  "quiz1": 2.8,
+  "quiz2": 1.3,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S094",
+  "offeringId": "OF23",
+  "quiz1": 3.6,
+  "quiz2": 2.6,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S094",
+  "offeringId": "OF24",
+  "quiz1": 3.5,
+  "quiz2": 3.5,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S095",
+  "offeringId": "OF19",
+  "quiz1": 5,
+  "quiz2": 4.3,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S095",
+  "offeringId": "OF20",
+  "quiz1": 3.2,
+  "quiz2": 4.8,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S095",
+  "offeringId": "OF21",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S095",
+  "offeringId": "OF22",
+  "quiz1": 5,
+  "quiz2": 4.4,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S095",
+  "offeringId": "OF23",
+  "quiz1": 5,
+  "quiz2": 4.5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S095",
+  "offeringId": "OF24",
+  "quiz1": 4.0,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S096",
+  "offeringId": "OF19",
+  "quiz1": 4.2,
+  "quiz2": 4.8,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S096",
+  "offeringId": "OF20",
+  "quiz1": 4.1,
+  "quiz2": 2.1,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S096",
+  "offeringId": "OF21",
+  "quiz1": 2.6,
+  "quiz2": 4.2,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S096",
+  "offeringId": "OF22",
+  "quiz1": 3.7,
+  "quiz2": 3.3,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S096",
+  "offeringId": "OF23",
+  "quiz1": 4.5,
+  "quiz2": 5,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S096",
+  "offeringId": "OF24",
+  "quiz1": 3.8,
+  "quiz2": 4.9,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S097",
+  "offeringId": "OF19",
+  "quiz1": 1.2,
+  "quiz2": 3.3,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S097",
+  "offeringId": "OF20",
+  "quiz1": 2.2,
+  "quiz2": 2.5,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S097",
+  "offeringId": "OF21",
+  "quiz1": 3.3,
+  "quiz2": 4.0,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S097",
+  "offeringId": "OF22",
+  "quiz1": 3.0,
+  "quiz2": 2.7,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S097",
+  "offeringId": "OF23",
+  "quiz1": 3.6,
+  "quiz2": 4.9,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S097",
+  "offeringId": "OF24",
+  "quiz1": 3.2,
+  "quiz2": 3.9,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S098",
+  "offeringId": "OF19",
+  "quiz1": 4.7,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S098",
+  "offeringId": "OF20",
+  "quiz1": 4.4,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S098",
+  "offeringId": "OF21",
+  "quiz1": 4.8,
+  "quiz2": 4.6,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S098",
+  "offeringId": "OF22",
+  "quiz1": 5.0,
+  "quiz2": 4.4,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S098",
+  "offeringId": "OF23",
+  "quiz1": 4.6,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S098",
+  "offeringId": "OF24",
+  "quiz1": 4.9,
+  "quiz2": 3.7,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S099",
+  "offeringId": "OF19",
+  "quiz1": 4.8,
+  "quiz2": 4.2,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S099",
+  "offeringId": "OF20",
+  "quiz1": 4.7,
+  "quiz2": 3.6,
+  "assignment1": 2.8,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S099",
+  "offeringId": "OF21",
+  "quiz1": 2.4,
+  "quiz2": 3.4,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S099",
+  "offeringId": "OF22",
+  "quiz1": 3.8,
+  "quiz2": 3.5,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S099",
+  "offeringId": "OF23",
+  "quiz1": 4.0,
+  "quiz2": 3.6,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S099",
+  "offeringId": "OF24",
+  "quiz1": 3.7,
+  "quiz2": 3.7,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S100",
+  "offeringId": "OF19",
+  "quiz1": 5,
+  "quiz2": 3.5,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S100",
+  "offeringId": "OF20",
+  "quiz1": 5,
+  "quiz2": 3.1,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S100",
+  "offeringId": "OF21",
+  "quiz1": 5,
+  "quiz2": 4.2,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S100",
+  "offeringId": "OF22",
+  "quiz1": 4.4,
+  "quiz2": 2.6,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S100",
+  "offeringId": "OF23",
+  "quiz1": 5,
+  "quiz2": 3.9,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S100",
+  "offeringId": "OF24",
+  "quiz1": 4.1,
+  "quiz2": 4.9,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S101",
+  "offeringId": "OF19",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S101",
+  "offeringId": "OF20",
+  "quiz1": 5,
+  "quiz2": 4.4,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S101",
+  "offeringId": "OF21",
+  "quiz1": 4.6,
+  "quiz2": 4.3,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S101",
+  "offeringId": "OF22",
+  "quiz1": 4.6,
+  "quiz2": 4.0,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S101",
+  "offeringId": "OF23",
+  "quiz1": 4.4,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S101",
+  "offeringId": "OF24",
+  "quiz1": 3.4,
+  "quiz2": 5,
+  "assignment1": 4.8,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S102",
+  "offeringId": "OF19",
+  "quiz1": 3.8,
+  "quiz2": 3.6,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S102",
+  "offeringId": "OF20",
+  "quiz1": 3.6,
+  "quiz2": 4.0,
+  "assignment1": 3.5,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S102",
+  "offeringId": "OF21",
+  "quiz1": 4.2,
+  "quiz2": 5,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S102",
+  "offeringId": "OF22",
+  "quiz1": 3.7,
+  "quiz2": 3.4,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S102",
+  "offeringId": "OF23",
+  "quiz1": 3.6,
+  "quiz2": 3.9,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S102",
+  "offeringId": "OF24",
+  "quiz1": 4.7,
+  "quiz2": 3.4,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S103",
+  "offeringId": "OF19",
+  "quiz1": 3.1,
+  "quiz2": 5.0,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S103",
+  "offeringId": "OF20",
+  "quiz1": 3.6,
+  "quiz2": 4.2,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S103",
+  "offeringId": "OF21",
+  "quiz1": 4.3,
+  "quiz2": 4.3,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S103",
+  "offeringId": "OF22",
+  "quiz1": 3.1,
+  "quiz2": 3.5,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S103",
+  "offeringId": "OF23",
+  "quiz1": 3.8,
+  "quiz2": 4.3,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S103",
+  "offeringId": "OF24",
+  "quiz1": 4.0,
+  "quiz2": 4.3,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S104",
+  "offeringId": "OF19",
+  "quiz1": 2.4,
+  "quiz2": 1.2,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S104",
+  "offeringId": "OF20",
+  "quiz1": 1.3,
+  "quiz2": 2.4,
+  "assignment1": 2.3,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S104",
+  "offeringId": "OF21",
+  "quiz1": 1.1,
+  "quiz2": 3.6,
+  "assignment1": 2.0,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S104",
+  "offeringId": "OF22",
+  "quiz1": 3.6,
+  "quiz2": 3.9,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 11,
+  "final": null
+ },
+ {
+  "studentId": "S104",
+  "offeringId": "OF23",
+  "quiz1": 2.7,
+  "quiz2": 3.7,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S104",
+  "offeringId": "OF24",
+  "quiz1": 3.1,
+  "quiz2": 0.1,
+  "assignment1": 2.4,
+  "assignment2": null,
+  "mid": 10,
+  "final": null
+ },
+ {
+  "studentId": "S105",
+  "offeringId": "OF19",
+  "quiz1": 2.2,
+  "quiz2": 1.4,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S105",
+  "offeringId": "OF20",
+  "quiz1": 2.1,
+  "quiz2": 3.4,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S105",
+  "offeringId": "OF21",
+  "quiz1": 3.4,
+  "quiz2": 3.6,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S105",
+  "offeringId": "OF22",
+  "quiz1": 2.3,
+  "quiz2": 3.9,
+  "assignment1": 4.2,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S105",
+  "offeringId": "OF23",
+  "quiz1": 3.3,
+  "quiz2": 3.5,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S105",
+  "offeringId": "OF24",
+  "quiz1": 4.1,
+  "quiz2": 3.5,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S106",
+  "offeringId": "OF19",
+  "quiz1": 3.6,
+  "quiz2": 5.0,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S106",
+  "offeringId": "OF20",
+  "quiz1": 4.2,
+  "quiz2": 4.3,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S106",
+  "offeringId": "OF21",
+  "quiz1": 4.0,
+  "quiz2": 5,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S106",
+  "offeringId": "OF22",
+  "quiz1": 4.5,
+  "quiz2": 4.6,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S106",
+  "offeringId": "OF23",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S106",
+  "offeringId": "OF24",
+  "quiz1": 5,
+  "quiz2": 4.5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 27,
+  "final": null
+ },
+ {
+  "studentId": "S107",
+  "offeringId": "OF19",
+  "quiz1": 2.3,
+  "quiz2": 1.8,
+  "assignment1": 2.0,
+  "assignment2": null,
+  "mid": 9,
+  "final": null
+ },
+ {
+  "studentId": "S107",
+  "offeringId": "OF20",
+  "quiz1": 1.6,
+  "quiz2": 0.5,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S107",
+  "offeringId": "OF21",
+  "quiz1": 2.6,
+  "quiz2": 0.8,
+  "assignment1": 1.6,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S107",
+  "offeringId": "OF22",
+  "quiz1": 2.6,
+  "quiz2": 1.4,
+  "assignment1": 2.0,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S107",
+  "offeringId": "OF23",
+  "quiz1": 2.2,
+  "quiz2": 0.9,
+  "assignment1": 2.0,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S107",
+  "offeringId": "OF24",
+  "quiz1": 1.2,
+  "quiz2": 1.5,
+  "assignment1": 1.6,
+  "assignment2": null,
+  "mid": 7,
+  "final": null
+ },
+ {
+  "studentId": "S108",
+  "offeringId": "OF19",
+  "quiz1": 2.7,
+  "quiz2": 4.2,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S108",
+  "offeringId": "OF20",
+  "quiz1": 3.1,
+  "quiz2": 4.8,
+  "assignment1": 3.9,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S108",
+  "offeringId": "OF21",
+  "quiz1": 2.0,
+  "quiz2": 3.0,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S108",
+  "offeringId": "OF22",
+  "quiz1": 3.1,
+  "quiz2": 3.5,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S108",
+  "offeringId": "OF23",
+  "quiz1": 1.7,
+  "quiz2": 3.2,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S108",
+  "offeringId": "OF24",
+  "quiz1": 3.9,
+  "quiz2": 3.4,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S109",
+  "offeringId": "OF19",
+  "quiz1": 3.2,
+  "quiz2": 3.7,
+  "assignment1": 2.7,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S109",
+  "offeringId": "OF20",
+  "quiz1": 1.7,
+  "quiz2": 2.9,
+  "assignment1": 2.2,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S109",
+  "offeringId": "OF21",
+  "quiz1": 3.0,
+  "quiz2": 2.7,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S109",
+  "offeringId": "OF22",
+  "quiz1": 1.4,
+  "quiz2": 3.2,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S109",
+  "offeringId": "OF23",
+  "quiz1": 1.6,
+  "quiz2": 1.9,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S109",
+  "offeringId": "OF24",
+  "quiz1": 2.5,
+  "quiz2": 1.8,
+  "assignment1": 3.2,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S110",
+  "offeringId": "OF19",
+  "quiz1": 3.5,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S110",
+  "offeringId": "OF20",
+  "quiz1": 5,
+  "quiz2": 5,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S110",
+  "offeringId": "OF21",
+  "quiz1": 4.0,
+  "quiz2": 4.4,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S110",
+  "offeringId": "OF22",
+  "quiz1": 3.6,
+  "quiz2": 3.4,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S110",
+  "offeringId": "OF23",
+  "quiz1": 3.6,
+  "quiz2": 4.8,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S110",
+  "offeringId": "OF24",
+  "quiz1": 4.2,
+  "quiz2": 5.0,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S111",
+  "offeringId": "OF19",
+  "quiz1": 2.8,
+  "quiz2": 2.2,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S111",
+  "offeringId": "OF20",
+  "quiz1": 3.2,
+  "quiz2": 2.7,
+  "assignment1": 2.6,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S111",
+  "offeringId": "OF21",
+  "quiz1": 4.0,
+  "quiz2": 3.5,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S111",
+  "offeringId": "OF22",
+  "quiz1": 2.4,
+  "quiz2": 1.8,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S111",
+  "offeringId": "OF23",
+  "quiz1": 2.8,
+  "quiz2": 2.5,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S111",
+  "offeringId": "OF24",
+  "quiz1": 3.3,
+  "quiz2": 2.8,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S112",
+  "offeringId": "OF19",
+  "quiz1": 3.1,
+  "quiz2": 2.6,
+  "assignment1": 2.5,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S112",
+  "offeringId": "OF20",
+  "quiz1": 2.1,
+  "quiz2": 2.8,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S112",
+  "offeringId": "OF21",
+  "quiz1": 2.9,
+  "quiz2": 2.3,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S112",
+  "offeringId": "OF22",
+  "quiz1": 1.7,
+  "quiz2": 2.0,
+  "assignment1": 2.2,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S112",
+  "offeringId": "OF23",
+  "quiz1": 3.5,
+  "quiz2": 2.1,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 8,
+  "final": null
+ },
+ {
+  "studentId": "S112",
+  "offeringId": "OF24",
+  "quiz1": 3.6,
+  "quiz2": 2.5,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S113",
+  "offeringId": "OF19",
+  "quiz1": 4.4,
+  "quiz2": 3.3,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S113",
+  "offeringId": "OF20",
+  "quiz1": 3.5,
+  "quiz2": 3.4,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S113",
+  "offeringId": "OF21",
+  "quiz1": 3.1,
+  "quiz2": 4.6,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S113",
+  "offeringId": "OF22",
+  "quiz1": 3.5,
+  "quiz2": 5,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S113",
+  "offeringId": "OF23",
+  "quiz1": 4.3,
+  "quiz2": 3.0,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S113",
+  "offeringId": "OF24",
+  "quiz1": 4.9,
+  "quiz2": 3.2,
+  "assignment1": 4.4,
+  "assignment2": null,
+  "mid": 29,
+  "final": null
+ },
+ {
+  "studentId": "S114",
+  "offeringId": "OF19",
+  "quiz1": 2.8,
+  "quiz2": 3.0,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S114",
+  "offeringId": "OF20",
+  "quiz1": 4.3,
+  "quiz2": 5,
+  "assignment1": 4.9,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S114",
+  "offeringId": "OF21",
+  "quiz1": 2.3,
+  "quiz2": 3.8,
+  "assignment1": 5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S114",
+  "offeringId": "OF22",
+  "quiz1": 3.1,
+  "quiz2": 4.2,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S114",
+  "offeringId": "OF23",
+  "quiz1": 3.9,
+  "quiz2": 1.8,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S114",
+  "offeringId": "OF24",
+  "quiz1": 4.6,
+  "quiz2": 4.7,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S115",
+  "offeringId": "OF19",
+  "quiz1": 1.1,
+  "quiz2": 2.5,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S115",
+  "offeringId": "OF20",
+  "quiz1": 2.3,
+  "quiz2": 3.5,
+  "assignment1": 2.4,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S115",
+  "offeringId": "OF21",
+  "quiz1": 2.7,
+  "quiz2": 2.2,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S115",
+  "offeringId": "OF22",
+  "quiz1": 2.4,
+  "quiz2": 2.6,
+  "assignment1": 3.3,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S115",
+  "offeringId": "OF23",
+  "quiz1": 2.8,
+  "quiz2": 3.4,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S115",
+  "offeringId": "OF24",
+  "quiz1": 3.0,
+  "quiz2": 2.7,
+  "assignment1": 4.0,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S116",
+  "offeringId": "OF19",
+  "quiz1": 4.6,
+  "quiz2": 3.2,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S116",
+  "offeringId": "OF20",
+  "quiz1": 4.0,
+  "quiz2": 3.8,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S116",
+  "offeringId": "OF21",
+  "quiz1": 3.5,
+  "quiz2": 3.1,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S116",
+  "offeringId": "OF22",
+  "quiz1": 3.0,
+  "quiz2": 4.8,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S116",
+  "offeringId": "OF23",
+  "quiz1": 4.9,
+  "quiz2": 3.1,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 25,
+  "final": null
+ },
+ {
+  "studentId": "S116",
+  "offeringId": "OF24",
+  "quiz1": 3.4,
+  "quiz2": 2.5,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 16,
+  "final": null
+ },
+ {
+  "studentId": "S117",
+  "offeringId": "OF19",
+  "quiz1": 3.1,
+  "quiz2": 5,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 24,
+  "final": null
+ },
+ {
+  "studentId": "S117",
+  "offeringId": "OF20",
+  "quiz1": 3.1,
+  "quiz2": 2.8,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S117",
+  "offeringId": "OF21",
+  "quiz1": 5,
+  "quiz2": 2.6,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S117",
+  "offeringId": "OF22",
+  "quiz1": 4.5,
+  "quiz2": 3.5,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S117",
+  "offeringId": "OF23",
+  "quiz1": 3.2,
+  "quiz2": 4.4,
+  "assignment1": 3.7,
+  "assignment2": null,
+  "mid": 22,
+  "final": null
+ },
+ {
+  "studentId": "S117",
+  "offeringId": "OF24",
+  "quiz1": 2.5,
+  "quiz2": 3.8,
+  "assignment1": 4.1,
+  "assignment2": null,
+  "mid": 26,
+  "final": null
+ },
+ {
+  "studentId": "S118",
+  "offeringId": "OF19",
+  "quiz1": 3.7,
+  "quiz2": 2.0,
+  "assignment1": 2.8,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S118",
+  "offeringId": "OF20",
+  "quiz1": 1.9,
+  "quiz2": 2.6,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 23,
+  "final": null
+ },
+ {
+  "studentId": "S118",
+  "offeringId": "OF21",
+  "quiz1": 2.8,
+  "quiz2": 3.6,
+  "assignment1": 2.2,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S118",
+  "offeringId": "OF22",
+  "quiz1": 3.3,
+  "quiz2": 2.5,
+  "assignment1": 2.6,
+  "assignment2": null,
+  "mid": 21,
+  "final": null
+ },
+ {
+  "studentId": "S118",
+  "offeringId": "OF23",
+  "quiz1": 2.6,
+  "quiz2": 1.5,
+  "assignment1": 3.8,
+  "assignment2": null,
+  "mid": 18,
+  "final": null
+ },
+ {
+  "studentId": "S118",
+  "offeringId": "OF24",
+  "quiz1": 2.8,
+  "quiz2": 3.3,
+  "assignment1": 2.2,
+  "assignment2": null,
+  "mid": 17,
+  "final": null
+ },
+ {
+  "studentId": "S119",
+  "offeringId": "OF19",
+  "quiz1": 2.4,
+  "quiz2": 2.5,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S119",
+  "offeringId": "OF20",
+  "quiz1": 3.4,
+  "quiz2": 1.9,
+  "assignment1": 3.1,
+  "assignment2": null,
+  "mid": 15,
+  "final": null
+ },
+ {
+  "studentId": "S119",
+  "offeringId": "OF21",
+  "quiz1": 2.6,
+  "quiz2": 2.3,
+  "assignment1": 3.4,
+  "assignment2": null,
+  "mid": 12,
+  "final": null
+ },
+ {
+  "studentId": "S119",
+  "offeringId": "OF22",
+  "quiz1": 1.7,
+  "quiz2": 2.6,
+  "assignment1": 3.6,
+  "assignment2": null,
+  "mid": 13,
+  "final": null
+ },
+ {
+  "studentId": "S119",
+  "offeringId": "OF23",
+  "quiz1": 2.1,
+  "quiz2": 2.4,
+  "assignment1": 3.0,
+  "assignment2": null,
+  "mid": 14,
+  "final": null
+ },
+ {
+  "studentId": "S119",
+  "offeringId": "OF24",
+  "quiz1": 4.4,
+  "quiz2": 3.2,
+  "assignment1": 2.9,
+  "assignment2": null,
+  "mid": 20,
+  "final": null
+ },
+ {
+  "studentId": "S120",
+  "offeringId": "OF19",
+  "quiz1": 4.0,
+  "quiz2": 3.8,
+  "assignment1": 4.6,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S120",
+  "offeringId": "OF20",
+  "quiz1": 3.3,
+  "quiz2": 4.8,
+  "assignment1": 5.0,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S120",
+  "offeringId": "OF21",
+  "quiz1": 3.9,
+  "quiz2": 5,
+  "assignment1": 4.7,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ },
+ {
+  "studentId": "S120",
+  "offeringId": "OF22",
+  "quiz1": 3.9,
+  "quiz2": 4.8,
+  "assignment1": 4.5,
+  "assignment2": null,
+  "mid": 28,
+  "final": null
+ },
+ {
+  "studentId": "S120",
+  "offeringId": "OF23",
+  "quiz1": 5.0,
+  "quiz2": 3.4,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 19,
+  "final": null
+ },
+ {
+  "studentId": "S120",
+  "offeringId": "OF24",
+  "quiz1": 4.2,
+  "quiz2": 3.0,
+  "assignment1": 4.3,
+  "assignment2": null,
+  "mid": 30,
+  "final": null
+ }
+]

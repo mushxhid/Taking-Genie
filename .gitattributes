@@ -1,0 +1,4 @@
+# Keep Windows line endings for run.bat and Unix line endings for run.sh,
+# so both files work after cloning on any computer.
+*.bat text eol=crlf
+*.sh text eol=lf

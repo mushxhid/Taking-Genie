@@ -1,0 +1,56 @@
+[
+ {
+  "id": "R101",
+  "name": "Room 101",
+  "type": "Classroom",
+  "capacity": 40
+ },
+ {
+  "id": "R102",
+  "name": "Room 102",
+  "type": "Classroom",
+  "capacity": 40
+ },
+ {
+  "id": "R103",
+  "name": "Room 103",
+  "type": "Classroom",
+  "capacity": 40
+ },
+ {
+  "id": "R104",
+  "name": "Room 104",
+  "type": "Classroom",
+  "capacity": 40
+ },
+ {
+  "id": "R201",
+  "name": "Room 201",
+  "type": "Classroom",
+  "capacity": 40
+ },
+ {
+  "id": "L1",
+  "name": "Computer Lab 1",
+  "type": "Lab",
+  "capacity": 35
+ },
+ {
+  "id": "L2",
+  "name": "Computer Lab 2",
+  "type": "Lab",
+  "capacity": 35
+ },
+ {
+  "id": "SH",
+  "name": "Seminar Hall",
+  "type": "Hall",
+  "capacity": 120
+ },
+ {
+  "id": "MR",
+  "name": "Meeting Room",
+  "type": "Meeting Room",
+  "capacity": 12
+ }
+]

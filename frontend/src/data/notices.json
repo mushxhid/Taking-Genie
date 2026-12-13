@@ -1,0 +1,58 @@
+[
+ {
+  "id": "N001",
+  "date": "2026-12-10",
+  "category": "Exams",
+  "title": "Final Term Examinations - Fall 2026",
+  "text": "Final term exams will start from 11 January 2027. The date sheet will be shared on the portal."
+ },
+ {
+  "id": "N002",
+  "date": "2026-12-08",
+  "category": "General",
+  "title": "Winter Vacations",
+  "text": "The college will remain closed from 24 December 2026 to 1 January 2027. Classes resume on 4 January 2027."
+ },
+ {
+  "id": "N003",
+  "date": "2026-12-01",
+  "category": "Academic",
+  "title": "Short Attendance Warning",
+  "text": "Students with attendance below 75% in any course will not be allowed to sit in the final exam of that course."
+ },
+ {
+  "id": "N004",
+  "date": "2026-11-25",
+  "category": "Events",
+  "title": "FYP Proposal Defence",
+  "text": "7th semester groups will defend their FYP proposals on 15 December 2026 in the Seminar Hall."
+ },
+ {
+  "id": "N005",
+  "date": "2026-11-18",
+  "category": "Events",
+  "title": "Annual Sports Gala 2026",
+  "text": "Sports gala will be held from 21 to 23 December. Register with your class representative."
+ },
+ {
+  "id": "N006",
+  "date": "2026-11-05",
+  "category": "General",
+  "title": "Iqbal Day Holiday",
+  "text": "The college will remain closed on Monday 9 November 2026 on account of Iqbal Day."
+ },
+ {
+  "id": "N007",
+  "date": "2026-10-20",
+  "category": "Exams",
+  "title": "Mid Term Exams",
+  "text": "Mid term exams will be held from 26 to 30 October 2026. No regular classes in that week."
+ },
+ {
+  "id": "N008",
+  "date": "2026-09-15",
+  "category": "Fee",
+  "title": "Fee Submission Deadline",
+  "text": "Fall 2026 fee must be paid before 30 September 2026. Late fee of Rs. 50 per day will be charged after that."
+ }
+]

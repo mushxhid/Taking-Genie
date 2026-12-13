@@ -1,0 +1,386 @@
+[
+ {
+  "code": "IT-101",
+  "title": "Introduction to ICT",
+  "shortName": "ICT",
+  "semester": 1,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-102",
+  "title": "Programming Fundamentals",
+  "shortName": "PF",
+  "semester": 1,
+  "creditHours": 4,
+  "hasLab": true
+ },
+ {
+  "code": "MT-101",
+  "title": "Calculus & Analytical Geometry",
+  "shortName": "Calculus",
+  "semester": 1,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "EN-101",
+  "title": "Functional English",
+  "shortName": "English",
+  "semester": 1,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IS-101",
+  "title": "Islamic Studies",
+  "shortName": "Islamiat",
+  "semester": 1,
+  "creditHours": 2,
+  "hasLab": false
+ },
+ {
+  "code": "PH-101",
+  "title": "Applied Physics",
+  "shortName": "Physics",
+  "semester": 1,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-111",
+  "title": "Object Oriented Programming",
+  "shortName": "OOP",
+  "semester": 2,
+  "creditHours": 4,
+  "hasLab": true
+ },
+ {
+  "code": "IT-112",
+  "title": "Discrete Structures",
+  "shortName": "Discrete",
+  "semester": 2,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "MT-111",
+  "title": "Linear Algebra",
+  "shortName": "Linear Algebra",
+  "semester": 2,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "EN-111",
+  "title": "Communication & Presentation Skills",
+  "shortName": "CPS",
+  "semester": 2,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "PK-111",
+  "title": "Pakistan Studies",
+  "shortName": "Pak Studies",
+  "semester": 2,
+  "creditHours": 2,
+  "hasLab": false
+ },
+ {
+  "code": "IT-113",
+  "title": "Digital Logic Design",
+  "shortName": "DLD",
+  "semester": 2,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-201",
+  "title": "Data Structures & Algorithms",
+  "shortName": "DSA",
+  "semester": 3,
+  "creditHours": 4,
+  "hasLab": true
+ },
+ {
+  "code": "IT-202",
+  "title": "Database Systems",
+  "shortName": "Database",
+  "semester": 3,
+  "creditHours": 4,
+  "hasLab": true
+ },
+ {
+  "code": "IT-203",
+  "title": "Computer Organization & Assembly Language",
+  "shortName": "COAL",
+  "semester": 3,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "MT-201",
+  "title": "Probability & Statistics",
+  "shortName": "Stats",
+  "semester": 3,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "EN-201",
+  "title": "Technical & Business Writing",
+  "shortName": "TBW",
+  "semester": 3,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-204",
+  "title": "Software Engineering",
+  "shortName": "SE",
+  "semester": 3,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-211",
+  "title": "Operating Systems",
+  "shortName": "OS",
+  "semester": 4,
+  "creditHours": 4,
+  "hasLab": true
+ },
+ {
+  "code": "IT-212",
+  "title": "Computer Networks",
+  "shortName": "Networks",
+  "semester": 4,
+  "creditHours": 4,
+  "hasLab": true
+ },
+ {
+  "code": "IT-213",
+  "title": "Web Technologies",
+  "shortName": "Web Tech",
+  "semester": 4,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-214",
+  "title": "Human Computer Interaction",
+  "shortName": "HCI",
+  "semester": 4,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-215",
+  "title": "Information Systems",
+  "shortName": "Info Systems",
+  "semester": 4,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "MT-211",
+  "title": "Numerical Computing",
+  "shortName": "Numerical",
+  "semester": 4,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-301",
+  "title": "Web Engineering",
+  "shortName": "Web",
+  "semester": 5,
+  "creditHours": 4,
+  "hasLab": true
+ },
+ {
+  "code": "IT-302",
+  "title": "Artificial Intelligence",
+  "shortName": "AI",
+  "semester": 5,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-303",
+  "title": "Mobile Application Development",
+  "shortName": "MAD",
+  "semester": 5,
+  "creditHours": 4,
+  "hasLab": true
+ },
+ {
+  "code": "IT-304",
+  "title": "Information Security",
+  "shortName": "InfoSec",
+  "semester": 5,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-305",
+  "title": "System Analysis & Design",
+  "shortName": "SAD",
+  "semester": 5,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "MG-301",
+  "title": "Entrepreneurship",
+  "shortName": "Entrepreneurship",
+  "semester": 5,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-311",
+  "title": "Machine Learning",
+  "shortName": "ML",
+  "semester": 6,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-312",
+  "title": "Software Project Management",
+  "shortName": "SPM",
+  "semester": 6,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-313",
+  "title": "Network Administration",
+  "shortName": "Net Admin",
+  "semester": 6,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-314",
+  "title": "Professional Practices",
+  "shortName": "PP",
+  "semester": 6,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-315",
+  "title": "Big Data Analytics",
+  "shortName": "Big Data",
+  "semester": 6,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-316",
+  "title": "Internet of Things",
+  "shortName": "IoT",
+  "semester": 6,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-401",
+  "title": "Final Year Project - I",
+  "shortName": "FYP",
+  "semester": 7,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-402",
+  "title": "Data Science",
+  "shortName": "Data Science",
+  "semester": 7,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-403",
+  "title": "Cyber Security",
+  "shortName": "Cyber",
+  "semester": 7,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-404",
+  "title": "Parallel & Distributed Computing",
+  "shortName": "PDC",
+  "semester": 7,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-405",
+  "title": "IT Infrastructure",
+  "shortName": "ITI",
+  "semester": 7,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-406",
+  "title": "Cloud Computing",
+  "shortName": "Cloud",
+  "semester": 7,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-411",
+  "title": "Final Year Project - II",
+  "shortName": "FYP 2",
+  "semester": 8,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-412",
+  "title": "E-Commerce",
+  "shortName": "E-Commerce",
+  "semester": 8,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-413",
+  "title": "Blockchain Fundamentals",
+  "shortName": "Blockchain",
+  "semester": 8,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-414",
+  "title": "DevOps",
+  "shortName": "DevOps",
+  "semester": 8,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-415",
+  "title": "Business Process Management",
+  "shortName": "BPM",
+  "semester": 8,
+  "creditHours": 3,
+  "hasLab": false
+ },
+ {
+  "code": "IT-416",
+  "title": "Computer Ethics",
+  "shortName": "Ethics",
+  "semester": 8,
+  "creditHours": 2,
+  "hasLab": false
+ }
+]

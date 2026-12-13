@@ -1,0 +1,72 @@
+[
+ {
+  "id": "D1",
+  "title": "Student Handbook 2026 (Sample)",
+  "fileName": "student_handbook_2026.pdf",
+  "type": "Policy",
+  "pages": 24,
+  "uploadedBy": "Admin Office",
+  "uploadedOn": "2026-09-01",
+  "status": "Indexed"
+ },
+ {
+  "id": "D2",
+  "title": "Examination Rules & Regulations (Sample)",
+  "fileName": "exam_rules.pdf",
+  "type": "Policy",
+  "pages": 10,
+  "uploadedBy": "Admin Office",
+  "uploadedOn": "2026-09-01",
+  "status": "Indexed"
+ },
+ {
+  "id": "D3",
+  "title": "Fee & Scholarship Policy (Sample)",
+  "fileName": "fee_policy.pdf",
+  "type": "Policy",
+  "pages": 6,
+  "uploadedBy": "Admin Office",
+  "uploadedOn": "2026-09-01",
+  "status": "Indexed"
+ },
+ {
+  "id": "D4",
+  "title": "Library Rules (Sample)",
+  "fileName": "library_rules.pdf",
+  "type": "Policy",
+  "pages": 4,
+  "uploadedBy": "Admin Office",
+  "uploadedOn": "2026-09-02",
+  "status": "Indexed"
+ },
+ {
+  "id": "D5",
+  "title": "DSA Course Outline - IT-201",
+  "fileName": "dsa_course_outline.pdf",
+  "type": "Syllabus",
+  "pages": 3,
+  "uploadedBy": "Mr. Ali Raza",
+  "uploadedOn": "2026-09-08",
+  "status": "Indexed"
+ },
+ {
+  "id": "D6",
+  "title": "Lecture 4 - Sorting Algorithms (DSA)",
+  "fileName": "dsa_lecture_4_sorting.pdf",
+  "type": "Lecture Slides",
+  "pages": 22,
+  "uploadedBy": "Mr. Ali Raza",
+  "uploadedOn": "2026-10-05",
+  "status": "Indexed"
+ },
+ {
+  "id": "D7",
+  "title": "Database Systems Past Paper - Fall 2025",
+  "fileName": "db_past_paper_fall_2025.pdf",
+  "type": "Past Paper",
+  "pages": 2,
+  "uploadedBy": "Dr. Nadia Farooq",
+  "uploadedOn": "2026-11-02",
+  "status": "Indexed"
+ }
+]

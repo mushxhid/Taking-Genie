@@ -1,0 +1,294 @@
+[
+ {
+  "id": "QZ001",
+  "offeringId": "OF07",
+  "teacherId": "T02",
+  "title": "Quiz 1: Sorting Algorithms",
+  "topic": "sorting",
+  "durationMinutes": 10,
+  "status": "Published",
+  "publishedOn": "2026-11-16",
+  "createdWith": "Portal",
+  "questions": [
+   {
+    "id": "Q01",
+    "topic": "sorting",
+    "question": "What is the worst-case time complexity of Bubble Sort?",
+    "options": [
+     "O(n)",
+     "O(n log n)",
+     "O(n^2)",
+     "O(log n)"
+    ],
+    "answerIndex": 2
+   },
+   {
+    "id": "Q02",
+    "topic": "sorting",
+    "question": "Which sorting algorithm uses the divide and conquer approach?",
+    "options": [
+     "Bubble Sort",
+     "Merge Sort",
+     "Selection Sort",
+     "Insertion Sort"
+    ],
+    "answerIndex": 1
+   },
+   {
+    "id": "Q03",
+    "topic": "sorting",
+    "question": "What is the time complexity of Merge Sort in all cases?",
+    "options": [
+     "O(n^2)",
+     "O(n log n)",
+     "O(n)",
+     "O(1)"
+    ],
+    "answerIndex": 1
+   },
+   {
+    "id": "Q04",
+    "topic": "sorting",
+    "question": "Which sort works best when the array is already almost sorted?",
+    "options": [
+     "Insertion Sort",
+     "Selection Sort",
+     "Quick Sort",
+     "Heap Sort"
+    ],
+    "answerIndex": 0
+   },
+   {
+    "id": "Q05",
+    "topic": "sorting",
+    "question": "In Quick Sort, the element used to divide the array is called the:",
+    "options": [
+     "Key",
+     "Pivot",
+     "Root",
+     "Index"
+    ],
+    "answerIndex": 1
+   }
+  ]
+ },
+ {
+  "id": "QZ002",
+  "offeringId": "OF08",
+  "teacherId": "T05",
+  "title": "Quiz 1: SQL Basics",
+  "topic": "database",
+  "durationMinutes": 10,
+  "status": "Published",
+  "publishedOn": "2026-11-19",
+  "createdWith": "Portal",
+  "questions": [
+   {
+    "id": "Q13",
+    "topic": "database",
+    "question": "Which SQL command is used to get data from a table?",
+    "options": [
+     "INSERT",
+     "UPDATE",
+     "SELECT",
+     "DELETE"
+    ],
+    "answerIndex": 2
+   },
+   {
+    "id": "Q14",
+    "topic": "database",
+    "question": "A primary key must be:",
+    "options": [
+     "Unique and not null",
+     "Always a number",
+     "Repeated",
+     "Optional"
+    ],
+    "answerIndex": 0
+   },
+   {
+    "id": "Q15",
+    "topic": "database",
+    "question": "Which normal form removes partial dependency?",
+    "options": [
+     "1NF",
+     "2NF",
+     "3NF",
+     "BCNF"
+    ],
+    "answerIndex": 1
+   },
+   {
+    "id": "Q16",
+    "topic": "database",
+    "question": "Which clause is used to filter rows in SQL?",
+    "options": [
+     "ORDER BY",
+     "GROUP BY",
+     "WHERE",
+     "JOIN"
+    ],
+    "answerIndex": 2
+   },
+   {
+    "id": "Q17",
+    "topic": "database",
+    "question": "A foreign key is used to:",
+    "options": [
+     "Link two tables",
+     "Sort data",
+     "Delete a table",
+     "Make a backup"
+    ],
+    "answerIndex": 0
+   }
+  ]
+ },
+ {
+  "id": "QZ003",
+  "offeringId": "OF13",
+  "teacherId": "T04",
+  "title": "Quiz 1: HTML, CSS & React",
+  "topic": "web",
+  "durationMinutes": 10,
+  "status": "Published",
+  "publishedOn": "2026-11-22",
+  "createdWith": "Portal",
+  "questions": [
+   {
+    "id": "Q19",
+    "topic": "web",
+    "question": "HTML stands for:",
+    "options": [
+     "Hyper Text Markup Language",
+     "High Text Machine Language",
+     "Hyper Tool Multi Language",
+     "Home Text Markup Language"
+    ],
+    "answerIndex": 0
+   },
+   {
+    "id": "Q20",
+    "topic": "web",
+    "question": "Which HTML tag creates a hyperlink?",
+    "options": [
+     "<link>",
+     "<a>",
+     "<href>",
+     "<url>"
+    ],
+    "answerIndex": 1
+   },
+   {
+    "id": "Q21",
+    "topic": "web",
+    "question": "In React, which hook stores state in a function component?",
+    "options": [
+     "useEffect",
+     "useState",
+     "useRoute",
+     "useData"
+    ],
+    "answerIndex": 1
+   },
+   {
+    "id": "Q22",
+    "topic": "web",
+    "question": "Which CSS property changes the text color?",
+    "options": [
+     "font-color",
+     "text-color",
+     "color",
+     "background"
+    ],
+    "answerIndex": 2
+   },
+   {
+    "id": "Q23",
+    "topic": "web",
+    "question": "Which HTTP method is normally used to send form data to create a record?",
+    "options": [
+     "GET",
+     "POST",
+     "HEAD",
+     "TRACE"
+    ],
+    "answerIndex": 1
+   }
+  ]
+ },
+ {
+  "id": "QZ004",
+  "offeringId": "OF21",
+  "teacherId": "T08",
+  "title": "Quiz 1: Security Basics",
+  "topic": "security",
+  "durationMinutes": 10,
+  "status": "Published",
+  "publishedOn": "2026-11-25",
+  "createdWith": "Portal",
+  "questions": [
+   {
+    "id": "Q31",
+    "topic": "security",
+    "question": "Which of these is the strongest password?",
+    "options": [
+     "123456",
+     "password",
+     "Ali2005",
+     "T@lk!y#2026Gen"
+    ],
+    "answerIndex": 3
+   },
+   {
+    "id": "Q32",
+    "topic": "security",
+    "question": "Phishing is an attack that mainly tries to:",
+    "options": [
+     "Steal information by tricking users",
+     "Cool down the CPU",
+     "Speed up the network",
+     "Compress files"
+    ],
+    "answerIndex": 0
+   },
+   {
+    "id": "Q33",
+    "topic": "security",
+    "question": "HTTPS uses which protocol for encryption?",
+    "options": [
+     "FTP",
+     "TLS/SSL",
+     "SMTP",
+     "UDP"
+    ],
+    "answerIndex": 1
+   },
+   {
+    "id": "Q34",
+    "topic": "security",
+    "question": "A firewall is used to:",
+    "options": [
+     "Control network traffic",
+     "Print documents",
+     "Store passwords",
+     "Increase RAM"
+    ],
+    "answerIndex": 0
+   },
+   {
+    "id": "Q35",
+    "topic": "security",
+    "question": "Which malware locks your files and asks for money?",
+    "options": [
+     "Worm",
+     "Spyware",
+     "Ransomware",
+     "Adware"
+    ],
+    "answerIndex": 2
+   }
+  ]
+ }
+]

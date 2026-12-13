@@ -1,0 +1,32 @@
+[
+ {
+  "id": "MT001",
+  "teacherId": "T02",
+  "studentId": "S061",
+  "studentName": "Ali Malik",
+  "date": "2026-12-16",
+  "startTime": "11:30",
+  "purpose": "Discuss DSA assignment",
+  "status": "Pending"
+ },
+ {
+  "id": "MT002",
+  "teacherId": "T01",
+  "studentId": "S096",
+  "studentName": "Sidra Siddiqui",
+  "date": "2026-12-15",
+  "startTime": "13:00",
+  "purpose": "FYP idea approval",
+  "status": "Accepted"
+ },
+ {
+  "id": "MT003",
+  "teacherId": "T05",
+  "studentId": "S036",
+  "studentName": "Sidra Hashmi",
+  "date": "2026-12-17",
+  "startTime": "11:30",
+  "purpose": "Database project help",
+  "status": "Pending"
+ }
+]

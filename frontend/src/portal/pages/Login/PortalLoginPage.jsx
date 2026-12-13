@@ -1,0 +1,37 @@
+// FILE: src/portal/pages/Login/PortalLoginPage.jsx
+// PURPOSE: Login page of the Campus Portal (admin, teacher, student).
+//          After login, each role goes to its own dashboard.
+
+import { useNavigate, Link } from 'react-router-dom'
+import CollegeHeader from '../../../shared/components/CollegeHeader.jsx'
+import LoginForm from '../../../shared/components/LoginForm.jsx'
+
+// Page component: React calls this function and shows the JSX (HTML-like code) it returns.
+// A page only puts its sections in order; each section is its own file.
+function PortalLoginPage() {
+  const navigate = useNavigate()
+
+  // Called after a successful login: open the dashboard of the user's role.
+  function goToDashboard(user) {
+    // admin -> /portal/admin, teacher -> /portal/teacher, student -> /portal/student
+    navigate('/portal/' + user.role)
+  }
+
+  return (
+    <div>
+      <CollegeHeader />
+      <div className="login-page">
+        <div className="login-box">
+          <h1 className="h5 fw-semibold mb-1">Sign in to Campus Portal</h1>
+          <p className="text-muted small mb-4">Use your college email or registration number.</p>
+          <LoginForm roles={['admin', 'teacher', 'student']} onLoginSuccess={goToDashboard} buttonClass="btn-primary" />
+          <div className="mt-3 small">
+            <Link to="/">Back to home</Link>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default PortalLoginPage

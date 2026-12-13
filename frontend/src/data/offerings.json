@@ -1,0 +1,194 @@
+[
+ {
+  "id": "OF01",
+  "courseCode": "IT-101",
+  "teacherId": "T07",
+  "semester": 1,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF02",
+  "courseCode": "IT-102",
+  "teacherId": "T02",
+  "semester": 1,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF03",
+  "courseCode": "MT-101",
+  "teacherId": "T15",
+  "semester": 1,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF04",
+  "courseCode": "EN-101",
+  "teacherId": "T14",
+  "semester": 1,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF05",
+  "courseCode": "IS-101",
+  "teacherId": "T16",
+  "semester": 1,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF06",
+  "courseCode": "PH-101",
+  "teacherId": "T13",
+  "semester": 1,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF07",
+  "courseCode": "IT-201",
+  "teacherId": "T02",
+  "semester": 3,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF08",
+  "courseCode": "IT-202",
+  "teacherId": "T05",
+  "semester": 3,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF09",
+  "courseCode": "IT-203",
+  "teacherId": "T13",
+  "semester": 3,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF10",
+  "courseCode": "MT-201",
+  "teacherId": "T15",
+  "semester": 3,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF11",
+  "courseCode": "EN-201",
+  "teacherId": "T14",
+  "semester": 3,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF12",
+  "courseCode": "IT-204",
+  "teacherId": "T09",
+  "semester": 3,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF13",
+  "courseCode": "IT-301",
+  "teacherId": "T04",
+  "semester": 5,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF14",
+  "courseCode": "IT-302",
+  "teacherId": "T01",
+  "semester": 5,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF15",
+  "courseCode": "IT-303",
+  "teacherId": "T11",
+  "semester": 5,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF16",
+  "courseCode": "IT-304",
+  "teacherId": "T08",
+  "semester": 5,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF17",
+  "courseCode": "IT-305",
+  "teacherId": "T09",
+  "semester": 5,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF18",
+  "courseCode": "MG-301",
+  "teacherId": "T12",
+  "semester": 5,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF19",
+  "courseCode": "IT-401",
+  "teacherId": "T01",
+  "semester": 7,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF20",
+  "courseCode": "IT-402",
+  "teacherId": "T05",
+  "semester": 7,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF21",
+  "courseCode": "IT-403",
+  "teacherId": "T08",
+  "semester": 7,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF22",
+  "courseCode": "IT-404",
+  "teacherId": "T03",
+  "semester": 7,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF23",
+  "courseCode": "IT-405",
+  "teacherId": "T10",
+  "semester": 7,
+  "section": "A",
+  "session": "Fall 2026"
+ },
+ {
+  "id": "OF24",
+  "courseCode": "IT-406",
+  "teacherId": "T06",
+  "semester": 7,
+  "section": "A",
+  "session": "Fall 2026"
+ }
+]

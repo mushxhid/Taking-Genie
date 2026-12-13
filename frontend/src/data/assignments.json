@@ -1,0 +1,386 @@
+[
+ {
+  "id": "AG001",
+  "offeringId": "OF01",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-09",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG002",
+  "offeringId": "OF01",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-16",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG003",
+  "offeringId": "OF02",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-10",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG004",
+  "offeringId": "OF02",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-17",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG005",
+  "offeringId": "OF03",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-11",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG006",
+  "offeringId": "OF03",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-18",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG007",
+  "offeringId": "OF04",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-12",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG008",
+  "offeringId": "OF04",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-19",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG009",
+  "offeringId": "OF05",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-13",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG010",
+  "offeringId": "OF05",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-20",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG011",
+  "offeringId": "OF06",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-14",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG012",
+  "offeringId": "OF06",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-16",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG013",
+  "offeringId": "OF07",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-09",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG014",
+  "offeringId": "OF07",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-17",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG015",
+  "offeringId": "OF08",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-10",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG016",
+  "offeringId": "OF08",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-18",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG017",
+  "offeringId": "OF09",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-11",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG018",
+  "offeringId": "OF09",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-19",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG019",
+  "offeringId": "OF10",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-12",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG020",
+  "offeringId": "OF10",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-20",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG021",
+  "offeringId": "OF11",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-13",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG022",
+  "offeringId": "OF11",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-16",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG023",
+  "offeringId": "OF12",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-14",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG024",
+  "offeringId": "OF12",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-17",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG025",
+  "offeringId": "OF13",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-09",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG026",
+  "offeringId": "OF13",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-18",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG027",
+  "offeringId": "OF14",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-10",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG028",
+  "offeringId": "OF14",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-19",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG029",
+  "offeringId": "OF15",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-11",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG030",
+  "offeringId": "OF15",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-20",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG031",
+  "offeringId": "OF16",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-12",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG032",
+  "offeringId": "OF16",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-16",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG033",
+  "offeringId": "OF17",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-13",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG034",
+  "offeringId": "OF17",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-17",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG035",
+  "offeringId": "OF18",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-14",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG036",
+  "offeringId": "OF18",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-18",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG037",
+  "offeringId": "OF19",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-09",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG038",
+  "offeringId": "OF19",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-19",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG039",
+  "offeringId": "OF20",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-10",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG040",
+  "offeringId": "OF20",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-20",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG041",
+  "offeringId": "OF21",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-11",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG042",
+  "offeringId": "OF21",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-16",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG043",
+  "offeringId": "OF22",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-12",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG044",
+  "offeringId": "OF22",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-17",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG045",
+  "offeringId": "OF23",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-13",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG046",
+  "offeringId": "OF23",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-18",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG047",
+  "offeringId": "OF24",
+  "title": "Assignment 1",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-10-14",
+  "totalMarks": 5
+ },
+ {
+  "id": "AG048",
+  "offeringId": "OF24",
+  "title": "Assignment 2",
+  "description": "Solve all the questions discussed in class. Submit one PDF file.",
+  "dueDate": "2026-12-19",
+  "totalMarks": 5
+ }
+]

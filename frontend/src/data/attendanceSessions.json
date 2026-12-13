@@ -1,0 +1,6866 @@
+[
+ {
+  "id": "AS0001",
+  "offeringId": "OF01",
+  "date": "2026-09-07",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S003",
+   "S020",
+   "S022",
+   "S026"
+  ]
+ },
+ {
+  "id": "AS0002",
+  "offeringId": "OF02",
+  "date": "2026-09-07",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S007",
+   "S020",
+   "S021",
+   "S027",
+   "S030"
+  ]
+ },
+ {
+  "id": "AS0003",
+  "offeringId": "OF04",
+  "date": "2026-09-07",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S003",
+   "S006",
+   "S009",
+   "S016",
+   "S024",
+   "S025",
+   "S030"
+  ]
+ },
+ {
+  "id": "AS0004",
+  "offeringId": "OF08",
+  "date": "2026-09-07",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S041",
+   "S043",
+   "S056",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0005",
+  "offeringId": "OF11",
+  "date": "2026-09-07",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S031",
+   "S043",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0006",
+  "offeringId": "OF12",
+  "date": "2026-09-07",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S042"
+  ]
+ },
+ {
+  "id": "AS0007",
+  "offeringId": "OF13",
+  "date": "2026-09-07",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S070",
+   "S089"
+  ]
+ },
+ {
+  "id": "AS0008",
+  "offeringId": "OF14",
+  "date": "2026-09-07",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S087"
+  ]
+ },
+ {
+  "id": "AS0009",
+  "offeringId": "OF21",
+  "date": "2026-09-07",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S100",
+   "S101",
+   "S104",
+   "S109"
+  ]
+ },
+ {
+  "id": "AS0010",
+  "offeringId": "OF23",
+  "date": "2026-09-07",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S094",
+   "S098",
+   "S108",
+   "S109"
+  ]
+ },
+ {
+  "id": "AS0011",
+  "offeringId": "OF06",
+  "date": "2026-09-08",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S004",
+   "S006",
+   "S015",
+   "S023"
+  ]
+ },
+ {
+  "id": "AS0012",
+  "offeringId": "OF09",
+  "date": "2026-09-08",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S051"
+  ]
+ },
+ {
+  "id": "AS0013",
+  "offeringId": "OF10",
+  "date": "2026-09-08",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S035",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0014",
+  "offeringId": "OF12",
+  "date": "2026-09-08",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S034",
+   "S041",
+   "S051",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0015",
+  "offeringId": "OF15",
+  "date": "2026-09-08",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S066",
+   "S075"
+  ]
+ },
+ {
+  "id": "AS0016",
+  "offeringId": "OF17",
+  "date": "2026-09-08",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S066",
+   "S088",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0017",
+  "offeringId": "OF18",
+  "date": "2026-09-08",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S072",
+   "S077",
+   "S079",
+   "S080"
+  ]
+ },
+ {
+  "id": "AS0018",
+  "offeringId": "OF19",
+  "date": "2026-09-08",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S098",
+   "S109",
+   "S113",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0019",
+  "offeringId": "OF21",
+  "date": "2026-09-08",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S091",
+   "S092",
+   "S094",
+   "S104",
+   "S110",
+   "S113",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0020",
+  "offeringId": "OF04",
+  "date": "2026-09-09",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S001",
+   "S003",
+   "S007",
+   "S009",
+   "S020",
+   "S023",
+   "S025",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0021",
+  "offeringId": "OF05",
+  "date": "2026-09-09",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S001",
+   "S006",
+   "S007",
+   "S009",
+   "S023",
+   "S024",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0022",
+  "offeringId": "OF07",
+  "date": "2026-09-09",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S035",
+   "S043",
+   "S058"
+  ]
+ },
+ {
+  "id": "AS0023",
+  "offeringId": "OF11",
+  "date": "2026-09-09",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S039",
+   "S049",
+   "S051",
+   "S053",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0024",
+  "offeringId": "OF13",
+  "date": "2026-09-09",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S066",
+   "S072"
+  ]
+ },
+ {
+  "id": "AS0025",
+  "offeringId": "OF16",
+  "date": "2026-09-09",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S076",
+   "S078",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0026",
+  "offeringId": "OF18",
+  "date": "2026-09-09",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0027",
+  "offeringId": "OF20",
+  "date": "2026-09-09",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S110",
+   "S115"
+  ]
+ },
+ {
+  "id": "AS0028",
+  "offeringId": "OF22",
+  "date": "2026-09-09",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S097",
+   "S109",
+   "S113",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0029",
+  "offeringId": "OF23",
+  "date": "2026-09-09",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S091",
+   "S103",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0030",
+  "offeringId": "OF24",
+  "date": "2026-09-09",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S100",
+   "S116",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0031",
+  "offeringId": "OF01",
+  "date": "2026-09-10",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S017",
+   "S020",
+   "S024",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0032",
+  "offeringId": "OF02",
+  "date": "2026-09-10",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S006",
+   "S007",
+   "S009",
+   "S013",
+   "S019",
+   "S020",
+   "S022",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0033",
+  "offeringId": "OF03",
+  "date": "2026-09-10",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S003",
+   "S005",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0034",
+  "offeringId": "OF08",
+  "date": "2026-09-10",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S036",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0035",
+  "offeringId": "OF10",
+  "date": "2026-09-10",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S050",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0036",
+  "offeringId": "OF14",
+  "date": "2026-09-10",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S064",
+   "S081",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0037",
+  "offeringId": "OF16",
+  "date": "2026-09-10",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S071",
+   "S081"
+  ]
+ },
+ {
+  "id": "AS0038",
+  "offeringId": "OF19",
+  "date": "2026-09-10",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S093",
+   "S094",
+   "S104",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0039",
+  "offeringId": "OF20",
+  "date": "2026-09-10",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S101",
+   "S105",
+   "S114",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0040",
+  "offeringId": "OF03",
+  "date": "2026-09-11",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S001",
+   "S002",
+   "S003",
+   "S006",
+   "S019",
+   "S020",
+   "S024",
+   "S026"
+  ]
+ },
+ {
+  "id": "AS0041",
+  "offeringId": "OF05",
+  "date": "2026-09-11",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S006",
+   "S009"
+  ]
+ },
+ {
+  "id": "AS0042",
+  "offeringId": "OF06",
+  "date": "2026-09-11",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S013",
+   "S020",
+   "S024",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0043",
+  "offeringId": "OF07",
+  "date": "2026-09-11",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S038",
+   "S042",
+   "S043",
+   "S049",
+   "S058"
+  ]
+ },
+ {
+  "id": "AS0044",
+  "offeringId": "OF09",
+  "date": "2026-09-11",
+  "startTime": "11:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0045",
+  "offeringId": "OF15",
+  "date": "2026-09-11",
+  "startTime": "08:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0046",
+  "offeringId": "OF17",
+  "date": "2026-09-11",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S071",
+   "S072",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0047",
+  "offeringId": "OF22",
+  "date": "2026-09-11",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S107"
+  ]
+ },
+ {
+  "id": "AS0048",
+  "offeringId": "OF24",
+  "date": "2026-09-11",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S104",
+   "S105",
+   "S106",
+   "S109",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0049",
+  "offeringId": "OF01",
+  "date": "2026-09-14",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S001",
+   "S003",
+   "S009",
+   "S010",
+   "S011",
+   "S012",
+   "S018",
+   "S020",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0050",
+  "offeringId": "OF02",
+  "date": "2026-09-14",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S003",
+   "S007",
+   "S013",
+   "S019",
+   "S022",
+   "S024",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0051",
+  "offeringId": "OF04",
+  "date": "2026-09-14",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S003",
+   "S010",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0052",
+  "offeringId": "OF08",
+  "date": "2026-09-14",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S035",
+   "S050"
+  ]
+ },
+ {
+  "id": "AS0053",
+  "offeringId": "OF11",
+  "date": "2026-09-14",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S032",
+   "S035",
+   "S042"
+  ]
+ },
+ {
+  "id": "AS0054",
+  "offeringId": "OF12",
+  "date": "2026-09-14",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S032",
+   "S033",
+   "S034",
+   "S048",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0055",
+  "offeringId": "OF13",
+  "date": "2026-09-14",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S065",
+   "S077",
+   "S078"
+  ]
+ },
+ {
+  "id": "AS0056",
+  "offeringId": "OF14",
+  "date": "2026-09-14",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S061",
+   "S070",
+   "S086",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0057",
+  "offeringId": "OF21",
+  "date": "2026-09-14",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S093",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0058",
+  "offeringId": "OF23",
+  "date": "2026-09-14",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S104",
+   "S108",
+   "S111"
+  ]
+ },
+ {
+  "id": "AS0059",
+  "offeringId": "OF06",
+  "date": "2026-09-15",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S004",
+   "S006",
+   "S010",
+   "S023",
+   "S024",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0060",
+  "offeringId": "OF09",
+  "date": "2026-09-15",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S034",
+   "S049"
+  ]
+ },
+ {
+  "id": "AS0061",
+  "offeringId": "OF10",
+  "date": "2026-09-15",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S033",
+   "S039",
+   "S043",
+   "S044",
+   "S049"
+  ]
+ },
+ {
+  "id": "AS0062",
+  "offeringId": "OF12",
+  "date": "2026-09-15",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S035",
+   "S042",
+   "S043",
+   "S051",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0063",
+  "offeringId": "OF15",
+  "date": "2026-09-15",
+  "startTime": "10:00",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0064",
+  "offeringId": "OF17",
+  "date": "2026-09-15",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0065",
+  "offeringId": "OF18",
+  "date": "2026-09-15",
+  "startTime": "08:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0066",
+  "offeringId": "OF19",
+  "date": "2026-09-15",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0067",
+  "offeringId": "OF21",
+  "date": "2026-09-15",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S094",
+   "S109",
+   "S113",
+   "S118"
+  ]
+ },
+ {
+  "id": "AS0068",
+  "offeringId": "OF04",
+  "date": "2026-09-16",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S001",
+   "S009",
+   "S010",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0069",
+  "offeringId": "OF05",
+  "date": "2026-09-16",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S002",
+   "S006",
+   "S009",
+   "S013"
+  ]
+ },
+ {
+  "id": "AS0070",
+  "offeringId": "OF07",
+  "date": "2026-09-16",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S039",
+   "S045",
+   "S050"
+  ]
+ },
+ {
+  "id": "AS0071",
+  "offeringId": "OF11",
+  "date": "2026-09-16",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0072",
+  "offeringId": "OF13",
+  "date": "2026-09-16",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S062",
+   "S089"
+  ]
+ },
+ {
+  "id": "AS0073",
+  "offeringId": "OF16",
+  "date": "2026-09-16",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S076"
+  ]
+ },
+ {
+  "id": "AS0074",
+  "offeringId": "OF18",
+  "date": "2026-09-16",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S063",
+   "S066",
+   "S071",
+   "S074"
+  ]
+ },
+ {
+  "id": "AS0075",
+  "offeringId": "OF20",
+  "date": "2026-09-16",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S093",
+   "S100",
+   "S105",
+   "S108"
+  ]
+ },
+ {
+  "id": "AS0076",
+  "offeringId": "OF22",
+  "date": "2026-09-16",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S097",
+   "S104",
+   "S115"
+  ]
+ },
+ {
+  "id": "AS0077",
+  "offeringId": "OF23",
+  "date": "2026-09-16",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S091",
+   "S092",
+   "S095",
+   "S097",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0078",
+  "offeringId": "OF24",
+  "date": "2026-09-16",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S094",
+   "S104",
+   "S105",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0079",
+  "offeringId": "OF01",
+  "date": "2026-09-17",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S001",
+   "S003",
+   "S008",
+   "S013"
+  ]
+ },
+ {
+  "id": "AS0080",
+  "offeringId": "OF02",
+  "date": "2026-09-17",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S009",
+   "S013"
+  ]
+ },
+ {
+  "id": "AS0081",
+  "offeringId": "OF03",
+  "date": "2026-09-17",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S004",
+   "S006",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0082",
+  "offeringId": "OF08",
+  "date": "2026-09-17",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S031",
+   "S049"
+  ]
+ },
+ {
+  "id": "AS0083",
+  "offeringId": "OF10",
+  "date": "2026-09-17",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0084",
+  "offeringId": "OF14",
+  "date": "2026-09-17",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S068",
+   "S076"
+  ]
+ },
+ {
+  "id": "AS0085",
+  "offeringId": "OF16",
+  "date": "2026-09-17",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0086",
+  "offeringId": "OF19",
+  "date": "2026-09-17",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S104",
+   "S108"
+  ]
+ },
+ {
+  "id": "AS0087",
+  "offeringId": "OF20",
+  "date": "2026-09-17",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S094",
+   "S104",
+   "S112"
+  ]
+ },
+ {
+  "id": "AS0088",
+  "offeringId": "OF03",
+  "date": "2026-09-18",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S001",
+   "S002",
+   "S006",
+   "S012",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0089",
+  "offeringId": "OF05",
+  "date": "2026-09-18",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S004",
+   "S007",
+   "S020",
+   "S022",
+   "S024",
+   "S026"
+  ]
+ },
+ {
+  "id": "AS0090",
+  "offeringId": "OF06",
+  "date": "2026-09-18",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S003",
+   "S009",
+   "S020",
+   "S023",
+   "S025",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0091",
+  "offeringId": "OF07",
+  "date": "2026-09-18",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S031",
+   "S038",
+   "S046",
+   "S057",
+   "S060"
+  ]
+ },
+ {
+  "id": "AS0092",
+  "offeringId": "OF09",
+  "date": "2026-09-18",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S044",
+   "S051",
+   "S052",
+   "S055",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0093",
+  "offeringId": "OF15",
+  "date": "2026-09-18",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S068",
+   "S069",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0094",
+  "offeringId": "OF17",
+  "date": "2026-09-18",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S078",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0095",
+  "offeringId": "OF22",
+  "date": "2026-09-18",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S100",
+   "S104",
+   "S107",
+   "S118"
+  ]
+ },
+ {
+  "id": "AS0096",
+  "offeringId": "OF24",
+  "date": "2026-09-18",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S097",
+   "S099",
+   "S104",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0097",
+  "offeringId": "OF01",
+  "date": "2026-09-21",
+  "startTime": "10:00",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0098",
+  "offeringId": "OF02",
+  "date": "2026-09-21",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S007",
+   "S008",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0099",
+  "offeringId": "OF04",
+  "date": "2026-09-21",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S006",
+   "S009"
+  ]
+ },
+ {
+  "id": "AS0100",
+  "offeringId": "OF08",
+  "date": "2026-09-21",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S044",
+   "S049",
+   "S053",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0101",
+  "offeringId": "OF11",
+  "date": "2026-09-21",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S044"
+  ]
+ },
+ {
+  "id": "AS0102",
+  "offeringId": "OF12",
+  "date": "2026-09-21",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S035",
+   "S036"
+  ]
+ },
+ {
+  "id": "AS0103",
+  "offeringId": "OF13",
+  "date": "2026-09-21",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S062",
+   "S068",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0104",
+  "offeringId": "OF14",
+  "date": "2026-09-21",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S061",
+   "S066",
+   "S072",
+   "S075",
+   "S077",
+   "S088",
+   "S089"
+  ]
+ },
+ {
+  "id": "AS0105",
+  "offeringId": "OF21",
+  "date": "2026-09-21",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S102",
+   "S104",
+   "S108",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0106",
+  "offeringId": "OF23",
+  "date": "2026-09-21",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S099",
+   "S100",
+   "S102",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0107",
+  "offeringId": "OF06",
+  "date": "2026-09-22",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S021",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0108",
+  "offeringId": "OF09",
+  "date": "2026-09-22",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S036",
+   "S041",
+   "S049"
+  ]
+ },
+ {
+  "id": "AS0109",
+  "offeringId": "OF10",
+  "date": "2026-09-22",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S032",
+   "S051"
+  ]
+ },
+ {
+  "id": "AS0110",
+  "offeringId": "OF12",
+  "date": "2026-09-22",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S050",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0111",
+  "offeringId": "OF15",
+  "date": "2026-09-22",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S064",
+   "S068",
+   "S078"
+  ]
+ },
+ {
+  "id": "AS0112",
+  "offeringId": "OF17",
+  "date": "2026-09-22",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S068",
+   "S073",
+   "S075",
+   "S076",
+   "S077",
+   "S089"
+  ]
+ },
+ {
+  "id": "AS0113",
+  "offeringId": "OF18",
+  "date": "2026-09-22",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S061",
+   "S063",
+   "S068",
+   "S070",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0114",
+  "offeringId": "OF19",
+  "date": "2026-09-22",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S100",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0115",
+  "offeringId": "OF21",
+  "date": "2026-09-22",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S095",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0116",
+  "offeringId": "OF04",
+  "date": "2026-09-23",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S005",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0117",
+  "offeringId": "OF05",
+  "date": "2026-09-23",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S005"
+  ]
+ },
+ {
+  "id": "AS0118",
+  "offeringId": "OF07",
+  "date": "2026-09-23",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0119",
+  "offeringId": "OF11",
+  "date": "2026-09-23",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S031"
+  ]
+ },
+ {
+  "id": "AS0120",
+  "offeringId": "OF13",
+  "date": "2026-09-23",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S061",
+   "S063",
+   "S071"
+  ]
+ },
+ {
+  "id": "AS0121",
+  "offeringId": "OF16",
+  "date": "2026-09-23",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S062",
+   "S068",
+   "S074"
+  ]
+ },
+ {
+  "id": "AS0122",
+  "offeringId": "OF18",
+  "date": "2026-09-23",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S068",
+   "S072",
+   "S076",
+   "S079"
+  ]
+ },
+ {
+  "id": "AS0123",
+  "offeringId": "OF20",
+  "date": "2026-09-23",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S104",
+   "S105",
+   "S111",
+   "S116",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0124",
+  "offeringId": "OF22",
+  "date": "2026-09-23",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S101"
+  ]
+ },
+ {
+  "id": "AS0125",
+  "offeringId": "OF23",
+  "date": "2026-09-23",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S097",
+   "S104",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0126",
+  "offeringId": "OF24",
+  "date": "2026-09-23",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S098",
+   "S105",
+   "S109",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0127",
+  "offeringId": "OF01",
+  "date": "2026-09-24",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S003",
+   "S014",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0128",
+  "offeringId": "OF02",
+  "date": "2026-09-24",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S010",
+   "S012",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0129",
+  "offeringId": "OF03",
+  "date": "2026-09-24",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S006",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0130",
+  "offeringId": "OF08",
+  "date": "2026-09-24",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S043",
+   "S055",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0131",
+  "offeringId": "OF10",
+  "date": "2026-09-24",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S032",
+   "S036",
+   "S042",
+   "S045",
+   "S051",
+   "S053"
+  ]
+ },
+ {
+  "id": "AS0132",
+  "offeringId": "OF14",
+  "date": "2026-09-24",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S061"
+  ]
+ },
+ {
+  "id": "AS0133",
+  "offeringId": "OF16",
+  "date": "2026-09-24",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S070",
+   "S076",
+   "S077",
+   "S081",
+   "S083"
+  ]
+ },
+ {
+  "id": "AS0134",
+  "offeringId": "OF19",
+  "date": "2026-09-24",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S098",
+   "S109",
+   "S112",
+   "S116",
+   "S119",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0135",
+  "offeringId": "OF20",
+  "date": "2026-09-24",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S094",
+   "S107",
+   "S115"
+  ]
+ },
+ {
+  "id": "AS0136",
+  "offeringId": "OF03",
+  "date": "2026-09-25",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S005",
+   "S007",
+   "S021",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0137",
+  "offeringId": "OF05",
+  "date": "2026-09-25",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S006"
+  ]
+ },
+ {
+  "id": "AS0138",
+  "offeringId": "OF06",
+  "date": "2026-09-25",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S001",
+   "S003",
+   "S010",
+   "S014",
+   "S017",
+   "S020",
+   "S024",
+   "S026"
+  ]
+ },
+ {
+  "id": "AS0139",
+  "offeringId": "OF07",
+  "date": "2026-09-25",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S044",
+   "S051"
+  ]
+ },
+ {
+  "id": "AS0140",
+  "offeringId": "OF09",
+  "date": "2026-09-25",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S035",
+   "S046",
+   "S050",
+   "S053"
+  ]
+ },
+ {
+  "id": "AS0141",
+  "offeringId": "OF15",
+  "date": "2026-09-25",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S070",
+   "S072",
+   "S079"
+  ]
+ },
+ {
+  "id": "AS0142",
+  "offeringId": "OF17",
+  "date": "2026-09-25",
+  "startTime": "13:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0143",
+  "offeringId": "OF22",
+  "date": "2026-09-25",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S108"
+  ]
+ },
+ {
+  "id": "AS0144",
+  "offeringId": "OF24",
+  "date": "2026-09-25",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S091",
+   "S094",
+   "S098",
+   "S101",
+   "S104",
+   "S105"
+  ]
+ },
+ {
+  "id": "AS0145",
+  "offeringId": "OF01",
+  "date": "2026-09-28",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S006",
+   "S011",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0146",
+  "offeringId": "OF02",
+  "date": "2026-09-28",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S007",
+   "S009",
+   "S011",
+   "S019",
+   "S025",
+   "S030"
+  ]
+ },
+ {
+  "id": "AS0147",
+  "offeringId": "OF04",
+  "date": "2026-09-28",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S013"
+  ]
+ },
+ {
+  "id": "AS0148",
+  "offeringId": "OF08",
+  "date": "2026-09-28",
+  "startTime": "13:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0149",
+  "offeringId": "OF11",
+  "date": "2026-09-28",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S034",
+   "S035",
+   "S043",
+   "S051",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0150",
+  "offeringId": "OF12",
+  "date": "2026-09-28",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S039",
+   "S048"
+  ]
+ },
+ {
+  "id": "AS0151",
+  "offeringId": "OF13",
+  "date": "2026-09-28",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S068",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0152",
+  "offeringId": "OF14",
+  "date": "2026-09-28",
+  "startTime": "08:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0153",
+  "offeringId": "OF21",
+  "date": "2026-09-28",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S114",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0154",
+  "offeringId": "OF23",
+  "date": "2026-09-28",
+  "startTime": "11:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0155",
+  "offeringId": "OF06",
+  "date": "2026-09-29",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S006",
+   "S007",
+   "S009",
+   "S023"
+  ]
+ },
+ {
+  "id": "AS0156",
+  "offeringId": "OF09",
+  "date": "2026-09-29",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S051",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0157",
+  "offeringId": "OF10",
+  "date": "2026-09-29",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S032",
+   "S033",
+   "S041",
+   "S043",
+   "S044",
+   "S049",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0158",
+  "offeringId": "OF12",
+  "date": "2026-09-29",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S038",
+   "S039",
+   "S047",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0159",
+  "offeringId": "OF15",
+  "date": "2026-09-29",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S064",
+   "S078",
+   "S079"
+  ]
+ },
+ {
+  "id": "AS0160",
+  "offeringId": "OF17",
+  "date": "2026-09-29",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0161",
+  "offeringId": "OF18",
+  "date": "2026-09-29",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S061",
+   "S085"
+  ]
+ },
+ {
+  "id": "AS0162",
+  "offeringId": "OF19",
+  "date": "2026-09-29",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S107",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0163",
+  "offeringId": "OF21",
+  "date": "2026-09-29",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S094",
+   "S097",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0164",
+  "offeringId": "OF04",
+  "date": "2026-09-30",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S006",
+   "S007",
+   "S009",
+   "S020",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0165",
+  "offeringId": "OF05",
+  "date": "2026-09-30",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S002",
+   "S009",
+   "S021",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0166",
+  "offeringId": "OF07",
+  "date": "2026-09-30",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S032",
+   "S034",
+   "S038",
+   "S048",
+   "S050",
+   "S052"
+  ]
+ },
+ {
+  "id": "AS0167",
+  "offeringId": "OF11",
+  "date": "2026-09-30",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S039",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0168",
+  "offeringId": "OF13",
+  "date": "2026-09-30",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S073",
+   "S077"
+  ]
+ },
+ {
+  "id": "AS0169",
+  "offeringId": "OF16",
+  "date": "2026-09-30",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S078"
+  ]
+ },
+ {
+  "id": "AS0170",
+  "offeringId": "OF18",
+  "date": "2026-09-30",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S064",
+   "S073",
+   "S075",
+   "S078"
+  ]
+ },
+ {
+  "id": "AS0171",
+  "offeringId": "OF20",
+  "date": "2026-09-30",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S097",
+   "S099",
+   "S107",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0172",
+  "offeringId": "OF22",
+  "date": "2026-09-30",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S098",
+   "S101",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0173",
+  "offeringId": "OF23",
+  "date": "2026-09-30",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S093",
+   "S100",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0174",
+  "offeringId": "OF24",
+  "date": "2026-09-30",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S096",
+   "S097",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0175",
+  "offeringId": "OF01",
+  "date": "2026-10-01",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S006",
+   "S010",
+   "S021"
+  ]
+ },
+ {
+  "id": "AS0176",
+  "offeringId": "OF02",
+  "date": "2026-10-01",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S006",
+   "S007",
+   "S013",
+   "S016"
+  ]
+ },
+ {
+  "id": "AS0177",
+  "offeringId": "OF03",
+  "date": "2026-10-01",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S003",
+   "S012",
+   "S018"
+  ]
+ },
+ {
+  "id": "AS0178",
+  "offeringId": "OF08",
+  "date": "2026-10-01",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S041"
+  ]
+ },
+ {
+  "id": "AS0179",
+  "offeringId": "OF10",
+  "date": "2026-10-01",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S034",
+   "S039",
+   "S048",
+   "S050",
+   "S051"
+  ]
+ },
+ {
+  "id": "AS0180",
+  "offeringId": "OF14",
+  "date": "2026-10-01",
+  "startTime": "10:00",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0181",
+  "offeringId": "OF16",
+  "date": "2026-10-01",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S077",
+   "S084"
+  ]
+ },
+ {
+  "id": "AS0182",
+  "offeringId": "OF19",
+  "date": "2026-10-01",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S108",
+   "S109",
+   "S113"
+  ]
+ },
+ {
+  "id": "AS0183",
+  "offeringId": "OF20",
+  "date": "2026-10-01",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S097",
+   "S099",
+   "S113",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0184",
+  "offeringId": "OF03",
+  "date": "2026-10-02",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S011",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0185",
+  "offeringId": "OF05",
+  "date": "2026-10-02",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S001",
+   "S004",
+   "S007",
+   "S020",
+   "S023",
+   "S024",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0186",
+  "offeringId": "OF06",
+  "date": "2026-10-02",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S007",
+   "S020",
+   "S030"
+  ]
+ },
+ {
+  "id": "AS0187",
+  "offeringId": "OF07",
+  "date": "2026-10-02",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S033",
+   "S036",
+   "S037",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0188",
+  "offeringId": "OF09",
+  "date": "2026-10-02",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S054",
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0189",
+  "offeringId": "OF15",
+  "date": "2026-10-02",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S061",
+   "S062",
+   "S076",
+   "S086",
+   "S088",
+   "S089"
+  ]
+ },
+ {
+  "id": "AS0190",
+  "offeringId": "OF17",
+  "date": "2026-10-02",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S064",
+   "S068",
+   "S078"
+  ]
+ },
+ {
+  "id": "AS0191",
+  "offeringId": "OF22",
+  "date": "2026-10-02",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S091",
+   "S104",
+   "S105"
+  ]
+ },
+ {
+  "id": "AS0192",
+  "offeringId": "OF24",
+  "date": "2026-10-02",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S119"
+  ]
+ },
+ {
+  "id": "AS0193",
+  "offeringId": "OF01",
+  "date": "2026-10-05",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S003",
+   "S004",
+   "S009",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0194",
+  "offeringId": "OF02",
+  "date": "2026-10-05",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S013",
+   "S022",
+   "S023",
+   "S027",
+   "S029",
+   "S030"
+  ]
+ },
+ {
+  "id": "AS0195",
+  "offeringId": "OF04",
+  "date": "2026-10-05",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S009",
+   "S012",
+   "S020",
+   "S021",
+   "S023"
+  ]
+ },
+ {
+  "id": "AS0196",
+  "offeringId": "OF08",
+  "date": "2026-10-05",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S042"
+  ]
+ },
+ {
+  "id": "AS0197",
+  "offeringId": "OF11",
+  "date": "2026-10-05",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S046",
+   "S048",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0198",
+  "offeringId": "OF12",
+  "date": "2026-10-05",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S035",
+   "S051",
+   "S058"
+  ]
+ },
+ {
+  "id": "AS0199",
+  "offeringId": "OF13",
+  "date": "2026-10-05",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S064",
+   "S067",
+   "S073",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0200",
+  "offeringId": "OF14",
+  "date": "2026-10-05",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S068",
+   "S070",
+   "S072",
+   "S073",
+   "S088",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0201",
+  "offeringId": "OF21",
+  "date": "2026-10-05",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S095",
+   "S107",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0202",
+  "offeringId": "OF23",
+  "date": "2026-10-05",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S103",
+   "S104",
+   "S107"
+  ]
+ },
+ {
+  "id": "AS0203",
+  "offeringId": "OF06",
+  "date": "2026-10-06",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S001",
+   "S009",
+   "S021",
+   "S024",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0204",
+  "offeringId": "OF09",
+  "date": "2026-10-06",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S032",
+   "S046"
+  ]
+ },
+ {
+  "id": "AS0205",
+  "offeringId": "OF10",
+  "date": "2026-10-06",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S034",
+   "S050",
+   "S051"
+  ]
+ },
+ {
+  "id": "AS0206",
+  "offeringId": "OF12",
+  "date": "2026-10-06",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S032",
+   "S034",
+   "S043",
+   "S049",
+   "S050"
+  ]
+ },
+ {
+  "id": "AS0207",
+  "offeringId": "OF15",
+  "date": "2026-10-06",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S064",
+   "S080",
+   "S083",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0208",
+  "offeringId": "OF17",
+  "date": "2026-10-06",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S075"
+  ]
+ },
+ {
+  "id": "AS0209",
+  "offeringId": "OF18",
+  "date": "2026-10-06",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S077"
+  ]
+ },
+ {
+  "id": "AS0210",
+  "offeringId": "OF19",
+  "date": "2026-10-06",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S097",
+   "S102",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0211",
+  "offeringId": "OF21",
+  "date": "2026-10-06",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S097",
+   "S105",
+   "S108",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0212",
+  "offeringId": "OF04",
+  "date": "2026-10-07",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S007",
+   "S017",
+   "S022",
+   "S027"
+  ]
+ },
+ {
+  "id": "AS0213",
+  "offeringId": "OF05",
+  "date": "2026-10-07",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S012",
+   "S014",
+   "S019",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0214",
+  "offeringId": "OF07",
+  "date": "2026-10-07",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S036"
+  ]
+ },
+ {
+  "id": "AS0215",
+  "offeringId": "OF11",
+  "date": "2026-10-07",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S043",
+   "S046",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0216",
+  "offeringId": "OF13",
+  "date": "2026-10-07",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S061",
+   "S068",
+   "S084"
+  ]
+ },
+ {
+  "id": "AS0217",
+  "offeringId": "OF16",
+  "date": "2026-10-07",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S065",
+   "S066"
+  ]
+ },
+ {
+  "id": "AS0218",
+  "offeringId": "OF18",
+  "date": "2026-10-07",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S072",
+   "S076",
+   "S083",
+   "S084"
+  ]
+ },
+ {
+  "id": "AS0219",
+  "offeringId": "OF20",
+  "date": "2026-10-07",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S119"
+  ]
+ },
+ {
+  "id": "AS0220",
+  "offeringId": "OF22",
+  "date": "2026-10-07",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S095",
+   "S098",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0221",
+  "offeringId": "OF23",
+  "date": "2026-10-07",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S104",
+   "S109",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0222",
+  "offeringId": "OF24",
+  "date": "2026-10-07",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S113"
+  ]
+ },
+ {
+  "id": "AS0223",
+  "offeringId": "OF01",
+  "date": "2026-10-08",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S003",
+   "S006",
+   "S019",
+   "S020",
+   "S022",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0224",
+  "offeringId": "OF02",
+  "date": "2026-10-08",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S007",
+   "S009",
+   "S018",
+   "S021",
+   "S022",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0225",
+  "offeringId": "OF03",
+  "date": "2026-10-08",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S001",
+   "S003",
+   "S007",
+   "S008",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0226",
+  "offeringId": "OF08",
+  "date": "2026-10-08",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S051",
+   "S056",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0227",
+  "offeringId": "OF10",
+  "date": "2026-10-08",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S031",
+   "S035",
+   "S041",
+   "S050",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0228",
+  "offeringId": "OF14",
+  "date": "2026-10-08",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S076"
+  ]
+ },
+ {
+  "id": "AS0229",
+  "offeringId": "OF16",
+  "date": "2026-10-08",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S072",
+   "S082"
+  ]
+ },
+ {
+  "id": "AS0230",
+  "offeringId": "OF19",
+  "date": "2026-10-08",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S108"
+  ]
+ },
+ {
+  "id": "AS0231",
+  "offeringId": "OF20",
+  "date": "2026-10-08",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S095",
+   "S107",
+   "S113"
+  ]
+ },
+ {
+  "id": "AS0232",
+  "offeringId": "OF03",
+  "date": "2026-10-09",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S002",
+   "S007",
+   "S009",
+   "S020",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0233",
+  "offeringId": "OF05",
+  "date": "2026-10-09",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S009",
+   "S014",
+   "S022",
+   "S024",
+   "S027"
+  ]
+ },
+ {
+  "id": "AS0234",
+  "offeringId": "OF06",
+  "date": "2026-10-09",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S003",
+   "S007",
+   "S017",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0235",
+  "offeringId": "OF07",
+  "date": "2026-10-09",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S036",
+   "S046",
+   "S051",
+   "S056",
+   "S058",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0236",
+  "offeringId": "OF09",
+  "date": "2026-10-09",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S031",
+   "S045",
+   "S046",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0237",
+  "offeringId": "OF15",
+  "date": "2026-10-09",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0238",
+  "offeringId": "OF17",
+  "date": "2026-10-09",
+  "startTime": "13:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0239",
+  "offeringId": "OF22",
+  "date": "2026-10-09",
+  "startTime": "10:00",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0240",
+  "offeringId": "OF24",
+  "date": "2026-10-09",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0241",
+  "offeringId": "OF01",
+  "date": "2026-10-12",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S003",
+   "S014",
+   "S020",
+   "S024",
+   "S026"
+  ]
+ },
+ {
+  "id": "AS0242",
+  "offeringId": "OF02",
+  "date": "2026-10-12",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S009",
+   "S018"
+  ]
+ },
+ {
+  "id": "AS0243",
+  "offeringId": "OF04",
+  "date": "2026-10-12",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S007",
+   "S009",
+   "S022",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0244",
+  "offeringId": "OF08",
+  "date": "2026-10-12",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S051",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0245",
+  "offeringId": "OF11",
+  "date": "2026-10-12",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S039",
+   "S043",
+   "S046",
+   "S049"
+  ]
+ },
+ {
+  "id": "AS0246",
+  "offeringId": "OF12",
+  "date": "2026-10-12",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S031",
+   "S041"
+  ]
+ },
+ {
+  "id": "AS0247",
+  "offeringId": "OF13",
+  "date": "2026-10-12",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S068",
+   "S074",
+   "S076"
+  ]
+ },
+ {
+  "id": "AS0248",
+  "offeringId": "OF14",
+  "date": "2026-10-12",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S068",
+   "S081"
+  ]
+ },
+ {
+  "id": "AS0249",
+  "offeringId": "OF21",
+  "date": "2026-10-12",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S105",
+   "S108",
+   "S119"
+  ]
+ },
+ {
+  "id": "AS0250",
+  "offeringId": "OF23",
+  "date": "2026-10-12",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S094",
+   "S102"
+  ]
+ },
+ {
+  "id": "AS0251",
+  "offeringId": "OF06",
+  "date": "2026-10-13",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003"
+  ]
+ },
+ {
+  "id": "AS0252",
+  "offeringId": "OF09",
+  "date": "2026-10-13",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S031",
+   "S039",
+   "S040",
+   "S041",
+   "S042",
+   "S049",
+   "S051"
+  ]
+ },
+ {
+  "id": "AS0253",
+  "offeringId": "OF10",
+  "date": "2026-10-13",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S042",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0254",
+  "offeringId": "OF12",
+  "date": "2026-10-13",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S041",
+   "S043",
+   "S054",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0255",
+  "offeringId": "OF15",
+  "date": "2026-10-13",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S068",
+   "S072"
+  ]
+ },
+ {
+  "id": "AS0256",
+  "offeringId": "OF17",
+  "date": "2026-10-13",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S076"
+  ]
+ },
+ {
+  "id": "AS0257",
+  "offeringId": "OF18",
+  "date": "2026-10-13",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S064",
+   "S066",
+   "S078"
+  ]
+ },
+ {
+  "id": "AS0258",
+  "offeringId": "OF19",
+  "date": "2026-10-13",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S091",
+   "S092",
+   "S102",
+   "S108",
+   "S111",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0259",
+  "offeringId": "OF21",
+  "date": "2026-10-13",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S094",
+   "S105",
+   "S118"
+  ]
+ },
+ {
+  "id": "AS0260",
+  "offeringId": "OF04",
+  "date": "2026-10-14",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S017"
+  ]
+ },
+ {
+  "id": "AS0261",
+  "offeringId": "OF05",
+  "date": "2026-10-14",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S003",
+   "S007"
+  ]
+ },
+ {
+  "id": "AS0262",
+  "offeringId": "OF07",
+  "date": "2026-10-14",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S032",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0263",
+  "offeringId": "OF11",
+  "date": "2026-10-14",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S032"
+  ]
+ },
+ {
+  "id": "AS0264",
+  "offeringId": "OF13",
+  "date": "2026-10-14",
+  "startTime": "11:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0265",
+  "offeringId": "OF16",
+  "date": "2026-10-14",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S068",
+   "S072"
+  ]
+ },
+ {
+  "id": "AS0266",
+  "offeringId": "OF18",
+  "date": "2026-10-14",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S072",
+   "S083"
+  ]
+ },
+ {
+  "id": "AS0267",
+  "offeringId": "OF20",
+  "date": "2026-10-14",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S102",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0268",
+  "offeringId": "OF22",
+  "date": "2026-10-14",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S092",
+   "S097",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0269",
+  "offeringId": "OF23",
+  "date": "2026-10-14",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S098",
+   "S104",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0270",
+  "offeringId": "OF24",
+  "date": "2026-10-14",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S104",
+   "S114",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0271",
+  "offeringId": "OF01",
+  "date": "2026-10-15",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S013",
+   "S022",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0272",
+  "offeringId": "OF02",
+  "date": "2026-10-15",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S004",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0273",
+  "offeringId": "OF03",
+  "date": "2026-10-15",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S002",
+   "S003",
+   "S005",
+   "S014",
+   "S020",
+   "S024",
+   "S026",
+   "S027"
+  ]
+ },
+ {
+  "id": "AS0274",
+  "offeringId": "OF08",
+  "date": "2026-10-15",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S049"
+  ]
+ },
+ {
+  "id": "AS0275",
+  "offeringId": "OF10",
+  "date": "2026-10-15",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S032",
+   "S046",
+   "S052",
+   "S056",
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0276",
+  "offeringId": "OF14",
+  "date": "2026-10-15",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0277",
+  "offeringId": "OF16",
+  "date": "2026-10-15",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0278",
+  "offeringId": "OF19",
+  "date": "2026-10-15",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S094",
+   "S104",
+   "S105",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0279",
+  "offeringId": "OF20",
+  "date": "2026-10-15",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S112",
+   "S116"
+  ]
+ },
+ {
+  "id": "AS0280",
+  "offeringId": "OF03",
+  "date": "2026-10-16",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S007",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0281",
+  "offeringId": "OF05",
+  "date": "2026-10-16",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S012",
+   "S013",
+   "S014",
+   "S020",
+   "S026",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0282",
+  "offeringId": "OF06",
+  "date": "2026-10-16",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S007",
+   "S027"
+  ]
+ },
+ {
+  "id": "AS0283",
+  "offeringId": "OF07",
+  "date": "2026-10-16",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S032",
+   "S033"
+  ]
+ },
+ {
+  "id": "AS0284",
+  "offeringId": "OF09",
+  "date": "2026-10-16",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S031",
+   "S039",
+   "S040",
+   "S044",
+   "S049",
+   "S054",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0285",
+  "offeringId": "OF15",
+  "date": "2026-10-16",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S064",
+   "S079"
+  ]
+ },
+ {
+  "id": "AS0286",
+  "offeringId": "OF17",
+  "date": "2026-10-16",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0287",
+  "offeringId": "OF22",
+  "date": "2026-10-16",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S095",
+   "S104",
+   "S106",
+   "S108",
+   "S109"
+  ]
+ },
+ {
+  "id": "AS0288",
+  "offeringId": "OF24",
+  "date": "2026-10-16",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S104",
+   "S109",
+   "S115",
+   "S118",
+   "S119"
+  ]
+ },
+ {
+  "id": "AS0289",
+  "offeringId": "OF01",
+  "date": "2026-10-19",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S003",
+   "S006",
+   "S007",
+   "S010",
+   "S024",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0290",
+  "offeringId": "OF02",
+  "date": "2026-10-19",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S005",
+   "S008",
+   "S014",
+   "S018",
+   "S027"
+  ]
+ },
+ {
+  "id": "AS0291",
+  "offeringId": "OF04",
+  "date": "2026-10-19",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S014",
+   "S024",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0292",
+  "offeringId": "OF08",
+  "date": "2026-10-19",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S038",
+   "S044"
+  ]
+ },
+ {
+  "id": "AS0293",
+  "offeringId": "OF11",
+  "date": "2026-10-19",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S043"
+  ]
+ },
+ {
+  "id": "AS0294",
+  "offeringId": "OF12",
+  "date": "2026-10-19",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S031",
+   "S032",
+   "S034",
+   "S055",
+   "S057",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0295",
+  "offeringId": "OF13",
+  "date": "2026-10-19",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S086",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0296",
+  "offeringId": "OF14",
+  "date": "2026-10-19",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S063",
+   "S068",
+   "S071",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0297",
+  "offeringId": "OF21",
+  "date": "2026-10-19",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S097",
+   "S113",
+   "S119"
+  ]
+ },
+ {
+  "id": "AS0298",
+  "offeringId": "OF23",
+  "date": "2026-10-19",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S106"
+  ]
+ },
+ {
+  "id": "AS0299",
+  "offeringId": "OF06",
+  "date": "2026-10-20",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S001",
+   "S009",
+   "S012",
+   "S018",
+   "S019",
+   "S020",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0300",
+  "offeringId": "OF09",
+  "date": "2026-10-20",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S058"
+  ]
+ },
+ {
+  "id": "AS0301",
+  "offeringId": "OF10",
+  "date": "2026-10-20",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S044"
+  ]
+ },
+ {
+  "id": "AS0302",
+  "offeringId": "OF12",
+  "date": "2026-10-20",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S034",
+   "S045",
+   "S051",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0303",
+  "offeringId": "OF15",
+  "date": "2026-10-20",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S080",
+   "S084"
+  ]
+ },
+ {
+  "id": "AS0304",
+  "offeringId": "OF17",
+  "date": "2026-10-20",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S064",
+   "S073",
+   "S079",
+   "S083"
+  ]
+ },
+ {
+  "id": "AS0305",
+  "offeringId": "OF18",
+  "date": "2026-10-20",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S077",
+   "S084"
+  ]
+ },
+ {
+  "id": "AS0306",
+  "offeringId": "OF19",
+  "date": "2026-10-20",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S096",
+   "S100",
+   "S104",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0307",
+  "offeringId": "OF21",
+  "date": "2026-10-20",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S099",
+   "S114",
+   "S115",
+   "S118"
+  ]
+ },
+ {
+  "id": "AS0308",
+  "offeringId": "OF04",
+  "date": "2026-10-21",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S009",
+   "S013",
+   "S020"
+  ]
+ },
+ {
+  "id": "AS0309",
+  "offeringId": "OF05",
+  "date": "2026-10-21",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S014",
+   "S020",
+   "S027"
+  ]
+ },
+ {
+  "id": "AS0310",
+  "offeringId": "OF07",
+  "date": "2026-10-21",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S033",
+   "S042",
+   "S043",
+   "S049",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0311",
+  "offeringId": "OF11",
+  "date": "2026-10-21",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S035",
+   "S041",
+   "S044",
+   "S051",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0312",
+  "offeringId": "OF13",
+  "date": "2026-10-21",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S072",
+   "S075",
+   "S081",
+   "S082",
+   "S083"
+  ]
+ },
+ {
+  "id": "AS0313",
+  "offeringId": "OF16",
+  "date": "2026-10-21",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S070",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0314",
+  "offeringId": "OF18",
+  "date": "2026-10-21",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S068",
+   "S084",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0315",
+  "offeringId": "OF20",
+  "date": "2026-10-21",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S093",
+   "S094",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0316",
+  "offeringId": "OF22",
+  "date": "2026-10-21",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S092",
+   "S097",
+   "S098",
+   "S104",
+   "S108",
+   "S110",
+   "S112",
+   "S113"
+  ]
+ },
+ {
+  "id": "AS0317",
+  "offeringId": "OF23",
+  "date": "2026-10-21",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S097",
+   "S104",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0318",
+  "offeringId": "OF24",
+  "date": "2026-10-21",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S103",
+   "S111",
+   "S112",
+   "S113",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0319",
+  "offeringId": "OF01",
+  "date": "2026-10-22",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S011"
+  ]
+ },
+ {
+  "id": "AS0320",
+  "offeringId": "OF02",
+  "date": "2026-10-22",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S005",
+   "S009",
+   "S013",
+   "S020",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0321",
+  "offeringId": "OF03",
+  "date": "2026-10-22",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S005",
+   "S006",
+   "S024",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0322",
+  "offeringId": "OF08",
+  "date": "2026-10-22",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S031",
+   "S032",
+   "S035",
+   "S039",
+   "S049",
+   "S053"
+  ]
+ },
+ {
+  "id": "AS0323",
+  "offeringId": "OF10",
+  "date": "2026-10-22",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S036",
+   "S056",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0324",
+  "offeringId": "OF14",
+  "date": "2026-10-22",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S064",
+   "S073"
+  ]
+ },
+ {
+  "id": "AS0325",
+  "offeringId": "OF16",
+  "date": "2026-10-22",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S074"
+  ]
+ },
+ {
+  "id": "AS0326",
+  "offeringId": "OF19",
+  "date": "2026-10-22",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S097",
+   "S104",
+   "S118"
+  ]
+ },
+ {
+  "id": "AS0327",
+  "offeringId": "OF20",
+  "date": "2026-10-22",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S112"
+  ]
+ },
+ {
+  "id": "AS0328",
+  "offeringId": "OF03",
+  "date": "2026-10-23",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S006",
+   "S018",
+   "S020"
+  ]
+ },
+ {
+  "id": "AS0329",
+  "offeringId": "OF05",
+  "date": "2026-10-23",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S005",
+   "S010",
+   "S013"
+  ]
+ },
+ {
+  "id": "AS0330",
+  "offeringId": "OF06",
+  "date": "2026-10-23",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S007",
+   "S022",
+   "S025",
+   "S030"
+  ]
+ },
+ {
+  "id": "AS0331",
+  "offeringId": "OF07",
+  "date": "2026-10-23",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S032",
+   "S042"
+  ]
+ },
+ {
+  "id": "AS0332",
+  "offeringId": "OF09",
+  "date": "2026-10-23",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S032",
+   "S041",
+   "S046"
+  ]
+ },
+ {
+  "id": "AS0333",
+  "offeringId": "OF15",
+  "date": "2026-10-23",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S068",
+   "S077",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0334",
+  "offeringId": "OF17",
+  "date": "2026-10-23",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S068",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0335",
+  "offeringId": "OF22",
+  "date": "2026-10-23",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S111"
+  ]
+ },
+ {
+  "id": "AS0336",
+  "offeringId": "OF24",
+  "date": "2026-10-23",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S104",
+   "S105",
+   "S108"
+  ]
+ },
+ {
+  "id": "AS0337",
+  "offeringId": "OF01",
+  "date": "2026-11-02",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S018",
+   "S020",
+   "S022",
+   "S023"
+  ]
+ },
+ {
+  "id": "AS0338",
+  "offeringId": "OF02",
+  "date": "2026-11-02",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S002",
+   "S005",
+   "S017",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0339",
+  "offeringId": "OF04",
+  "date": "2026-11-02",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S003",
+   "S005",
+   "S007",
+   "S013",
+   "S020"
+  ]
+ },
+ {
+  "id": "AS0340",
+  "offeringId": "OF08",
+  "date": "2026-11-02",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S035",
+   "S043"
+  ]
+ },
+ {
+  "id": "AS0341",
+  "offeringId": "OF11",
+  "date": "2026-11-02",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S038",
+   "S051",
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0342",
+  "offeringId": "OF12",
+  "date": "2026-11-02",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S032",
+   "S036",
+   "S052"
+  ]
+ },
+ {
+  "id": "AS0343",
+  "offeringId": "OF13",
+  "date": "2026-11-02",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S080",
+   "S082",
+   "S084"
+  ]
+ },
+ {
+  "id": "AS0344",
+  "offeringId": "OF14",
+  "date": "2026-11-02",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S068",
+   "S072",
+   "S076",
+   "S077"
+  ]
+ },
+ {
+  "id": "AS0345",
+  "offeringId": "OF21",
+  "date": "2026-11-02",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S112",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0346",
+  "offeringId": "OF23",
+  "date": "2026-11-02",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0347",
+  "offeringId": "OF06",
+  "date": "2026-11-03",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S006",
+   "S016",
+   "S020",
+   "S022",
+   "S024",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0348",
+  "offeringId": "OF09",
+  "date": "2026-11-03",
+  "startTime": "10:00",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0349",
+  "offeringId": "OF10",
+  "date": "2026-11-03",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S056",
+   "S058"
+  ]
+ },
+ {
+  "id": "AS0350",
+  "offeringId": "OF12",
+  "date": "2026-11-03",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S035",
+   "S043",
+   "S044"
+  ]
+ },
+ {
+  "id": "AS0351",
+  "offeringId": "OF15",
+  "date": "2026-11-03",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S068",
+   "S073",
+   "S084",
+   "S086",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0352",
+  "offeringId": "OF17",
+  "date": "2026-11-03",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S072",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0353",
+  "offeringId": "OF18",
+  "date": "2026-11-03",
+  "startTime": "08:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0354",
+  "offeringId": "OF19",
+  "date": "2026-11-03",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S108",
+   "S110",
+   "S113",
+   "S119"
+  ]
+ },
+ {
+  "id": "AS0355",
+  "offeringId": "OF21",
+  "date": "2026-11-03",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S093",
+   "S099",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0356",
+  "offeringId": "OF04",
+  "date": "2026-11-04",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S001",
+   "S013"
+  ]
+ },
+ {
+  "id": "AS0357",
+  "offeringId": "OF05",
+  "date": "2026-11-04",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S020",
+   "S023",
+   "S026"
+  ]
+ },
+ {
+  "id": "AS0358",
+  "offeringId": "OF07",
+  "date": "2026-11-04",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S031",
+   "S040",
+   "S042",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0359",
+  "offeringId": "OF11",
+  "date": "2026-11-04",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S032",
+   "S036",
+   "S049",
+   "S051",
+   "S053",
+   "S056",
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0360",
+  "offeringId": "OF13",
+  "date": "2026-11-04",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S068",
+   "S076",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0361",
+  "offeringId": "OF16",
+  "date": "2026-11-04",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S066",
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0362",
+  "offeringId": "OF18",
+  "date": "2026-11-04",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S073",
+   "S074",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0363",
+  "offeringId": "OF20",
+  "date": "2026-11-04",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S094",
+   "S099",
+   "S102",
+   "S104",
+   "S109",
+   "S118"
+  ]
+ },
+ {
+  "id": "AS0364",
+  "offeringId": "OF22",
+  "date": "2026-11-04",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S092",
+   "S095",
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0365",
+  "offeringId": "OF23",
+  "date": "2026-11-04",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S094",
+   "S116",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0366",
+  "offeringId": "OF24",
+  "date": "2026-11-04",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S099",
+   "S100",
+   "S104",
+   "S107",
+   "S112"
+  ]
+ },
+ {
+  "id": "AS0367",
+  "offeringId": "OF01",
+  "date": "2026-11-05",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S007",
+   "S009",
+   "S012",
+   "S013",
+   "S027"
+  ]
+ },
+ {
+  "id": "AS0368",
+  "offeringId": "OF02",
+  "date": "2026-11-05",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S006",
+   "S009",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0369",
+  "offeringId": "OF03",
+  "date": "2026-11-05",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S003",
+   "S005",
+   "S016",
+   "S022",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0370",
+  "offeringId": "OF08",
+  "date": "2026-11-05",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S035",
+   "S050",
+   "S053"
+  ]
+ },
+ {
+  "id": "AS0371",
+  "offeringId": "OF10",
+  "date": "2026-11-05",
+  "startTime": "08:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0372",
+  "offeringId": "OF14",
+  "date": "2026-11-05",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S063",
+   "S066",
+   "S068",
+   "S073",
+   "S074"
+  ]
+ },
+ {
+  "id": "AS0373",
+  "offeringId": "OF16",
+  "date": "2026-11-05",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S089"
+  ]
+ },
+ {
+  "id": "AS0374",
+  "offeringId": "OF19",
+  "date": "2026-11-05",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S094",
+   "S102",
+   "S110",
+   "S112"
+  ]
+ },
+ {
+  "id": "AS0375",
+  "offeringId": "OF20",
+  "date": "2026-11-05",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S091",
+   "S100",
+   "S104",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0376",
+  "offeringId": "OF03",
+  "date": "2026-11-06",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S001",
+   "S006",
+   "S007",
+   "S020",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0377",
+  "offeringId": "OF05",
+  "date": "2026-11-06",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S004",
+   "S006",
+   "S013",
+   "S021",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0378",
+  "offeringId": "OF06",
+  "date": "2026-11-06",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S004",
+   "S007",
+   "S009",
+   "S010"
+  ]
+ },
+ {
+  "id": "AS0379",
+  "offeringId": "OF07",
+  "date": "2026-11-06",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S036",
+   "S041",
+   "S042",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0380",
+  "offeringId": "OF09",
+  "date": "2026-11-06",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S038",
+   "S043",
+   "S051",
+   "S056",
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0381",
+  "offeringId": "OF15",
+  "date": "2026-11-06",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S078"
+  ]
+ },
+ {
+  "id": "AS0382",
+  "offeringId": "OF17",
+  "date": "2026-11-06",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S068",
+   "S073",
+   "S075"
+  ]
+ },
+ {
+  "id": "AS0383",
+  "offeringId": "OF22",
+  "date": "2026-11-06",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S097",
+   "S098",
+   "S103",
+   "S104",
+   "S106"
+  ]
+ },
+ {
+  "id": "AS0384",
+  "offeringId": "OF24",
+  "date": "2026-11-06",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S099",
+   "S104",
+   "S107",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0385",
+  "offeringId": "OF06",
+  "date": "2026-11-10",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S012",
+   "S013",
+   "S016",
+   "S017",
+   "S022",
+   "S026",
+   "S027"
+  ]
+ },
+ {
+  "id": "AS0386",
+  "offeringId": "OF09",
+  "date": "2026-11-10",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S031",
+   "S039"
+  ]
+ },
+ {
+  "id": "AS0387",
+  "offeringId": "OF10",
+  "date": "2026-11-10",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0388",
+  "offeringId": "OF12",
+  "date": "2026-11-10",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S042"
+  ]
+ },
+ {
+  "id": "AS0389",
+  "offeringId": "OF15",
+  "date": "2026-11-10",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S068",
+   "S070",
+   "S080",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0390",
+  "offeringId": "OF17",
+  "date": "2026-11-10",
+  "startTime": "11:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0391",
+  "offeringId": "OF18",
+  "date": "2026-11-10",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S066",
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0392",
+  "offeringId": "OF19",
+  "date": "2026-11-10",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S105"
+  ]
+ },
+ {
+  "id": "AS0393",
+  "offeringId": "OF21",
+  "date": "2026-11-10",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S102",
+   "S105",
+   "S118"
+  ]
+ },
+ {
+  "id": "AS0394",
+  "offeringId": "OF04",
+  "date": "2026-11-11",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S006",
+   "S010",
+   "S018",
+   "S022",
+   "S024",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0395",
+  "offeringId": "OF05",
+  "date": "2026-11-11",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S006",
+   "S013",
+   "S014",
+   "S016"
+  ]
+ },
+ {
+  "id": "AS0396",
+  "offeringId": "OF07",
+  "date": "2026-11-11",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S031",
+   "S045",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0397",
+  "offeringId": "OF11",
+  "date": "2026-11-11",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S034",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0398",
+  "offeringId": "OF13",
+  "date": "2026-11-11",
+  "startTime": "11:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0399",
+  "offeringId": "OF16",
+  "date": "2026-11-11",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0400",
+  "offeringId": "OF18",
+  "date": "2026-11-11",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S063",
+   "S078",
+   "S081",
+   "S085"
+  ]
+ },
+ {
+  "id": "AS0401",
+  "offeringId": "OF20",
+  "date": "2026-11-11",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S091",
+   "S094",
+   "S095"
+  ]
+ },
+ {
+  "id": "AS0402",
+  "offeringId": "OF22",
+  "date": "2026-11-11",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S093",
+   "S100",
+   "S107"
+  ]
+ },
+ {
+  "id": "AS0403",
+  "offeringId": "OF23",
+  "date": "2026-11-11",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S104",
+   "S108",
+   "S109",
+   "S111"
+  ]
+ },
+ {
+  "id": "AS0404",
+  "offeringId": "OF24",
+  "date": "2026-11-11",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S097",
+   "S103",
+   "S113",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0405",
+  "offeringId": "OF01",
+  "date": "2026-11-12",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S003",
+   "S009",
+   "S018",
+   "S020"
+  ]
+ },
+ {
+  "id": "AS0406",
+  "offeringId": "OF02",
+  "date": "2026-11-12",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S007",
+   "S011",
+   "S018"
+  ]
+ },
+ {
+  "id": "AS0407",
+  "offeringId": "OF03",
+  "date": "2026-11-12",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S011",
+   "S013"
+  ]
+ },
+ {
+  "id": "AS0408",
+  "offeringId": "OF08",
+  "date": "2026-11-12",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S037"
+  ]
+ },
+ {
+  "id": "AS0409",
+  "offeringId": "OF10",
+  "date": "2026-11-12",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S032",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0410",
+  "offeringId": "OF14",
+  "date": "2026-11-12",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S078",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0411",
+  "offeringId": "OF16",
+  "date": "2026-11-12",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S064",
+   "S069",
+   "S073",
+   "S078",
+   "S082"
+  ]
+ },
+ {
+  "id": "AS0412",
+  "offeringId": "OF19",
+  "date": "2026-11-12",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S104",
+   "S106",
+   "S107"
+  ]
+ },
+ {
+  "id": "AS0413",
+  "offeringId": "OF20",
+  "date": "2026-11-12",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S094",
+   "S104",
+   "S109"
+  ]
+ },
+ {
+  "id": "AS0414",
+  "offeringId": "OF03",
+  "date": "2026-11-13",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S008",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0415",
+  "offeringId": "OF05",
+  "date": "2026-11-13",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S013",
+   "S020",
+   "S022",
+   "S024",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0416",
+  "offeringId": "OF06",
+  "date": "2026-11-13",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S025",
+   "S030"
+  ]
+ },
+ {
+  "id": "AS0417",
+  "offeringId": "OF07",
+  "date": "2026-11-13",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S036"
+  ]
+ },
+ {
+  "id": "AS0418",
+  "offeringId": "OF09",
+  "date": "2026-11-13",
+  "startTime": "11:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0419",
+  "offeringId": "OF15",
+  "date": "2026-11-13",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S079"
+  ]
+ },
+ {
+  "id": "AS0420",
+  "offeringId": "OF17",
+  "date": "2026-11-13",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S081",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0421",
+  "offeringId": "OF22",
+  "date": "2026-11-13",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S094",
+   "S100",
+   "S108"
+  ]
+ },
+ {
+  "id": "AS0422",
+  "offeringId": "OF24",
+  "date": "2026-11-13",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S104"
+  ]
+ },
+ {
+  "id": "AS0423",
+  "offeringId": "OF01",
+  "date": "2026-11-16",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S006",
+   "S009",
+   "S010",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0424",
+  "offeringId": "OF02",
+  "date": "2026-11-16",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S001",
+   "S006",
+   "S016",
+   "S017",
+   "S019",
+   "S020",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0425",
+  "offeringId": "OF04",
+  "date": "2026-11-16",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S007",
+   "S011",
+   "S020",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0426",
+  "offeringId": "OF08",
+  "date": "2026-11-16",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S058",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0427",
+  "offeringId": "OF11",
+  "date": "2026-11-16",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S036",
+   "S044",
+   "S050",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0428",
+  "offeringId": "OF12",
+  "date": "2026-11-16",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S034",
+   "S039",
+   "S042"
+  ]
+ },
+ {
+  "id": "AS0429",
+  "offeringId": "OF13",
+  "date": "2026-11-16",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S072",
+   "S073",
+   "S076",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0430",
+  "offeringId": "OF14",
+  "date": "2026-11-16",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S066",
+   "S068",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0431",
+  "offeringId": "OF21",
+  "date": "2026-11-16",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S104",
+   "S108"
+  ]
+ },
+ {
+  "id": "AS0432",
+  "offeringId": "OF23",
+  "date": "2026-11-16",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S097",
+   "S108"
+  ]
+ },
+ {
+  "id": "AS0433",
+  "offeringId": "OF06",
+  "date": "2026-11-17",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S001",
+   "S007",
+   "S016",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0434",
+  "offeringId": "OF09",
+  "date": "2026-11-17",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S050",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0435",
+  "offeringId": "OF10",
+  "date": "2026-11-17",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S032",
+   "S035",
+   "S044",
+   "S049",
+   "S050",
+   "S051",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0436",
+  "offeringId": "OF12",
+  "date": "2026-11-17",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S043",
+   "S046",
+   "S048",
+   "S056",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0437",
+  "offeringId": "OF15",
+  "date": "2026-11-17",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S073",
+   "S074",
+   "S078",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0438",
+  "offeringId": "OF17",
+  "date": "2026-11-17",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S064",
+   "S072"
+  ]
+ },
+ {
+  "id": "AS0439",
+  "offeringId": "OF18",
+  "date": "2026-11-17",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S074"
+  ]
+ },
+ {
+  "id": "AS0440",
+  "offeringId": "OF19",
+  "date": "2026-11-17",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S094",
+   "S109"
+  ]
+ },
+ {
+  "id": "AS0441",
+  "offeringId": "OF21",
+  "date": "2026-11-17",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S104",
+   "S109",
+   "S114",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0442",
+  "offeringId": "OF04",
+  "date": "2026-11-18",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S007"
+  ]
+ },
+ {
+  "id": "AS0443",
+  "offeringId": "OF05",
+  "date": "2026-11-18",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S004",
+   "S018",
+   "S020",
+   "S026",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0444",
+  "offeringId": "OF07",
+  "date": "2026-11-18",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S049"
+  ]
+ },
+ {
+  "id": "AS0445",
+  "offeringId": "OF11",
+  "date": "2026-11-18",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S031"
+  ]
+ },
+ {
+  "id": "AS0446",
+  "offeringId": "OF13",
+  "date": "2026-11-18",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S075",
+   "S076",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0447",
+  "offeringId": "OF16",
+  "date": "2026-11-18",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S068",
+   "S070"
+  ]
+ },
+ {
+  "id": "AS0448",
+  "offeringId": "OF18",
+  "date": "2026-11-18",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S064",
+   "S070"
+  ]
+ },
+ {
+  "id": "AS0449",
+  "offeringId": "OF20",
+  "date": "2026-11-18",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S105",
+   "S108",
+   "S115"
+  ]
+ },
+ {
+  "id": "AS0450",
+  "offeringId": "OF22",
+  "date": "2026-11-18",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S104",
+   "S108",
+   "S114",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0451",
+  "offeringId": "OF23",
+  "date": "2026-11-18",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S095",
+   "S097",
+   "S099",
+   "S111"
+  ]
+ },
+ {
+  "id": "AS0452",
+  "offeringId": "OF24",
+  "date": "2026-11-18",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S101",
+   "S104",
+   "S106",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0453",
+  "offeringId": "OF01",
+  "date": "2026-11-19",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S006",
+   "S009",
+   "S013"
+  ]
+ },
+ {
+  "id": "AS0454",
+  "offeringId": "OF02",
+  "date": "2026-11-19",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S021",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0455",
+  "offeringId": "OF03",
+  "date": "2026-11-19",
+  "startTime": "13:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0456",
+  "offeringId": "OF08",
+  "date": "2026-11-19",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S031",
+   "S047",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0457",
+  "offeringId": "OF10",
+  "date": "2026-11-19",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S044",
+   "S048",
+   "S050",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0458",
+  "offeringId": "OF14",
+  "date": "2026-11-19",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S063",
+   "S068",
+   "S078"
+  ]
+ },
+ {
+  "id": "AS0459",
+  "offeringId": "OF16",
+  "date": "2026-11-19",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S061",
+   "S074",
+   "S076",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0460",
+  "offeringId": "OF19",
+  "date": "2026-11-19",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S104",
+   "S105",
+   "S117",
+   "S118"
+  ]
+ },
+ {
+  "id": "AS0461",
+  "offeringId": "OF20",
+  "date": "2026-11-19",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S104",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0462",
+  "offeringId": "OF03",
+  "date": "2026-11-20",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S016",
+   "S017",
+   "S022",
+   "S023",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0463",
+  "offeringId": "OF05",
+  "date": "2026-11-20",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S005",
+   "S009",
+   "S023"
+  ]
+ },
+ {
+  "id": "AS0464",
+  "offeringId": "OF06",
+  "date": "2026-11-20",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S001",
+   "S006",
+   "S011",
+   "S018",
+   "S025",
+   "S026"
+  ]
+ },
+ {
+  "id": "AS0465",
+  "offeringId": "OF07",
+  "date": "2026-11-20",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S042",
+   "S055",
+   "S058"
+  ]
+ },
+ {
+  "id": "AS0466",
+  "offeringId": "OF09",
+  "date": "2026-11-20",
+  "startTime": "11:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0467",
+  "offeringId": "OF15",
+  "date": "2026-11-20",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S068",
+   "S078",
+   "S080"
+  ]
+ },
+ {
+  "id": "AS0468",
+  "offeringId": "OF17",
+  "date": "2026-11-20",
+  "startTime": "13:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0469",
+  "offeringId": "OF22",
+  "date": "2026-11-20",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S098",
+   "S102"
+  ]
+ },
+ {
+  "id": "AS0470",
+  "offeringId": "OF24",
+  "date": "2026-11-20",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S114",
+   "S116"
+  ]
+ },
+ {
+  "id": "AS0471",
+  "offeringId": "OF01",
+  "date": "2026-11-23",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S003",
+   "S012",
+   "S025"
+  ]
+ },
+ {
+  "id": "AS0472",
+  "offeringId": "OF02",
+  "date": "2026-11-23",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S006",
+   "S009",
+   "S018",
+   "S023",
+   "S025",
+   "S030"
+  ]
+ },
+ {
+  "id": "AS0473",
+  "offeringId": "OF04",
+  "date": "2026-11-23",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S005",
+   "S013",
+   "S024",
+   "S025",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0474",
+  "offeringId": "OF08",
+  "date": "2026-11-23",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S039",
+   "S043",
+   "S044",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0475",
+  "offeringId": "OF11",
+  "date": "2026-11-23",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S051"
+  ]
+ },
+ {
+  "id": "AS0476",
+  "offeringId": "OF12",
+  "date": "2026-11-23",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S035",
+   "S038",
+   "S049",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0477",
+  "offeringId": "OF13",
+  "date": "2026-11-23",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S068",
+   "S074",
+   "S077"
+  ]
+ },
+ {
+  "id": "AS0478",
+  "offeringId": "OF14",
+  "date": "2026-11-23",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S076",
+   "S089",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0479",
+  "offeringId": "OF21",
+  "date": "2026-11-23",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S099",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0480",
+  "offeringId": "OF23",
+  "date": "2026-11-23",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S093",
+   "S101",
+   "S109",
+   "S112"
+  ]
+ },
+ {
+  "id": "AS0481",
+  "offeringId": "OF06",
+  "date": "2026-11-24",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S007",
+   "S010",
+   "S016",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0482",
+  "offeringId": "OF09",
+  "date": "2026-11-24",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S036",
+   "S043",
+   "S055",
+   "S056",
+   "S060"
+  ]
+ },
+ {
+  "id": "AS0483",
+  "offeringId": "OF10",
+  "date": "2026-11-24",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S038",
+   "S050"
+  ]
+ },
+ {
+  "id": "AS0484",
+  "offeringId": "OF12",
+  "date": "2026-11-24",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S045",
+   "S051"
+  ]
+ },
+ {
+  "id": "AS0485",
+  "offeringId": "OF15",
+  "date": "2026-11-24",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S068",
+   "S073",
+   "S078"
+  ]
+ },
+ {
+  "id": "AS0486",
+  "offeringId": "OF17",
+  "date": "2026-11-24",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S078",
+   "S089"
+  ]
+ },
+ {
+  "id": "AS0487",
+  "offeringId": "OF18",
+  "date": "2026-11-24",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S075",
+   "S076",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0488",
+  "offeringId": "OF19",
+  "date": "2026-11-24",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S091",
+   "S092",
+   "S111",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0489",
+  "offeringId": "OF21",
+  "date": "2026-11-24",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S101",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0490",
+  "offeringId": "OF04",
+  "date": "2026-11-25",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S011",
+   "S014",
+   "S016"
+  ]
+ },
+ {
+  "id": "AS0491",
+  "offeringId": "OF05",
+  "date": "2026-11-25",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S002",
+   "S018",
+   "S020",
+   "S021",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0492",
+  "offeringId": "OF07",
+  "date": "2026-11-25",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S040",
+   "S050",
+   "S056",
+   "S060"
+  ]
+ },
+ {
+  "id": "AS0493",
+  "offeringId": "OF11",
+  "date": "2026-11-25",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S036"
+  ]
+ },
+ {
+  "id": "AS0494",
+  "offeringId": "OF13",
+  "date": "2026-11-25",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S064"
+  ]
+ },
+ {
+  "id": "AS0495",
+  "offeringId": "OF16",
+  "date": "2026-11-25",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S068",
+   "S072",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0496",
+  "offeringId": "OF18",
+  "date": "2026-11-25",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S067",
+   "S075",
+   "S076",
+   "S083"
+  ]
+ },
+ {
+  "id": "AS0497",
+  "offeringId": "OF20",
+  "date": "2026-11-25",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S093",
+   "S105",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0498",
+  "offeringId": "OF22",
+  "date": "2026-11-25",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S095",
+   "S101",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0499",
+  "offeringId": "OF23",
+  "date": "2026-11-25",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S118"
+  ]
+ },
+ {
+  "id": "AS0500",
+  "offeringId": "OF24",
+  "date": "2026-11-25",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0501",
+  "offeringId": "OF01",
+  "date": "2026-11-26",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S003",
+   "S011",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0502",
+  "offeringId": "OF02",
+  "date": "2026-11-26",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S002",
+   "S003",
+   "S011",
+   "S012",
+   "S022",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0503",
+  "offeringId": "OF03",
+  "date": "2026-11-26",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S006",
+   "S016",
+   "S018",
+   "S025",
+   "S026"
+  ]
+ },
+ {
+  "id": "AS0504",
+  "offeringId": "OF08",
+  "date": "2026-11-26",
+  "startTime": "13:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0505",
+  "offeringId": "OF10",
+  "date": "2026-11-26",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S032",
+   "S035",
+   "S038",
+   "S039",
+   "S040",
+   "S048",
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0506",
+  "offeringId": "OF14",
+  "date": "2026-11-26",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S066",
+   "S068",
+   "S073",
+   "S084",
+   "S088"
+  ]
+ },
+ {
+  "id": "AS0507",
+  "offeringId": "OF16",
+  "date": "2026-11-26",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S064",
+   "S068",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0508",
+  "offeringId": "OF19",
+  "date": "2026-11-26",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S091",
+   "S092",
+   "S116"
+  ]
+ },
+ {
+  "id": "AS0509",
+  "offeringId": "OF20",
+  "date": "2026-11-26",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S091",
+   "S100"
+  ]
+ },
+ {
+  "id": "AS0510",
+  "offeringId": "OF03",
+  "date": "2026-11-27",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S019",
+   "S020",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0511",
+  "offeringId": "OF05",
+  "date": "2026-11-27",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S005",
+   "S009",
+   "S012",
+   "S014",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0512",
+  "offeringId": "OF06",
+  "date": "2026-11-27",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S002",
+   "S006",
+   "S007"
+  ]
+ },
+ {
+  "id": "AS0513",
+  "offeringId": "OF07",
+  "date": "2026-11-27",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S051",
+   "S056",
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0514",
+  "offeringId": "OF09",
+  "date": "2026-11-27",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S032",
+   "S056",
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0515",
+  "offeringId": "OF15",
+  "date": "2026-11-27",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S068",
+   "S075",
+   "S076"
+  ]
+ },
+ {
+  "id": "AS0516",
+  "offeringId": "OF17",
+  "date": "2026-11-27",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S063",
+   "S068",
+   "S078",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0517",
+  "offeringId": "OF22",
+  "date": "2026-11-27",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S098",
+   "S104",
+   "S109"
+  ]
+ },
+ {
+  "id": "AS0518",
+  "offeringId": "OF24",
+  "date": "2026-11-27",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S093",
+   "S094",
+   "S095",
+   "S102",
+   "S104",
+   "S118",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0519",
+  "offeringId": "OF01",
+  "date": "2026-11-30",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S001",
+   "S009",
+   "S016",
+   "S020",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0520",
+  "offeringId": "OF02",
+  "date": "2026-11-30",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0521",
+  "offeringId": "OF04",
+  "date": "2026-11-30",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S005",
+   "S016",
+   "S020"
+  ]
+ },
+ {
+  "id": "AS0522",
+  "offeringId": "OF08",
+  "date": "2026-11-30",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S042",
+   "S043"
+  ]
+ },
+ {
+  "id": "AS0523",
+  "offeringId": "OF11",
+  "date": "2026-11-30",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S042",
+   "S056",
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0524",
+  "offeringId": "OF12",
+  "date": "2026-11-30",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0525",
+  "offeringId": "OF13",
+  "date": "2026-11-30",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S064",
+   "S070",
+   "S077"
+  ]
+ },
+ {
+  "id": "AS0526",
+  "offeringId": "OF14",
+  "date": "2026-11-30",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S061",
+   "S068",
+   "S073",
+   "S088",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0527",
+  "offeringId": "OF21",
+  "date": "2026-11-30",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0528",
+  "offeringId": "OF23",
+  "date": "2026-11-30",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S099"
+  ]
+ },
+ {
+  "id": "AS0529",
+  "offeringId": "OF06",
+  "date": "2026-12-01",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S001",
+   "S003",
+   "S007",
+   "S024",
+   "S027"
+  ]
+ },
+ {
+  "id": "AS0530",
+  "offeringId": "OF09",
+  "date": "2026-12-01",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S035",
+   "S043",
+   "S050",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0531",
+  "offeringId": "OF10",
+  "date": "2026-12-01",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0532",
+  "offeringId": "OF12",
+  "date": "2026-12-01",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S050",
+   "S051",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0533",
+  "offeringId": "OF15",
+  "date": "2026-12-01",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S076",
+   "S089"
+  ]
+ },
+ {
+  "id": "AS0534",
+  "offeringId": "OF17",
+  "date": "2026-12-01",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S063",
+   "S066",
+   "S073",
+   "S084"
+  ]
+ },
+ {
+  "id": "AS0535",
+  "offeringId": "OF18",
+  "date": "2026-12-01",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S077"
+  ]
+ },
+ {
+  "id": "AS0536",
+  "offeringId": "OF19",
+  "date": "2026-12-01",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S093",
+   "S100",
+   "S115",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0537",
+  "offeringId": "OF21",
+  "date": "2026-12-01",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S095",
+   "S098",
+   "S108"
+  ]
+ },
+ {
+  "id": "AS0538",
+  "offeringId": "OF04",
+  "date": "2026-12-02",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S009",
+   "S020"
+  ]
+ },
+ {
+  "id": "AS0539",
+  "offeringId": "OF05",
+  "date": "2026-12-02",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S009",
+   "S020"
+  ]
+ },
+ {
+  "id": "AS0540",
+  "offeringId": "OF07",
+  "date": "2026-12-02",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S035",
+   "S041"
+  ]
+ },
+ {
+  "id": "AS0541",
+  "offeringId": "OF11",
+  "date": "2026-12-02",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S034",
+   "S039",
+   "S050",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0542",
+  "offeringId": "OF13",
+  "date": "2026-12-02",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S063"
+  ]
+ },
+ {
+  "id": "AS0543",
+  "offeringId": "OF16",
+  "date": "2026-12-02",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S066",
+   "S068",
+   "S075",
+   "S078",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0544",
+  "offeringId": "OF18",
+  "date": "2026-12-02",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S074",
+   "S075"
+  ]
+ },
+ {
+  "id": "AS0545",
+  "offeringId": "OF20",
+  "date": "2026-12-02",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S093",
+   "S099",
+   "S108"
+  ]
+ },
+ {
+  "id": "AS0546",
+  "offeringId": "OF22",
+  "date": "2026-12-02",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S092",
+   "S106",
+   "S107",
+   "S108",
+   "S115",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0547",
+  "offeringId": "OF23",
+  "date": "2026-12-02",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S095",
+   "S100",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0548",
+  "offeringId": "OF24",
+  "date": "2026-12-02",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S093",
+   "S104",
+   "S108",
+   "S117"
+  ]
+ },
+ {
+  "id": "AS0549",
+  "offeringId": "OF01",
+  "date": "2026-12-03",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S003"
+  ]
+ },
+ {
+  "id": "AS0550",
+  "offeringId": "OF02",
+  "date": "2026-12-03",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S001",
+   "S003",
+   "S006",
+   "S014",
+   "S022",
+   "S024",
+   "S026"
+  ]
+ },
+ {
+  "id": "AS0551",
+  "offeringId": "OF03",
+  "date": "2026-12-03",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S007",
+   "S013",
+   "S016",
+   "S021",
+   "S024",
+   "S025",
+   "S027"
+  ]
+ },
+ {
+  "id": "AS0552",
+  "offeringId": "OF08",
+  "date": "2026-12-03",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S042",
+   "S050"
+  ]
+ },
+ {
+  "id": "AS0553",
+  "offeringId": "OF10",
+  "date": "2026-12-03",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S035",
+   "S039"
+  ]
+ },
+ {
+  "id": "AS0554",
+  "offeringId": "OF14",
+  "date": "2026-12-03",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S068",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0555",
+  "offeringId": "OF16",
+  "date": "2026-12-03",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S068",
+   "S069",
+   "S070"
+  ]
+ },
+ {
+  "id": "AS0556",
+  "offeringId": "OF19",
+  "date": "2026-12-03",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S112",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0557",
+  "offeringId": "OF20",
+  "date": "2026-12-03",
+  "startTime": "10:00",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0558",
+  "offeringId": "OF03",
+  "date": "2026-12-04",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S005",
+   "S006",
+   "S007",
+   "S018",
+   "S020",
+   "S022",
+   "S023",
+   "S027",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0559",
+  "offeringId": "OF05",
+  "date": "2026-12-04",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S006",
+   "S009",
+   "S010",
+   "S019",
+   "S024"
+  ]
+ },
+ {
+  "id": "AS0560",
+  "offeringId": "OF06",
+  "date": "2026-12-04",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S003",
+   "S014",
+   "S016"
+  ]
+ },
+ {
+  "id": "AS0561",
+  "offeringId": "OF07",
+  "date": "2026-12-04",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S039",
+   "S041",
+   "S043"
+  ]
+ },
+ {
+  "id": "AS0562",
+  "offeringId": "OF09",
+  "date": "2026-12-04",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S036",
+   "S039",
+   "S054",
+   "S057"
+  ]
+ },
+ {
+  "id": "AS0563",
+  "offeringId": "OF15",
+  "date": "2026-12-04",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S075"
+  ]
+ },
+ {
+  "id": "AS0564",
+  "offeringId": "OF17",
+  "date": "2026-12-04",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S062",
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0565",
+  "offeringId": "OF22",
+  "date": "2026-12-04",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S094",
+   "S095",
+   "S097",
+   "S104",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0566",
+  "offeringId": "OF24",
+  "date": "2026-12-04",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S095",
+   "S109",
+   "S110"
+  ]
+ },
+ {
+  "id": "AS0567",
+  "offeringId": "OF01",
+  "date": "2026-12-07",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S006",
+   "S009"
+  ]
+ },
+ {
+  "id": "AS0568",
+  "offeringId": "OF02",
+  "date": "2026-12-07",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S006",
+   "S013"
+  ]
+ },
+ {
+  "id": "AS0569",
+  "offeringId": "OF04",
+  "date": "2026-12-07",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S006",
+   "S009",
+   "S023",
+   "S028"
+  ]
+ },
+ {
+  "id": "AS0570",
+  "offeringId": "OF08",
+  "date": "2026-12-07",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S034",
+   "S043",
+   "S045",
+   "S055",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0571",
+  "offeringId": "OF11",
+  "date": "2026-12-07",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S031",
+   "S042",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0572",
+  "offeringId": "OF12",
+  "date": "2026-12-07",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S039",
+   "S041",
+   "S044",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0573",
+  "offeringId": "OF13",
+  "date": "2026-12-07",
+  "startTime": "11:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0574",
+  "offeringId": "OF14",
+  "date": "2026-12-07",
+  "startTime": "08:30",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0575",
+  "offeringId": "OF21",
+  "date": "2026-12-07",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S094",
+   "S108",
+   "S115"
+  ]
+ },
+ {
+  "id": "AS0576",
+  "offeringId": "OF23",
+  "date": "2026-12-07",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S099",
+   "S104",
+   "S105",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0577",
+  "offeringId": "OF06",
+  "date": "2026-12-08",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S004"
+  ]
+ },
+ {
+  "id": "AS0578",
+  "offeringId": "OF09",
+  "date": "2026-12-08",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S055",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0579",
+  "offeringId": "OF10",
+  "date": "2026-12-08",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S044",
+   "S046",
+   "S051",
+   "S055"
+  ]
+ },
+ {
+  "id": "AS0580",
+  "offeringId": "OF12",
+  "date": "2026-12-08",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S031",
+   "S043"
+  ]
+ },
+ {
+  "id": "AS0581",
+  "offeringId": "OF15",
+  "date": "2026-12-08",
+  "startTime": "10:00",
+  "absentStudentIds": []
+ },
+ {
+  "id": "AS0582",
+  "offeringId": "OF17",
+  "date": "2026-12-08",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S068"
+  ]
+ },
+ {
+  "id": "AS0583",
+  "offeringId": "OF18",
+  "date": "2026-12-08",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S072",
+   "S084",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0584",
+  "offeringId": "OF19",
+  "date": "2026-12-08",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S091",
+   "S094",
+   "S100",
+   "S104",
+   "S114",
+   "S115"
+  ]
+ },
+ {
+  "id": "AS0585",
+  "offeringId": "OF21",
+  "date": "2026-12-08",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S112"
+  ]
+ },
+ {
+  "id": "AS0586",
+  "offeringId": "OF04",
+  "date": "2026-12-09",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S005",
+   "S020",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0587",
+  "offeringId": "OF05",
+  "date": "2026-12-09",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S013",
+   "S021",
+   "S022"
+  ]
+ },
+ {
+  "id": "AS0588",
+  "offeringId": "OF07",
+  "date": "2026-12-09",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S039",
+   "S041",
+   "S047",
+   "S056",
+   "S059"
+  ]
+ },
+ {
+  "id": "AS0589",
+  "offeringId": "OF11",
+  "date": "2026-12-09",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S037",
+   "S043",
+   "S049",
+   "S055",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0590",
+  "offeringId": "OF13",
+  "date": "2026-12-09",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S081",
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0591",
+  "offeringId": "OF16",
+  "date": "2026-12-09",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S063"
+  ]
+ },
+ {
+  "id": "AS0592",
+  "offeringId": "OF18",
+  "date": "2026-12-09",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S068",
+   "S073",
+   "S076"
+  ]
+ },
+ {
+  "id": "AS0593",
+  "offeringId": "OF20",
+  "date": "2026-12-09",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S104",
+   "S115"
+  ]
+ },
+ {
+  "id": "AS0594",
+  "offeringId": "OF22",
+  "date": "2026-12-09",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S098",
+   "S104",
+   "S117",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0595",
+  "offeringId": "OF23",
+  "date": "2026-12-09",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S104",
+   "S106",
+   "S108",
+   "S112"
+  ]
+ },
+ {
+  "id": "AS0596",
+  "offeringId": "OF24",
+  "date": "2026-12-09",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S092",
+   "S107",
+   "S109",
+   "S111"
+  ]
+ },
+ {
+  "id": "AS0597",
+  "offeringId": "OF01",
+  "date": "2026-12-10",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S003",
+   "S006",
+   "S007",
+   "S009",
+   "S016"
+  ]
+ },
+ {
+  "id": "AS0598",
+  "offeringId": "OF02",
+  "date": "2026-12-10",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S016",
+   "S020"
+  ]
+ },
+ {
+  "id": "AS0599",
+  "offeringId": "OF03",
+  "date": "2026-12-10",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S006",
+   "S009",
+   "S016",
+   "S022",
+   "S029"
+  ]
+ },
+ {
+  "id": "AS0600",
+  "offeringId": "OF08",
+  "date": "2026-12-10",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S032",
+   "S034",
+   "S053",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0601",
+  "offeringId": "OF10",
+  "date": "2026-12-10",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S041",
+   "S049"
+  ]
+ },
+ {
+  "id": "AS0602",
+  "offeringId": "OF14",
+  "date": "2026-12-10",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S071",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0603",
+  "offeringId": "OF16",
+  "date": "2026-12-10",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S090"
+  ]
+ },
+ {
+  "id": "AS0604",
+  "offeringId": "OF19",
+  "date": "2026-12-10",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S092",
+   "S107",
+   "S111"
+  ]
+ },
+ {
+  "id": "AS0605",
+  "offeringId": "OF20",
+  "date": "2026-12-10",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S113",
+   "S117",
+   "S120"
+  ]
+ },
+ {
+  "id": "AS0606",
+  "offeringId": "OF03",
+  "date": "2026-12-11",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S006",
+   "S007",
+   "S010",
+   "S013"
+  ]
+ },
+ {
+  "id": "AS0607",
+  "offeringId": "OF05",
+  "date": "2026-12-11",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S003",
+   "S005",
+   "S007",
+   "S010"
+  ]
+ },
+ {
+  "id": "AS0608",
+  "offeringId": "OF06",
+  "date": "2026-12-11",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S009",
+   "S018",
+   "S022",
+   "S026"
+  ]
+ },
+ {
+  "id": "AS0609",
+  "offeringId": "OF07",
+  "date": "2026-12-11",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S046",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0610",
+  "offeringId": "OF09",
+  "date": "2026-12-11",
+  "startTime": "11:30",
+  "absentStudentIds": [
+   "S045",
+   "S051",
+   "S056"
+  ]
+ },
+ {
+  "id": "AS0611",
+  "offeringId": "OF15",
+  "date": "2026-12-11",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S072",
+   "S073"
+  ]
+ },
+ {
+  "id": "AS0612",
+  "offeringId": "OF17",
+  "date": "2026-12-11",
+  "startTime": "13:30",
+  "absentStudentIds": [
+   "S064",
+   "S071",
+   "S086"
+  ]
+ },
+ {
+  "id": "AS0613",
+  "offeringId": "OF22",
+  "date": "2026-12-11",
+  "startTime": "10:00",
+  "absentStudentIds": [
+   "S092",
+   "S103",
+   "S114"
+  ]
+ },
+ {
+  "id": "AS0614",
+  "offeringId": "OF24",
+  "date": "2026-12-11",
+  "startTime": "08:30",
+  "absentStudentIds": [
+   "S093",
+   "S097",
+   "S100",
+   "S104",
+   "S108",
+   "S116",
+   "S119"
+  ]
+ }
+]

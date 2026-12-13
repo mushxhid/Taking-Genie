@@ -1,0 +1,5966 @@
+[
+ {
+  "id": "SB0001",
+  "assignmentId": "AG001",
+  "studentId": "S001",
+  "submittedOn": "2026-10-05",
+  "fileName": "2026-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0002",
+  "assignmentId": "AG001",
+  "studentId": "S002",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0003",
+  "assignmentId": "AG001",
+  "studentId": "S003",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0004",
+  "assignmentId": "AG001",
+  "studentId": "S004",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0005",
+  "assignmentId": "AG001",
+  "studentId": "S007",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0006",
+  "assignmentId": "AG001",
+  "studentId": "S008",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0007",
+  "assignmentId": "AG001",
+  "studentId": "S009",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0008",
+  "assignmentId": "AG001",
+  "studentId": "S010",
+  "submittedOn": "2026-10-05",
+  "fileName": "2026-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0009",
+  "assignmentId": "AG001",
+  "studentId": "S011",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0010",
+  "assignmentId": "AG001",
+  "studentId": "S012",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0011",
+  "assignmentId": "AG001",
+  "studentId": "S013",
+  "submittedOn": "2026-10-05",
+  "fileName": "2026-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0012",
+  "assignmentId": "AG001",
+  "studentId": "S014",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0013",
+  "assignmentId": "AG001",
+  "studentId": "S016",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0014",
+  "assignmentId": "AG001",
+  "studentId": "S017",
+  "submittedOn": "2026-10-06",
+  "fileName": "2026-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0015",
+  "assignmentId": "AG001",
+  "studentId": "S018",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0016",
+  "assignmentId": "AG001",
+  "studentId": "S019",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0017",
+  "assignmentId": "AG001",
+  "studentId": "S020",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0018",
+  "assignmentId": "AG001",
+  "studentId": "S021",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0019",
+  "assignmentId": "AG001",
+  "studentId": "S022",
+  "submittedOn": "2026-10-06",
+  "fileName": "2026-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0020",
+  "assignmentId": "AG001",
+  "studentId": "S023",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0021",
+  "assignmentId": "AG001",
+  "studentId": "S024",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0022",
+  "assignmentId": "AG001",
+  "studentId": "S025",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0023",
+  "assignmentId": "AG001",
+  "studentId": "S026",
+  "submittedOn": "2026-10-06",
+  "fileName": "2026-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0024",
+  "assignmentId": "AG001",
+  "studentId": "S027",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0025",
+  "assignmentId": "AG001",
+  "studentId": "S029",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0026",
+  "assignmentId": "AG001",
+  "studentId": "S030",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0027",
+  "assignmentId": "AG002",
+  "studentId": "S004",
+  "submittedOn": "2026-12-15",
+  "fileName": "2026-FLC-04_assignment2.pdf"
+ },
+ {
+  "id": "SB0028",
+  "assignmentId": "AG002",
+  "studentId": "S006",
+  "submittedOn": "2026-12-12",
+  "fileName": "2026-FLC-06_assignment2.pdf"
+ },
+ {
+  "id": "SB0029",
+  "assignmentId": "AG002",
+  "studentId": "S007",
+  "submittedOn": "2026-12-12",
+  "fileName": "2026-FLC-07_assignment2.pdf"
+ },
+ {
+  "id": "SB0030",
+  "assignmentId": "AG002",
+  "studentId": "S010",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-10_assignment2.pdf"
+ },
+ {
+  "id": "SB0031",
+  "assignmentId": "AG002",
+  "studentId": "S013",
+  "submittedOn": "2026-12-13",
+  "fileName": "2026-FLC-13_assignment2.pdf"
+ },
+ {
+  "id": "SB0032",
+  "assignmentId": "AG002",
+  "studentId": "S020",
+  "submittedOn": "2026-12-15",
+  "fileName": "2026-FLC-20_assignment2.pdf"
+ },
+ {
+  "id": "SB0033",
+  "assignmentId": "AG002",
+  "studentId": "S024",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0034",
+  "assignmentId": "AG002",
+  "studentId": "S027",
+  "submittedOn": "2026-12-13",
+  "fileName": "2026-FLC-27_assignment2.pdf"
+ },
+ {
+  "id": "SB0035",
+  "assignmentId": "AG003",
+  "studentId": "S001",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0036",
+  "assignmentId": "AG003",
+  "studentId": "S002",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0037",
+  "assignmentId": "AG003",
+  "studentId": "S003",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0038",
+  "assignmentId": "AG003",
+  "studentId": "S005",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0039",
+  "assignmentId": "AG003",
+  "studentId": "S006",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0040",
+  "assignmentId": "AG003",
+  "studentId": "S007",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0041",
+  "assignmentId": "AG003",
+  "studentId": "S008",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0042",
+  "assignmentId": "AG003",
+  "studentId": "S010",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0043",
+  "assignmentId": "AG003",
+  "studentId": "S012",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0044",
+  "assignmentId": "AG003",
+  "studentId": "S013",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0045",
+  "assignmentId": "AG003",
+  "studentId": "S014",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0046",
+  "assignmentId": "AG003",
+  "studentId": "S015",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0047",
+  "assignmentId": "AG003",
+  "studentId": "S016",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0048",
+  "assignmentId": "AG003",
+  "studentId": "S017",
+  "submittedOn": "2026-10-06",
+  "fileName": "2026-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0049",
+  "assignmentId": "AG003",
+  "studentId": "S018",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0050",
+  "assignmentId": "AG003",
+  "studentId": "S019",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0051",
+  "assignmentId": "AG003",
+  "studentId": "S020",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0052",
+  "assignmentId": "AG003",
+  "studentId": "S021",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0053",
+  "assignmentId": "AG003",
+  "studentId": "S022",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0054",
+  "assignmentId": "AG003",
+  "studentId": "S023",
+  "submittedOn": "2026-10-06",
+  "fileName": "2026-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0055",
+  "assignmentId": "AG003",
+  "studentId": "S024",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0056",
+  "assignmentId": "AG003",
+  "studentId": "S025",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0057",
+  "assignmentId": "AG003",
+  "studentId": "S026",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0058",
+  "assignmentId": "AG003",
+  "studentId": "S027",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0059",
+  "assignmentId": "AG003",
+  "studentId": "S028",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0060",
+  "assignmentId": "AG003",
+  "studentId": "S029",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0061",
+  "assignmentId": "AG003",
+  "studentId": "S030",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0062",
+  "assignmentId": "AG004",
+  "studentId": "S001",
+  "submittedOn": "2026-12-16",
+  "fileName": "2026-FLC-01_assignment2.pdf"
+ },
+ {
+  "id": "SB0063",
+  "assignmentId": "AG004",
+  "studentId": "S004",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-04_assignment2.pdf"
+ },
+ {
+  "id": "SB0064",
+  "assignmentId": "AG004",
+  "studentId": "S005",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-05_assignment2.pdf"
+ },
+ {
+  "id": "SB0065",
+  "assignmentId": "AG004",
+  "studentId": "S007",
+  "submittedOn": "2026-12-15",
+  "fileName": "2026-FLC-07_assignment2.pdf"
+ },
+ {
+  "id": "SB0066",
+  "assignmentId": "AG004",
+  "studentId": "S012",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-12_assignment2.pdf"
+ },
+ {
+  "id": "SB0067",
+  "assignmentId": "AG004",
+  "studentId": "S014",
+  "submittedOn": "2026-12-16",
+  "fileName": "2026-FLC-14_assignment2.pdf"
+ },
+ {
+  "id": "SB0068",
+  "assignmentId": "AG004",
+  "studentId": "S023",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-23_assignment2.pdf"
+ },
+ {
+  "id": "SB0069",
+  "assignmentId": "AG004",
+  "studentId": "S024",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0070",
+  "assignmentId": "AG004",
+  "studentId": "S025",
+  "submittedOn": "2026-12-15",
+  "fileName": "2026-FLC-25_assignment2.pdf"
+ },
+ {
+  "id": "SB0071",
+  "assignmentId": "AG004",
+  "studentId": "S026",
+  "submittedOn": "2026-12-15",
+  "fileName": "2026-FLC-26_assignment2.pdf"
+ },
+ {
+  "id": "SB0072",
+  "assignmentId": "AG005",
+  "studentId": "S001",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0073",
+  "assignmentId": "AG005",
+  "studentId": "S002",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0074",
+  "assignmentId": "AG005",
+  "studentId": "S003",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0075",
+  "assignmentId": "AG005",
+  "studentId": "S004",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0076",
+  "assignmentId": "AG005",
+  "studentId": "S005",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0077",
+  "assignmentId": "AG005",
+  "studentId": "S006",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0078",
+  "assignmentId": "AG005",
+  "studentId": "S007",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0079",
+  "assignmentId": "AG005",
+  "studentId": "S008",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0080",
+  "assignmentId": "AG005",
+  "studentId": "S011",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0081",
+  "assignmentId": "AG005",
+  "studentId": "S012",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0082",
+  "assignmentId": "AG005",
+  "studentId": "S013",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0083",
+  "assignmentId": "AG005",
+  "studentId": "S014",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0084",
+  "assignmentId": "AG005",
+  "studentId": "S016",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0085",
+  "assignmentId": "AG005",
+  "studentId": "S017",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0086",
+  "assignmentId": "AG005",
+  "studentId": "S018",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0087",
+  "assignmentId": "AG005",
+  "studentId": "S019",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0088",
+  "assignmentId": "AG005",
+  "studentId": "S020",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0089",
+  "assignmentId": "AG005",
+  "studentId": "S021",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0090",
+  "assignmentId": "AG005",
+  "studentId": "S022",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0091",
+  "assignmentId": "AG005",
+  "studentId": "S023",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0092",
+  "assignmentId": "AG005",
+  "studentId": "S024",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0093",
+  "assignmentId": "AG005",
+  "studentId": "S025",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0094",
+  "assignmentId": "AG005",
+  "studentId": "S026",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0095",
+  "assignmentId": "AG005",
+  "studentId": "S027",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0096",
+  "assignmentId": "AG005",
+  "studentId": "S028",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0097",
+  "assignmentId": "AG005",
+  "studentId": "S029",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0098",
+  "assignmentId": "AG005",
+  "studentId": "S030",
+  "submittedOn": "2026-10-07",
+  "fileName": "2026-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0099",
+  "assignmentId": "AG006",
+  "studentId": "S008",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-08_assignment2.pdf"
+ },
+ {
+  "id": "SB0100",
+  "assignmentId": "AG006",
+  "studentId": "S009",
+  "submittedOn": "2026-12-17",
+  "fileName": "2026-FLC-09_assignment2.pdf"
+ },
+ {
+  "id": "SB0101",
+  "assignmentId": "AG006",
+  "studentId": "S011",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-11_assignment2.pdf"
+ },
+ {
+  "id": "SB0102",
+  "assignmentId": "AG006",
+  "studentId": "S012",
+  "submittedOn": "2026-12-16",
+  "fileName": "2026-FLC-12_assignment2.pdf"
+ },
+ {
+  "id": "SB0103",
+  "assignmentId": "AG006",
+  "studentId": "S017",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-17_assignment2.pdf"
+ },
+ {
+  "id": "SB0104",
+  "assignmentId": "AG006",
+  "studentId": "S019",
+  "submittedOn": "2026-12-17",
+  "fileName": "2026-FLC-19_assignment2.pdf"
+ },
+ {
+  "id": "SB0105",
+  "assignmentId": "AG006",
+  "studentId": "S021",
+  "submittedOn": "2026-12-17",
+  "fileName": "2026-FLC-21_assignment2.pdf"
+ },
+ {
+  "id": "SB0106",
+  "assignmentId": "AG006",
+  "studentId": "S022",
+  "submittedOn": "2026-12-15",
+  "fileName": "2026-FLC-22_assignment2.pdf"
+ },
+ {
+  "id": "SB0107",
+  "assignmentId": "AG006",
+  "studentId": "S025",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-25_assignment2.pdf"
+ },
+ {
+  "id": "SB0108",
+  "assignmentId": "AG006",
+  "studentId": "S026",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-26_assignment2.pdf"
+ },
+ {
+  "id": "SB0109",
+  "assignmentId": "AG007",
+  "studentId": "S001",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0110",
+  "assignmentId": "AG007",
+  "studentId": "S002",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0111",
+  "assignmentId": "AG007",
+  "studentId": "S003",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0112",
+  "assignmentId": "AG007",
+  "studentId": "S004",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0113",
+  "assignmentId": "AG007",
+  "studentId": "S006",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0114",
+  "assignmentId": "AG007",
+  "studentId": "S007",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0115",
+  "assignmentId": "AG007",
+  "studentId": "S008",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0116",
+  "assignmentId": "AG007",
+  "studentId": "S009",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0117",
+  "assignmentId": "AG007",
+  "studentId": "S010",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0118",
+  "assignmentId": "AG007",
+  "studentId": "S011",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0119",
+  "assignmentId": "AG007",
+  "studentId": "S012",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0120",
+  "assignmentId": "AG007",
+  "studentId": "S013",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0121",
+  "assignmentId": "AG007",
+  "studentId": "S014",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0122",
+  "assignmentId": "AG007",
+  "studentId": "S015",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0123",
+  "assignmentId": "AG007",
+  "studentId": "S016",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0124",
+  "assignmentId": "AG007",
+  "studentId": "S017",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0125",
+  "assignmentId": "AG007",
+  "studentId": "S018",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0126",
+  "assignmentId": "AG007",
+  "studentId": "S019",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0127",
+  "assignmentId": "AG007",
+  "studentId": "S020",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0128",
+  "assignmentId": "AG007",
+  "studentId": "S021",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0129",
+  "assignmentId": "AG007",
+  "studentId": "S022",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0130",
+  "assignmentId": "AG007",
+  "studentId": "S023",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0131",
+  "assignmentId": "AG007",
+  "studentId": "S024",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0132",
+  "assignmentId": "AG007",
+  "studentId": "S025",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0133",
+  "assignmentId": "AG007",
+  "studentId": "S026",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0134",
+  "assignmentId": "AG007",
+  "studentId": "S028",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0135",
+  "assignmentId": "AG007",
+  "studentId": "S029",
+  "submittedOn": "2026-10-08",
+  "fileName": "2026-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0136",
+  "assignmentId": "AG007",
+  "studentId": "S030",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0137",
+  "assignmentId": "AG008",
+  "studentId": "S003",
+  "submittedOn": "2026-12-18",
+  "fileName": "2026-FLC-03_assignment2.pdf"
+ },
+ {
+  "id": "SB0138",
+  "assignmentId": "AG008",
+  "studentId": "S005",
+  "submittedOn": "2026-12-15",
+  "fileName": "2026-FLC-05_assignment2.pdf"
+ },
+ {
+  "id": "SB0139",
+  "assignmentId": "AG008",
+  "studentId": "S009",
+  "submittedOn": "2026-12-15",
+  "fileName": "2026-FLC-09_assignment2.pdf"
+ },
+ {
+  "id": "SB0140",
+  "assignmentId": "AG008",
+  "studentId": "S010",
+  "submittedOn": "2026-12-18",
+  "fileName": "2026-FLC-10_assignment2.pdf"
+ },
+ {
+  "id": "SB0141",
+  "assignmentId": "AG008",
+  "studentId": "S018",
+  "submittedOn": "2026-12-18",
+  "fileName": "2026-FLC-18_assignment2.pdf"
+ },
+ {
+  "id": "SB0142",
+  "assignmentId": "AG008",
+  "studentId": "S021",
+  "submittedOn": "2026-12-18",
+  "fileName": "2026-FLC-21_assignment2.pdf"
+ },
+ {
+  "id": "SB0143",
+  "assignmentId": "AG008",
+  "studentId": "S022",
+  "submittedOn": "2026-12-18",
+  "fileName": "2026-FLC-22_assignment2.pdf"
+ },
+ {
+  "id": "SB0144",
+  "assignmentId": "AG008",
+  "studentId": "S025",
+  "submittedOn": "2026-12-18",
+  "fileName": "2026-FLC-25_assignment2.pdf"
+ },
+ {
+  "id": "SB0145",
+  "assignmentId": "AG009",
+  "studentId": "S002",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0146",
+  "assignmentId": "AG009",
+  "studentId": "S003",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0147",
+  "assignmentId": "AG009",
+  "studentId": "S004",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0148",
+  "assignmentId": "AG009",
+  "studentId": "S005",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0149",
+  "assignmentId": "AG009",
+  "studentId": "S006",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0150",
+  "assignmentId": "AG009",
+  "studentId": "S007",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0151",
+  "assignmentId": "AG009",
+  "studentId": "S008",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0152",
+  "assignmentId": "AG009",
+  "studentId": "S009",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0153",
+  "assignmentId": "AG009",
+  "studentId": "S010",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0154",
+  "assignmentId": "AG009",
+  "studentId": "S012",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0155",
+  "assignmentId": "AG009",
+  "studentId": "S014",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0156",
+  "assignmentId": "AG009",
+  "studentId": "S015",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0157",
+  "assignmentId": "AG009",
+  "studentId": "S016",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0158",
+  "assignmentId": "AG009",
+  "studentId": "S017",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0159",
+  "assignmentId": "AG009",
+  "studentId": "S019",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0160",
+  "assignmentId": "AG009",
+  "studentId": "S021",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0161",
+  "assignmentId": "AG009",
+  "studentId": "S022",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0162",
+  "assignmentId": "AG009",
+  "studentId": "S023",
+  "submittedOn": "2026-10-09",
+  "fileName": "2026-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0163",
+  "assignmentId": "AG009",
+  "studentId": "S024",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0164",
+  "assignmentId": "AG009",
+  "studentId": "S025",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0165",
+  "assignmentId": "AG009",
+  "studentId": "S026",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0166",
+  "assignmentId": "AG009",
+  "studentId": "S027",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0167",
+  "assignmentId": "AG009",
+  "studentId": "S028",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0168",
+  "assignmentId": "AG009",
+  "studentId": "S029",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0169",
+  "assignmentId": "AG009",
+  "studentId": "S030",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0170",
+  "assignmentId": "AG010",
+  "studentId": "S001",
+  "submittedOn": "2026-12-16",
+  "fileName": "2026-FLC-01_assignment2.pdf"
+ },
+ {
+  "id": "SB0171",
+  "assignmentId": "AG010",
+  "studentId": "S014",
+  "submittedOn": "2026-12-18",
+  "fileName": "2026-FLC-14_assignment2.pdf"
+ },
+ {
+  "id": "SB0172",
+  "assignmentId": "AG010",
+  "studentId": "S015",
+  "submittedOn": "2026-12-19",
+  "fileName": "2026-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0173",
+  "assignmentId": "AG010",
+  "studentId": "S017",
+  "submittedOn": "2026-12-19",
+  "fileName": "2026-FLC-17_assignment2.pdf"
+ },
+ {
+  "id": "SB0174",
+  "assignmentId": "AG010",
+  "studentId": "S022",
+  "submittedOn": "2026-12-19",
+  "fileName": "2026-FLC-22_assignment2.pdf"
+ },
+ {
+  "id": "SB0175",
+  "assignmentId": "AG010",
+  "studentId": "S023",
+  "submittedOn": "2026-12-17",
+  "fileName": "2026-FLC-23_assignment2.pdf"
+ },
+ {
+  "id": "SB0176",
+  "assignmentId": "AG010",
+  "studentId": "S025",
+  "submittedOn": "2026-12-19",
+  "fileName": "2026-FLC-25_assignment2.pdf"
+ },
+ {
+  "id": "SB0177",
+  "assignmentId": "AG011",
+  "studentId": "S001",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0178",
+  "assignmentId": "AG011",
+  "studentId": "S002",
+  "submittedOn": "2026-10-13",
+  "fileName": "2026-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0179",
+  "assignmentId": "AG011",
+  "studentId": "S003",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0180",
+  "assignmentId": "AG011",
+  "studentId": "S004",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0181",
+  "assignmentId": "AG011",
+  "studentId": "S005",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0182",
+  "assignmentId": "AG011",
+  "studentId": "S006",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0183",
+  "assignmentId": "AG011",
+  "studentId": "S007",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0184",
+  "assignmentId": "AG011",
+  "studentId": "S009",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0185",
+  "assignmentId": "AG011",
+  "studentId": "S010",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0186",
+  "assignmentId": "AG011",
+  "studentId": "S011",
+  "submittedOn": "2026-10-13",
+  "fileName": "2026-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0187",
+  "assignmentId": "AG011",
+  "studentId": "S012",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0188",
+  "assignmentId": "AG011",
+  "studentId": "S013",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0189",
+  "assignmentId": "AG011",
+  "studentId": "S014",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0190",
+  "assignmentId": "AG011",
+  "studentId": "S016",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0191",
+  "assignmentId": "AG011",
+  "studentId": "S017",
+  "submittedOn": "2026-10-13",
+  "fileName": "2026-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0192",
+  "assignmentId": "AG011",
+  "studentId": "S018",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0193",
+  "assignmentId": "AG011",
+  "studentId": "S020",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0194",
+  "assignmentId": "AG011",
+  "studentId": "S021",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0195",
+  "assignmentId": "AG011",
+  "studentId": "S023",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0196",
+  "assignmentId": "AG011",
+  "studentId": "S024",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0197",
+  "assignmentId": "AG011",
+  "studentId": "S025",
+  "submittedOn": "2026-10-10",
+  "fileName": "2026-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0198",
+  "assignmentId": "AG011",
+  "studentId": "S026",
+  "submittedOn": "2026-10-11",
+  "fileName": "2026-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0199",
+  "assignmentId": "AG011",
+  "studentId": "S028",
+  "submittedOn": "2026-10-13",
+  "fileName": "2026-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0200",
+  "assignmentId": "AG011",
+  "studentId": "S029",
+  "submittedOn": "2026-10-12",
+  "fileName": "2026-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0201",
+  "assignmentId": "AG011",
+  "studentId": "S030",
+  "submittedOn": "2026-10-13",
+  "fileName": "2026-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0202",
+  "assignmentId": "AG012",
+  "studentId": "S009",
+  "submittedOn": "2026-12-15",
+  "fileName": "2026-FLC-09_assignment2.pdf"
+ },
+ {
+  "id": "SB0203",
+  "assignmentId": "AG012",
+  "studentId": "S011",
+  "submittedOn": "2026-12-12",
+  "fileName": "2026-FLC-11_assignment2.pdf"
+ },
+ {
+  "id": "SB0204",
+  "assignmentId": "AG012",
+  "studentId": "S012",
+  "submittedOn": "2026-12-12",
+  "fileName": "2026-FLC-12_assignment2.pdf"
+ },
+ {
+  "id": "SB0205",
+  "assignmentId": "AG012",
+  "studentId": "S014",
+  "submittedOn": "2026-12-13",
+  "fileName": "2026-FLC-14_assignment2.pdf"
+ },
+ {
+  "id": "SB0206",
+  "assignmentId": "AG012",
+  "studentId": "S017",
+  "submittedOn": "2026-12-13",
+  "fileName": "2026-FLC-17_assignment2.pdf"
+ },
+ {
+  "id": "SB0207",
+  "assignmentId": "AG012",
+  "studentId": "S018",
+  "submittedOn": "2026-12-12",
+  "fileName": "2026-FLC-18_assignment2.pdf"
+ },
+ {
+  "id": "SB0208",
+  "assignmentId": "AG012",
+  "studentId": "S021",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-21_assignment2.pdf"
+ },
+ {
+  "id": "SB0209",
+  "assignmentId": "AG012",
+  "studentId": "S022",
+  "submittedOn": "2026-12-14",
+  "fileName": "2026-FLC-22_assignment2.pdf"
+ },
+ {
+  "id": "SB0210",
+  "assignmentId": "AG012",
+  "studentId": "S024",
+  "submittedOn": "2026-12-15",
+  "fileName": "2026-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0211",
+  "assignmentId": "AG013",
+  "studentId": "S031",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0212",
+  "assignmentId": "AG013",
+  "studentId": "S032",
+  "submittedOn": "2026-10-05",
+  "fileName": "2025-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0213",
+  "assignmentId": "AG013",
+  "studentId": "S033",
+  "submittedOn": "2026-10-05",
+  "fileName": "2025-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0214",
+  "assignmentId": "AG013",
+  "studentId": "S034",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0215",
+  "assignmentId": "AG013",
+  "studentId": "S035",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0216",
+  "assignmentId": "AG013",
+  "studentId": "S037",
+  "submittedOn": "2026-10-05",
+  "fileName": "2025-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0217",
+  "assignmentId": "AG013",
+  "studentId": "S038",
+  "submittedOn": "2026-10-05",
+  "fileName": "2025-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0218",
+  "assignmentId": "AG013",
+  "studentId": "S040",
+  "submittedOn": "2026-10-05",
+  "fileName": "2025-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0219",
+  "assignmentId": "AG013",
+  "studentId": "S041",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0220",
+  "assignmentId": "AG013",
+  "studentId": "S042",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0221",
+  "assignmentId": "AG013",
+  "studentId": "S043",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0222",
+  "assignmentId": "AG013",
+  "studentId": "S044",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0223",
+  "assignmentId": "AG013",
+  "studentId": "S045",
+  "submittedOn": "2026-10-05",
+  "fileName": "2025-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0224",
+  "assignmentId": "AG013",
+  "studentId": "S046",
+  "submittedOn": "2026-10-05",
+  "fileName": "2025-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0225",
+  "assignmentId": "AG013",
+  "studentId": "S047",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0226",
+  "assignmentId": "AG013",
+  "studentId": "S048",
+  "submittedOn": "2026-10-05",
+  "fileName": "2025-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0227",
+  "assignmentId": "AG013",
+  "studentId": "S049",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0228",
+  "assignmentId": "AG013",
+  "studentId": "S050",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0229",
+  "assignmentId": "AG013",
+  "studentId": "S051",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0230",
+  "assignmentId": "AG013",
+  "studentId": "S052",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0231",
+  "assignmentId": "AG013",
+  "studentId": "S053",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0232",
+  "assignmentId": "AG013",
+  "studentId": "S054",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0233",
+  "assignmentId": "AG013",
+  "studentId": "S055",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0234",
+  "assignmentId": "AG013",
+  "studentId": "S056",
+  "submittedOn": "2026-10-05",
+  "fileName": "2025-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0235",
+  "assignmentId": "AG013",
+  "studentId": "S057",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0236",
+  "assignmentId": "AG013",
+  "studentId": "S058",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0237",
+  "assignmentId": "AG013",
+  "studentId": "S059",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0238",
+  "assignmentId": "AG013",
+  "studentId": "S060",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0239",
+  "assignmentId": "AG014",
+  "studentId": "S035",
+  "submittedOn": "2026-12-13",
+  "fileName": "2025-FLC-05_assignment2.pdf"
+ },
+ {
+  "id": "SB0240",
+  "assignmentId": "AG014",
+  "studentId": "S036",
+  "submittedOn": "2026-12-13",
+  "fileName": "2025-FLC-06_assignment2.pdf"
+ },
+ {
+  "id": "SB0241",
+  "assignmentId": "AG014",
+  "studentId": "S042",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-12_assignment2.pdf"
+ },
+ {
+  "id": "SB0242",
+  "assignmentId": "AG014",
+  "studentId": "S045",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0243",
+  "assignmentId": "AG014",
+  "studentId": "S046",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-16_assignment2.pdf"
+ },
+ {
+  "id": "SB0244",
+  "assignmentId": "AG014",
+  "studentId": "S048",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-18_assignment2.pdf"
+ },
+ {
+  "id": "SB0245",
+  "assignmentId": "AG014",
+  "studentId": "S050",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-20_assignment2.pdf"
+ },
+ {
+  "id": "SB0246",
+  "assignmentId": "AG014",
+  "studentId": "S051",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-21_assignment2.pdf"
+ },
+ {
+  "id": "SB0247",
+  "assignmentId": "AG014",
+  "studentId": "S054",
+  "submittedOn": "2026-12-13",
+  "fileName": "2025-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0248",
+  "assignmentId": "AG014",
+  "studentId": "S060",
+  "submittedOn": "2026-12-13",
+  "fileName": "2025-FLC-30_assignment2.pdf"
+ },
+ {
+  "id": "SB0249",
+  "assignmentId": "AG015",
+  "studentId": "S031",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0250",
+  "assignmentId": "AG015",
+  "studentId": "S032",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0251",
+  "assignmentId": "AG015",
+  "studentId": "S033",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0252",
+  "assignmentId": "AG015",
+  "studentId": "S034",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0253",
+  "assignmentId": "AG015",
+  "studentId": "S035",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0254",
+  "assignmentId": "AG015",
+  "studentId": "S036",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0255",
+  "assignmentId": "AG015",
+  "studentId": "S037",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0256",
+  "assignmentId": "AG015",
+  "studentId": "S038",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0257",
+  "assignmentId": "AG015",
+  "studentId": "S039",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0258",
+  "assignmentId": "AG015",
+  "studentId": "S040",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0259",
+  "assignmentId": "AG015",
+  "studentId": "S041",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0260",
+  "assignmentId": "AG015",
+  "studentId": "S043",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0261",
+  "assignmentId": "AG015",
+  "studentId": "S044",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0262",
+  "assignmentId": "AG015",
+  "studentId": "S045",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0263",
+  "assignmentId": "AG015",
+  "studentId": "S046",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0264",
+  "assignmentId": "AG015",
+  "studentId": "S047",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0265",
+  "assignmentId": "AG015",
+  "studentId": "S048",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0266",
+  "assignmentId": "AG015",
+  "studentId": "S049",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0267",
+  "assignmentId": "AG015",
+  "studentId": "S050",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0268",
+  "assignmentId": "AG015",
+  "studentId": "S052",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0269",
+  "assignmentId": "AG015",
+  "studentId": "S054",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0270",
+  "assignmentId": "AG015",
+  "studentId": "S055",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0271",
+  "assignmentId": "AG015",
+  "studentId": "S057",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0272",
+  "assignmentId": "AG015",
+  "studentId": "S058",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0273",
+  "assignmentId": "AG015",
+  "studentId": "S059",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0274",
+  "assignmentId": "AG015",
+  "studentId": "S060",
+  "submittedOn": "2026-10-06",
+  "fileName": "2025-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0275",
+  "assignmentId": "AG016",
+  "studentId": "S032",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-02_assignment2.pdf"
+ },
+ {
+  "id": "SB0276",
+  "assignmentId": "AG016",
+  "studentId": "S033",
+  "submittedOn": "2026-12-15",
+  "fileName": "2025-FLC-03_assignment2.pdf"
+ },
+ {
+  "id": "SB0277",
+  "assignmentId": "AG016",
+  "studentId": "S035",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-05_assignment2.pdf"
+ },
+ {
+  "id": "SB0278",
+  "assignmentId": "AG016",
+  "studentId": "S045",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0279",
+  "assignmentId": "AG016",
+  "studentId": "S047",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-17_assignment2.pdf"
+ },
+ {
+  "id": "SB0280",
+  "assignmentId": "AG016",
+  "studentId": "S054",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0281",
+  "assignmentId": "AG016",
+  "studentId": "S055",
+  "submittedOn": "2026-12-15",
+  "fileName": "2025-FLC-25_assignment2.pdf"
+ },
+ {
+  "id": "SB0282",
+  "assignmentId": "AG016",
+  "studentId": "S058",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-28_assignment2.pdf"
+ },
+ {
+  "id": "SB0283",
+  "assignmentId": "AG017",
+  "studentId": "S031",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0284",
+  "assignmentId": "AG017",
+  "studentId": "S032",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0285",
+  "assignmentId": "AG017",
+  "studentId": "S033",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0286",
+  "assignmentId": "AG017",
+  "studentId": "S034",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0287",
+  "assignmentId": "AG017",
+  "studentId": "S035",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0288",
+  "assignmentId": "AG017",
+  "studentId": "S036",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0289",
+  "assignmentId": "AG017",
+  "studentId": "S037",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0290",
+  "assignmentId": "AG017",
+  "studentId": "S038",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0291",
+  "assignmentId": "AG017",
+  "studentId": "S039",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0292",
+  "assignmentId": "AG017",
+  "studentId": "S040",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0293",
+  "assignmentId": "AG017",
+  "studentId": "S041",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0294",
+  "assignmentId": "AG017",
+  "studentId": "S042",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0295",
+  "assignmentId": "AG017",
+  "studentId": "S043",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0296",
+  "assignmentId": "AG017",
+  "studentId": "S044",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0297",
+  "assignmentId": "AG017",
+  "studentId": "S046",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0298",
+  "assignmentId": "AG017",
+  "studentId": "S047",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0299",
+  "assignmentId": "AG017",
+  "studentId": "S048",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0300",
+  "assignmentId": "AG017",
+  "studentId": "S050",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0301",
+  "assignmentId": "AG017",
+  "studentId": "S051",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0302",
+  "assignmentId": "AG017",
+  "studentId": "S052",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0303",
+  "assignmentId": "AG017",
+  "studentId": "S054",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0304",
+  "assignmentId": "AG017",
+  "studentId": "S055",
+  "submittedOn": "2026-10-07",
+  "fileName": "2025-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0305",
+  "assignmentId": "AG017",
+  "studentId": "S056",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0306",
+  "assignmentId": "AG017",
+  "studentId": "S057",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0307",
+  "assignmentId": "AG017",
+  "studentId": "S058",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0308",
+  "assignmentId": "AG017",
+  "studentId": "S059",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0309",
+  "assignmentId": "AG017",
+  "studentId": "S060",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0310",
+  "assignmentId": "AG018",
+  "studentId": "S045",
+  "submittedOn": "2026-12-15",
+  "fileName": "2025-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0311",
+  "assignmentId": "AG018",
+  "studentId": "S058",
+  "submittedOn": "2026-12-17",
+  "fileName": "2025-FLC-28_assignment2.pdf"
+ },
+ {
+  "id": "SB0312",
+  "assignmentId": "AG019",
+  "studentId": "S031",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0313",
+  "assignmentId": "AG019",
+  "studentId": "S032",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0314",
+  "assignmentId": "AG019",
+  "studentId": "S033",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0315",
+  "assignmentId": "AG019",
+  "studentId": "S034",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0316",
+  "assignmentId": "AG019",
+  "studentId": "S035",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0317",
+  "assignmentId": "AG019",
+  "studentId": "S036",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0318",
+  "assignmentId": "AG019",
+  "studentId": "S037",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0319",
+  "assignmentId": "AG019",
+  "studentId": "S039",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0320",
+  "assignmentId": "AG019",
+  "studentId": "S040",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0321",
+  "assignmentId": "AG019",
+  "studentId": "S041",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0322",
+  "assignmentId": "AG019",
+  "studentId": "S042",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0323",
+  "assignmentId": "AG019",
+  "studentId": "S043",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0324",
+  "assignmentId": "AG019",
+  "studentId": "S044",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0325",
+  "assignmentId": "AG019",
+  "studentId": "S045",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0326",
+  "assignmentId": "AG019",
+  "studentId": "S046",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0327",
+  "assignmentId": "AG019",
+  "studentId": "S047",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0328",
+  "assignmentId": "AG019",
+  "studentId": "S048",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0329",
+  "assignmentId": "AG019",
+  "studentId": "S049",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0330",
+  "assignmentId": "AG019",
+  "studentId": "S050",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0331",
+  "assignmentId": "AG019",
+  "studentId": "S051",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0332",
+  "assignmentId": "AG019",
+  "studentId": "S052",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0333",
+  "assignmentId": "AG019",
+  "studentId": "S053",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0334",
+  "assignmentId": "AG019",
+  "studentId": "S055",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0335",
+  "assignmentId": "AG019",
+  "studentId": "S056",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0336",
+  "assignmentId": "AG019",
+  "studentId": "S057",
+  "submittedOn": "2026-10-08",
+  "fileName": "2025-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0337",
+  "assignmentId": "AG019",
+  "studentId": "S058",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0338",
+  "assignmentId": "AG019",
+  "studentId": "S059",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0339",
+  "assignmentId": "AG019",
+  "studentId": "S060",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0340",
+  "assignmentId": "AG020",
+  "studentId": "S037",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-07_assignment2.pdf"
+ },
+ {
+  "id": "SB0341",
+  "assignmentId": "AG020",
+  "studentId": "S040",
+  "submittedOn": "2026-12-17",
+  "fileName": "2025-FLC-10_assignment2.pdf"
+ },
+ {
+  "id": "SB0342",
+  "assignmentId": "AG020",
+  "studentId": "S041",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-11_assignment2.pdf"
+ },
+ {
+  "id": "SB0343",
+  "assignmentId": "AG020",
+  "studentId": "S043",
+  "submittedOn": "2026-12-19",
+  "fileName": "2025-FLC-13_assignment2.pdf"
+ },
+ {
+  "id": "SB0344",
+  "assignmentId": "AG020",
+  "studentId": "S044",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-14_assignment2.pdf"
+ },
+ {
+  "id": "SB0345",
+  "assignmentId": "AG020",
+  "studentId": "S045",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0346",
+  "assignmentId": "AG020",
+  "studentId": "S046",
+  "submittedOn": "2026-12-17",
+  "fileName": "2025-FLC-16_assignment2.pdf"
+ },
+ {
+  "id": "SB0347",
+  "assignmentId": "AG020",
+  "studentId": "S055",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-25_assignment2.pdf"
+ },
+ {
+  "id": "SB0348",
+  "assignmentId": "AG020",
+  "studentId": "S056",
+  "submittedOn": "2026-12-19",
+  "fileName": "2025-FLC-26_assignment2.pdf"
+ },
+ {
+  "id": "SB0349",
+  "assignmentId": "AG020",
+  "studentId": "S057",
+  "submittedOn": "2026-12-19",
+  "fileName": "2025-FLC-27_assignment2.pdf"
+ },
+ {
+  "id": "SB0350",
+  "assignmentId": "AG020",
+  "studentId": "S058",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-28_assignment2.pdf"
+ },
+ {
+  "id": "SB0351",
+  "assignmentId": "AG021",
+  "studentId": "S031",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0352",
+  "assignmentId": "AG021",
+  "studentId": "S032",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0353",
+  "assignmentId": "AG021",
+  "studentId": "S033",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0354",
+  "assignmentId": "AG021",
+  "studentId": "S034",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0355",
+  "assignmentId": "AG021",
+  "studentId": "S035",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0356",
+  "assignmentId": "AG021",
+  "studentId": "S036",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0357",
+  "assignmentId": "AG021",
+  "studentId": "S037",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0358",
+  "assignmentId": "AG021",
+  "studentId": "S038",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0359",
+  "assignmentId": "AG021",
+  "studentId": "S039",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0360",
+  "assignmentId": "AG021",
+  "studentId": "S040",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0361",
+  "assignmentId": "AG021",
+  "studentId": "S041",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0362",
+  "assignmentId": "AG021",
+  "studentId": "S042",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0363",
+  "assignmentId": "AG021",
+  "studentId": "S043",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0364",
+  "assignmentId": "AG021",
+  "studentId": "S044",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0365",
+  "assignmentId": "AG021",
+  "studentId": "S045",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0366",
+  "assignmentId": "AG021",
+  "studentId": "S046",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0367",
+  "assignmentId": "AG021",
+  "studentId": "S047",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0368",
+  "assignmentId": "AG021",
+  "studentId": "S048",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0369",
+  "assignmentId": "AG021",
+  "studentId": "S049",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0370",
+  "assignmentId": "AG021",
+  "studentId": "S050",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0371",
+  "assignmentId": "AG021",
+  "studentId": "S051",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0372",
+  "assignmentId": "AG021",
+  "studentId": "S052",
+  "submittedOn": "2026-10-09",
+  "fileName": "2025-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0373",
+  "assignmentId": "AG021",
+  "studentId": "S053",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0374",
+  "assignmentId": "AG021",
+  "studentId": "S054",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0375",
+  "assignmentId": "AG021",
+  "studentId": "S056",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0376",
+  "assignmentId": "AG021",
+  "studentId": "S057",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0377",
+  "assignmentId": "AG021",
+  "studentId": "S058",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0378",
+  "assignmentId": "AG021",
+  "studentId": "S059",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0379",
+  "assignmentId": "AG021",
+  "studentId": "S060",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0380",
+  "assignmentId": "AG022",
+  "studentId": "S032",
+  "submittedOn": "2026-12-15",
+  "fileName": "2025-FLC-02_assignment2.pdf"
+ },
+ {
+  "id": "SB0381",
+  "assignmentId": "AG022",
+  "studentId": "S045",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0382",
+  "assignmentId": "AG022",
+  "studentId": "S052",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-22_assignment2.pdf"
+ },
+ {
+  "id": "SB0383",
+  "assignmentId": "AG022",
+  "studentId": "S055",
+  "submittedOn": "2026-12-15",
+  "fileName": "2025-FLC-25_assignment2.pdf"
+ },
+ {
+  "id": "SB0384",
+  "assignmentId": "AG022",
+  "studentId": "S058",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-28_assignment2.pdf"
+ },
+ {
+  "id": "SB0385",
+  "assignmentId": "AG022",
+  "studentId": "S059",
+  "submittedOn": "2026-12-12",
+  "fileName": "2025-FLC-29_assignment2.pdf"
+ },
+ {
+  "id": "SB0386",
+  "assignmentId": "AG023",
+  "studentId": "S031",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0387",
+  "assignmentId": "AG023",
+  "studentId": "S033",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0388",
+  "assignmentId": "AG023",
+  "studentId": "S034",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0389",
+  "assignmentId": "AG023",
+  "studentId": "S035",
+  "submittedOn": "2026-10-13",
+  "fileName": "2025-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0390",
+  "assignmentId": "AG023",
+  "studentId": "S036",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0391",
+  "assignmentId": "AG023",
+  "studentId": "S037",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0392",
+  "assignmentId": "AG023",
+  "studentId": "S038",
+  "submittedOn": "2026-10-13",
+  "fileName": "2025-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0393",
+  "assignmentId": "AG023",
+  "studentId": "S039",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0394",
+  "assignmentId": "AG023",
+  "studentId": "S040",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0395",
+  "assignmentId": "AG023",
+  "studentId": "S042",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0396",
+  "assignmentId": "AG023",
+  "studentId": "S043",
+  "submittedOn": "2026-10-13",
+  "fileName": "2025-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0397",
+  "assignmentId": "AG023",
+  "studentId": "S044",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0398",
+  "assignmentId": "AG023",
+  "studentId": "S045",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0399",
+  "assignmentId": "AG023",
+  "studentId": "S046",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0400",
+  "assignmentId": "AG023",
+  "studentId": "S047",
+  "submittedOn": "2026-10-13",
+  "fileName": "2025-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0401",
+  "assignmentId": "AG023",
+  "studentId": "S048",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0402",
+  "assignmentId": "AG023",
+  "studentId": "S049",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0403",
+  "assignmentId": "AG023",
+  "studentId": "S050",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0404",
+  "assignmentId": "AG023",
+  "studentId": "S051",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0405",
+  "assignmentId": "AG023",
+  "studentId": "S052",
+  "submittedOn": "2026-10-10",
+  "fileName": "2025-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0406",
+  "assignmentId": "AG023",
+  "studentId": "S053",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0407",
+  "assignmentId": "AG023",
+  "studentId": "S054",
+  "submittedOn": "2026-10-13",
+  "fileName": "2025-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0408",
+  "assignmentId": "AG023",
+  "studentId": "S055",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0409",
+  "assignmentId": "AG023",
+  "studentId": "S056",
+  "submittedOn": "2026-10-11",
+  "fileName": "2025-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0410",
+  "assignmentId": "AG023",
+  "studentId": "S057",
+  "submittedOn": "2026-10-12",
+  "fileName": "2025-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0411",
+  "assignmentId": "AG023",
+  "studentId": "S060",
+  "submittedOn": "2026-10-13",
+  "fileName": "2025-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0412",
+  "assignmentId": "AG024",
+  "studentId": "S033",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-03_assignment2.pdf"
+ },
+ {
+  "id": "SB0413",
+  "assignmentId": "AG024",
+  "studentId": "S036",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-06_assignment2.pdf"
+ },
+ {
+  "id": "SB0414",
+  "assignmentId": "AG024",
+  "studentId": "S038",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-08_assignment2.pdf"
+ },
+ {
+  "id": "SB0415",
+  "assignmentId": "AG024",
+  "studentId": "S042",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-12_assignment2.pdf"
+ },
+ {
+  "id": "SB0416",
+  "assignmentId": "AG024",
+  "studentId": "S043",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-13_assignment2.pdf"
+ },
+ {
+  "id": "SB0417",
+  "assignmentId": "AG024",
+  "studentId": "S045",
+  "submittedOn": "2026-12-15",
+  "fileName": "2025-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0418",
+  "assignmentId": "AG024",
+  "studentId": "S046",
+  "submittedOn": "2026-12-15",
+  "fileName": "2025-FLC-16_assignment2.pdf"
+ },
+ {
+  "id": "SB0419",
+  "assignmentId": "AG024",
+  "studentId": "S048",
+  "submittedOn": "2026-12-16",
+  "fileName": "2025-FLC-18_assignment2.pdf"
+ },
+ {
+  "id": "SB0420",
+  "assignmentId": "AG024",
+  "studentId": "S051",
+  "submittedOn": "2026-12-15",
+  "fileName": "2025-FLC-21_assignment2.pdf"
+ },
+ {
+  "id": "SB0421",
+  "assignmentId": "AG024",
+  "studentId": "S055",
+  "submittedOn": "2026-12-14",
+  "fileName": "2025-FLC-25_assignment2.pdf"
+ },
+ {
+  "id": "SB0422",
+  "assignmentId": "AG025",
+  "studentId": "S061",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0423",
+  "assignmentId": "AG025",
+  "studentId": "S062",
+  "submittedOn": "2026-10-05",
+  "fileName": "2024-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0424",
+  "assignmentId": "AG025",
+  "studentId": "S064",
+  "submittedOn": "2026-10-05",
+  "fileName": "2024-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0425",
+  "assignmentId": "AG025",
+  "studentId": "S065",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0426",
+  "assignmentId": "AG025",
+  "studentId": "S066",
+  "submittedOn": "2026-10-05",
+  "fileName": "2024-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0427",
+  "assignmentId": "AG025",
+  "studentId": "S067",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0428",
+  "assignmentId": "AG025",
+  "studentId": "S068",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0429",
+  "assignmentId": "AG025",
+  "studentId": "S070",
+  "submittedOn": "2026-10-05",
+  "fileName": "2024-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0430",
+  "assignmentId": "AG025",
+  "studentId": "S071",
+  "submittedOn": "2026-10-05",
+  "fileName": "2024-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0431",
+  "assignmentId": "AG025",
+  "studentId": "S072",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0432",
+  "assignmentId": "AG025",
+  "studentId": "S073",
+  "submittedOn": "2026-10-05",
+  "fileName": "2024-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0433",
+  "assignmentId": "AG025",
+  "studentId": "S074",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0434",
+  "assignmentId": "AG025",
+  "studentId": "S075",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0435",
+  "assignmentId": "AG025",
+  "studentId": "S076",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0436",
+  "assignmentId": "AG025",
+  "studentId": "S078",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0437",
+  "assignmentId": "AG025",
+  "studentId": "S079",
+  "submittedOn": "2026-10-05",
+  "fileName": "2024-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0438",
+  "assignmentId": "AG025",
+  "studentId": "S080",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0439",
+  "assignmentId": "AG025",
+  "studentId": "S081",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0440",
+  "assignmentId": "AG025",
+  "studentId": "S082",
+  "submittedOn": "2026-10-05",
+  "fileName": "2024-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0441",
+  "assignmentId": "AG025",
+  "studentId": "S083",
+  "submittedOn": "2026-10-05",
+  "fileName": "2024-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0442",
+  "assignmentId": "AG025",
+  "studentId": "S084",
+  "submittedOn": "2026-10-05",
+  "fileName": "2024-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0443",
+  "assignmentId": "AG025",
+  "studentId": "S085",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0444",
+  "assignmentId": "AG025",
+  "studentId": "S087",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0445",
+  "assignmentId": "AG025",
+  "studentId": "S088",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0446",
+  "assignmentId": "AG025",
+  "studentId": "S089",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0447",
+  "assignmentId": "AG025",
+  "studentId": "S090",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0448",
+  "assignmentId": "AG026",
+  "studentId": "S063",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-03_assignment2.pdf"
+ },
+ {
+  "id": "SB0449",
+  "assignmentId": "AG026",
+  "studentId": "S065",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-05_assignment2.pdf"
+ },
+ {
+  "id": "SB0450",
+  "assignmentId": "AG026",
+  "studentId": "S066",
+  "submittedOn": "2026-12-16",
+  "fileName": "2024-FLC-06_assignment2.pdf"
+ },
+ {
+  "id": "SB0451",
+  "assignmentId": "AG026",
+  "studentId": "S071",
+  "submittedOn": "2026-12-16",
+  "fileName": "2024-FLC-11_assignment2.pdf"
+ },
+ {
+  "id": "SB0452",
+  "assignmentId": "AG026",
+  "studentId": "S075",
+  "submittedOn": "2026-12-17",
+  "fileName": "2024-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0453",
+  "assignmentId": "AG026",
+  "studentId": "S078",
+  "submittedOn": "2026-12-17",
+  "fileName": "2024-FLC-18_assignment2.pdf"
+ },
+ {
+  "id": "SB0454",
+  "assignmentId": "AG026",
+  "studentId": "S079",
+  "submittedOn": "2026-12-15",
+  "fileName": "2024-FLC-19_assignment2.pdf"
+ },
+ {
+  "id": "SB0455",
+  "assignmentId": "AG026",
+  "studentId": "S081",
+  "submittedOn": "2026-12-17",
+  "fileName": "2024-FLC-21_assignment2.pdf"
+ },
+ {
+  "id": "SB0456",
+  "assignmentId": "AG026",
+  "studentId": "S084",
+  "submittedOn": "2026-12-15",
+  "fileName": "2024-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0457",
+  "assignmentId": "AG026",
+  "studentId": "S086",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-26_assignment2.pdf"
+ },
+ {
+  "id": "SB0458",
+  "assignmentId": "AG026",
+  "studentId": "S089",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-29_assignment2.pdf"
+ },
+ {
+  "id": "SB0459",
+  "assignmentId": "AG027",
+  "studentId": "S061",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0460",
+  "assignmentId": "AG027",
+  "studentId": "S062",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0461",
+  "assignmentId": "AG027",
+  "studentId": "S063",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0462",
+  "assignmentId": "AG027",
+  "studentId": "S064",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0463",
+  "assignmentId": "AG027",
+  "studentId": "S065",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0464",
+  "assignmentId": "AG027",
+  "studentId": "S066",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0465",
+  "assignmentId": "AG027",
+  "studentId": "S067",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0466",
+  "assignmentId": "AG027",
+  "studentId": "S068",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0467",
+  "assignmentId": "AG027",
+  "studentId": "S069",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0468",
+  "assignmentId": "AG027",
+  "studentId": "S070",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0469",
+  "assignmentId": "AG027",
+  "studentId": "S071",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0470",
+  "assignmentId": "AG027",
+  "studentId": "S072",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0471",
+  "assignmentId": "AG027",
+  "studentId": "S073",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0472",
+  "assignmentId": "AG027",
+  "studentId": "S074",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0473",
+  "assignmentId": "AG027",
+  "studentId": "S075",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0474",
+  "assignmentId": "AG027",
+  "studentId": "S076",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0475",
+  "assignmentId": "AG027",
+  "studentId": "S077",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0476",
+  "assignmentId": "AG027",
+  "studentId": "S078",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0477",
+  "assignmentId": "AG027",
+  "studentId": "S080",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0478",
+  "assignmentId": "AG027",
+  "studentId": "S082",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0479",
+  "assignmentId": "AG027",
+  "studentId": "S083",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0480",
+  "assignmentId": "AG027",
+  "studentId": "S084",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0481",
+  "assignmentId": "AG027",
+  "studentId": "S085",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0482",
+  "assignmentId": "AG027",
+  "studentId": "S086",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0483",
+  "assignmentId": "AG027",
+  "studentId": "S087",
+  "submittedOn": "2026-10-06",
+  "fileName": "2024-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0484",
+  "assignmentId": "AG027",
+  "studentId": "S088",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0485",
+  "assignmentId": "AG027",
+  "studentId": "S089",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0486",
+  "assignmentId": "AG027",
+  "studentId": "S090",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0487",
+  "assignmentId": "AG028",
+  "studentId": "S070",
+  "submittedOn": "2026-12-15",
+  "fileName": "2024-FLC-10_assignment2.pdf"
+ },
+ {
+  "id": "SB0488",
+  "assignmentId": "AG028",
+  "studentId": "S071",
+  "submittedOn": "2026-12-16",
+  "fileName": "2024-FLC-11_assignment2.pdf"
+ },
+ {
+  "id": "SB0489",
+  "assignmentId": "AG028",
+  "studentId": "S073",
+  "submittedOn": "2026-12-18",
+  "fileName": "2024-FLC-13_assignment2.pdf"
+ },
+ {
+  "id": "SB0490",
+  "assignmentId": "AG028",
+  "studentId": "S076",
+  "submittedOn": "2026-12-17",
+  "fileName": "2024-FLC-16_assignment2.pdf"
+ },
+ {
+  "id": "SB0491",
+  "assignmentId": "AG028",
+  "studentId": "S087",
+  "submittedOn": "2026-12-15",
+  "fileName": "2024-FLC-27_assignment2.pdf"
+ },
+ {
+  "id": "SB0492",
+  "assignmentId": "AG029",
+  "studentId": "S061",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0493",
+  "assignmentId": "AG029",
+  "studentId": "S063",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0494",
+  "assignmentId": "AG029",
+  "studentId": "S064",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0495",
+  "assignmentId": "AG029",
+  "studentId": "S065",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0496",
+  "assignmentId": "AG029",
+  "studentId": "S066",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0497",
+  "assignmentId": "AG029",
+  "studentId": "S067",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0498",
+  "assignmentId": "AG029",
+  "studentId": "S068",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0499",
+  "assignmentId": "AG029",
+  "studentId": "S069",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0500",
+  "assignmentId": "AG029",
+  "studentId": "S070",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0501",
+  "assignmentId": "AG029",
+  "studentId": "S071",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0502",
+  "assignmentId": "AG029",
+  "studentId": "S074",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0503",
+  "assignmentId": "AG029",
+  "studentId": "S075",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0504",
+  "assignmentId": "AG029",
+  "studentId": "S076",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0505",
+  "assignmentId": "AG029",
+  "studentId": "S077",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0506",
+  "assignmentId": "AG029",
+  "studentId": "S078",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0507",
+  "assignmentId": "AG029",
+  "studentId": "S079",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0508",
+  "assignmentId": "AG029",
+  "studentId": "S080",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0509",
+  "assignmentId": "AG029",
+  "studentId": "S081",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0510",
+  "assignmentId": "AG029",
+  "studentId": "S082",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0511",
+  "assignmentId": "AG029",
+  "studentId": "S083",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0512",
+  "assignmentId": "AG029",
+  "studentId": "S084",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0513",
+  "assignmentId": "AG029",
+  "studentId": "S085",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0514",
+  "assignmentId": "AG029",
+  "studentId": "S086",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0515",
+  "assignmentId": "AG029",
+  "studentId": "S087",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0516",
+  "assignmentId": "AG029",
+  "studentId": "S088",
+  "submittedOn": "2026-10-07",
+  "fileName": "2024-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0517",
+  "assignmentId": "AG029",
+  "studentId": "S089",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0518",
+  "assignmentId": "AG029",
+  "studentId": "S090",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0519",
+  "assignmentId": "AG030",
+  "studentId": "S063",
+  "submittedOn": "2026-12-19",
+  "fileName": "2024-FLC-03_assignment2.pdf"
+ },
+ {
+  "id": "SB0520",
+  "assignmentId": "AG030",
+  "studentId": "S083",
+  "submittedOn": "2026-12-19",
+  "fileName": "2024-FLC-23_assignment2.pdf"
+ },
+ {
+  "id": "SB0521",
+  "assignmentId": "AG030",
+  "studentId": "S087",
+  "submittedOn": "2026-12-18",
+  "fileName": "2024-FLC-27_assignment2.pdf"
+ },
+ {
+  "id": "SB0522",
+  "assignmentId": "AG030",
+  "studentId": "S088",
+  "submittedOn": "2026-12-16",
+  "fileName": "2024-FLC-28_assignment2.pdf"
+ },
+ {
+  "id": "SB0523",
+  "assignmentId": "AG030",
+  "studentId": "S090",
+  "submittedOn": "2026-12-18",
+  "fileName": "2024-FLC-30_assignment2.pdf"
+ },
+ {
+  "id": "SB0524",
+  "assignmentId": "AG031",
+  "studentId": "S061",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0525",
+  "assignmentId": "AG031",
+  "studentId": "S062",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0526",
+  "assignmentId": "AG031",
+  "studentId": "S063",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0527",
+  "assignmentId": "AG031",
+  "studentId": "S065",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0528",
+  "assignmentId": "AG031",
+  "studentId": "S066",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0529",
+  "assignmentId": "AG031",
+  "studentId": "S067",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0530",
+  "assignmentId": "AG031",
+  "studentId": "S068",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0531",
+  "assignmentId": "AG031",
+  "studentId": "S069",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0532",
+  "assignmentId": "AG031",
+  "studentId": "S070",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0533",
+  "assignmentId": "AG031",
+  "studentId": "S071",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0534",
+  "assignmentId": "AG031",
+  "studentId": "S072",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0535",
+  "assignmentId": "AG031",
+  "studentId": "S073",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0536",
+  "assignmentId": "AG031",
+  "studentId": "S074",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0537",
+  "assignmentId": "AG031",
+  "studentId": "S075",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0538",
+  "assignmentId": "AG031",
+  "studentId": "S076",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0539",
+  "assignmentId": "AG031",
+  "studentId": "S077",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0540",
+  "assignmentId": "AG031",
+  "studentId": "S078",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0541",
+  "assignmentId": "AG031",
+  "studentId": "S079",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0542",
+  "assignmentId": "AG031",
+  "studentId": "S080",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0543",
+  "assignmentId": "AG031",
+  "studentId": "S081",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0544",
+  "assignmentId": "AG031",
+  "studentId": "S083",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0545",
+  "assignmentId": "AG031",
+  "studentId": "S084",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0546",
+  "assignmentId": "AG031",
+  "studentId": "S085",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0547",
+  "assignmentId": "AG031",
+  "studentId": "S087",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0548",
+  "assignmentId": "AG031",
+  "studentId": "S088",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0549",
+  "assignmentId": "AG031",
+  "studentId": "S089",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0550",
+  "assignmentId": "AG031",
+  "studentId": "S090",
+  "submittedOn": "2026-10-08",
+  "fileName": "2024-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0551",
+  "assignmentId": "AG032",
+  "studentId": "S062",
+  "submittedOn": "2026-12-13",
+  "fileName": "2024-FLC-02_assignment2.pdf"
+ },
+ {
+  "id": "SB0552",
+  "assignmentId": "AG032",
+  "studentId": "S064",
+  "submittedOn": "2026-12-13",
+  "fileName": "2024-FLC-04_assignment2.pdf"
+ },
+ {
+  "id": "SB0553",
+  "assignmentId": "AG032",
+  "studentId": "S066",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-06_assignment2.pdf"
+ },
+ {
+  "id": "SB0554",
+  "assignmentId": "AG032",
+  "studentId": "S073",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-13_assignment2.pdf"
+ },
+ {
+  "id": "SB0555",
+  "assignmentId": "AG032",
+  "studentId": "S076",
+  "submittedOn": "2026-12-13",
+  "fileName": "2024-FLC-16_assignment2.pdf"
+ },
+ {
+  "id": "SB0556",
+  "assignmentId": "AG032",
+  "studentId": "S078",
+  "submittedOn": "2026-12-15",
+  "fileName": "2024-FLC-18_assignment2.pdf"
+ },
+ {
+  "id": "SB0557",
+  "assignmentId": "AG032",
+  "studentId": "S079",
+  "submittedOn": "2026-12-15",
+  "fileName": "2024-FLC-19_assignment2.pdf"
+ },
+ {
+  "id": "SB0558",
+  "assignmentId": "AG032",
+  "studentId": "S083",
+  "submittedOn": "2026-12-13",
+  "fileName": "2024-FLC-23_assignment2.pdf"
+ },
+ {
+  "id": "SB0559",
+  "assignmentId": "AG032",
+  "studentId": "S084",
+  "submittedOn": "2026-12-13",
+  "fileName": "2024-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0560",
+  "assignmentId": "AG032",
+  "studentId": "S086",
+  "submittedOn": "2026-12-15",
+  "fileName": "2024-FLC-26_assignment2.pdf"
+ },
+ {
+  "id": "SB0561",
+  "assignmentId": "AG033",
+  "studentId": "S061",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0562",
+  "assignmentId": "AG033",
+  "studentId": "S062",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0563",
+  "assignmentId": "AG033",
+  "studentId": "S063",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0564",
+  "assignmentId": "AG033",
+  "studentId": "S064",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0565",
+  "assignmentId": "AG033",
+  "studentId": "S065",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0566",
+  "assignmentId": "AG033",
+  "studentId": "S066",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0567",
+  "assignmentId": "AG033",
+  "studentId": "S067",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0568",
+  "assignmentId": "AG033",
+  "studentId": "S068",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0569",
+  "assignmentId": "AG033",
+  "studentId": "S069",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0570",
+  "assignmentId": "AG033",
+  "studentId": "S070",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0571",
+  "assignmentId": "AG033",
+  "studentId": "S071",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0572",
+  "assignmentId": "AG033",
+  "studentId": "S072",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0573",
+  "assignmentId": "AG033",
+  "studentId": "S073",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0574",
+  "assignmentId": "AG033",
+  "studentId": "S074",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0575",
+  "assignmentId": "AG033",
+  "studentId": "S075",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0576",
+  "assignmentId": "AG033",
+  "studentId": "S076",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0577",
+  "assignmentId": "AG033",
+  "studentId": "S077",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0578",
+  "assignmentId": "AG033",
+  "studentId": "S078",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0579",
+  "assignmentId": "AG033",
+  "studentId": "S079",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0580",
+  "assignmentId": "AG033",
+  "studentId": "S080",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0581",
+  "assignmentId": "AG033",
+  "studentId": "S081",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0582",
+  "assignmentId": "AG033",
+  "studentId": "S082",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0583",
+  "assignmentId": "AG033",
+  "studentId": "S083",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0584",
+  "assignmentId": "AG033",
+  "studentId": "S084",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0585",
+  "assignmentId": "AG033",
+  "studentId": "S085",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0586",
+  "assignmentId": "AG033",
+  "studentId": "S086",
+  "submittedOn": "2026-10-09",
+  "fileName": "2024-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0587",
+  "assignmentId": "AG033",
+  "studentId": "S087",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0588",
+  "assignmentId": "AG033",
+  "studentId": "S088",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0589",
+  "assignmentId": "AG033",
+  "studentId": "S089",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0590",
+  "assignmentId": "AG033",
+  "studentId": "S090",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0591",
+  "assignmentId": "AG034",
+  "studentId": "S061",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-01_assignment2.pdf"
+ },
+ {
+  "id": "SB0592",
+  "assignmentId": "AG034",
+  "studentId": "S062",
+  "submittedOn": "2026-12-15",
+  "fileName": "2024-FLC-02_assignment2.pdf"
+ },
+ {
+  "id": "SB0593",
+  "assignmentId": "AG034",
+  "studentId": "S071",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-11_assignment2.pdf"
+ },
+ {
+  "id": "SB0594",
+  "assignmentId": "AG034",
+  "studentId": "S073",
+  "submittedOn": "2026-12-16",
+  "fileName": "2024-FLC-13_assignment2.pdf"
+ },
+ {
+  "id": "SB0595",
+  "assignmentId": "AG034",
+  "studentId": "S074",
+  "submittedOn": "2026-12-16",
+  "fileName": "2024-FLC-14_assignment2.pdf"
+ },
+ {
+  "id": "SB0596",
+  "assignmentId": "AG034",
+  "studentId": "S075",
+  "submittedOn": "2026-12-16",
+  "fileName": "2024-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0597",
+  "assignmentId": "AG034",
+  "studentId": "S083",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-23_assignment2.pdf"
+ },
+ {
+  "id": "SB0598",
+  "assignmentId": "AG034",
+  "studentId": "S084",
+  "submittedOn": "2026-12-16",
+  "fileName": "2024-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0599",
+  "assignmentId": "AG034",
+  "studentId": "S089",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-29_assignment2.pdf"
+ },
+ {
+  "id": "SB0600",
+  "assignmentId": "AG035",
+  "studentId": "S061",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0601",
+  "assignmentId": "AG035",
+  "studentId": "S062",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0602",
+  "assignmentId": "AG035",
+  "studentId": "S063",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0603",
+  "assignmentId": "AG035",
+  "studentId": "S064",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0604",
+  "assignmentId": "AG035",
+  "studentId": "S065",
+  "submittedOn": "2026-10-13",
+  "fileName": "2024-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0605",
+  "assignmentId": "AG035",
+  "studentId": "S066",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0606",
+  "assignmentId": "AG035",
+  "studentId": "S067",
+  "submittedOn": "2026-10-13",
+  "fileName": "2024-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0607",
+  "assignmentId": "AG035",
+  "studentId": "S068",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0608",
+  "assignmentId": "AG035",
+  "studentId": "S069",
+  "submittedOn": "2026-10-13",
+  "fileName": "2024-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0609",
+  "assignmentId": "AG035",
+  "studentId": "S070",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0610",
+  "assignmentId": "AG035",
+  "studentId": "S071",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0611",
+  "assignmentId": "AG035",
+  "studentId": "S072",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0612",
+  "assignmentId": "AG035",
+  "studentId": "S073",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0613",
+  "assignmentId": "AG035",
+  "studentId": "S074",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0614",
+  "assignmentId": "AG035",
+  "studentId": "S075",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0615",
+  "assignmentId": "AG035",
+  "studentId": "S076",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0616",
+  "assignmentId": "AG035",
+  "studentId": "S077",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0617",
+  "assignmentId": "AG035",
+  "studentId": "S078",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0618",
+  "assignmentId": "AG035",
+  "studentId": "S079",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0619",
+  "assignmentId": "AG035",
+  "studentId": "S081",
+  "submittedOn": "2026-10-12",
+  "fileName": "2024-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0620",
+  "assignmentId": "AG035",
+  "studentId": "S082",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0621",
+  "assignmentId": "AG035",
+  "studentId": "S083",
+  "submittedOn": "2026-10-10",
+  "fileName": "2024-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0622",
+  "assignmentId": "AG035",
+  "studentId": "S084",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0623",
+  "assignmentId": "AG035",
+  "studentId": "S085",
+  "submittedOn": "2026-10-11",
+  "fileName": "2024-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0624",
+  "assignmentId": "AG035",
+  "studentId": "S086",
+  "submittedOn": "2026-10-13",
+  "fileName": "2024-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0625",
+  "assignmentId": "AG035",
+  "studentId": "S087",
+  "submittedOn": "2026-10-13",
+  "fileName": "2024-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0626",
+  "assignmentId": "AG035",
+  "studentId": "S088",
+  "submittedOn": "2026-10-13",
+  "fileName": "2024-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0627",
+  "assignmentId": "AG035",
+  "studentId": "S089",
+  "submittedOn": "2026-10-13",
+  "fileName": "2024-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0628",
+  "assignmentId": "AG036",
+  "studentId": "S079",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-19_assignment2.pdf"
+ },
+ {
+  "id": "SB0629",
+  "assignmentId": "AG036",
+  "studentId": "S084",
+  "submittedOn": "2026-12-14",
+  "fileName": "2024-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0630",
+  "assignmentId": "AG036",
+  "studentId": "S089",
+  "submittedOn": "2026-12-17",
+  "fileName": "2024-FLC-29_assignment2.pdf"
+ },
+ {
+  "id": "SB0631",
+  "assignmentId": "AG037",
+  "studentId": "S091",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0632",
+  "assignmentId": "AG037",
+  "studentId": "S092",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0633",
+  "assignmentId": "AG037",
+  "studentId": "S093",
+  "submittedOn": "2026-10-05",
+  "fileName": "2023-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0634",
+  "assignmentId": "AG037",
+  "studentId": "S094",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0635",
+  "assignmentId": "AG037",
+  "studentId": "S095",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0636",
+  "assignmentId": "AG037",
+  "studentId": "S096",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0637",
+  "assignmentId": "AG037",
+  "studentId": "S097",
+  "submittedOn": "2026-10-05",
+  "fileName": "2023-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0638",
+  "assignmentId": "AG037",
+  "studentId": "S098",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0639",
+  "assignmentId": "AG037",
+  "studentId": "S099",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0640",
+  "assignmentId": "AG037",
+  "studentId": "S101",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0641",
+  "assignmentId": "AG037",
+  "studentId": "S102",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0642",
+  "assignmentId": "AG037",
+  "studentId": "S103",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0643",
+  "assignmentId": "AG037",
+  "studentId": "S104",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0644",
+  "assignmentId": "AG037",
+  "studentId": "S105",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0645",
+  "assignmentId": "AG037",
+  "studentId": "S106",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0646",
+  "assignmentId": "AG037",
+  "studentId": "S107",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0647",
+  "assignmentId": "AG037",
+  "studentId": "S108",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0648",
+  "assignmentId": "AG037",
+  "studentId": "S109",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0649",
+  "assignmentId": "AG037",
+  "studentId": "S111",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0650",
+  "assignmentId": "AG037",
+  "studentId": "S112",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0651",
+  "assignmentId": "AG037",
+  "studentId": "S113",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0652",
+  "assignmentId": "AG037",
+  "studentId": "S115",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0653",
+  "assignmentId": "AG037",
+  "studentId": "S116",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0654",
+  "assignmentId": "AG037",
+  "studentId": "S117",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0655",
+  "assignmentId": "AG037",
+  "studentId": "S118",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0656",
+  "assignmentId": "AG037",
+  "studentId": "S119",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0657",
+  "assignmentId": "AG037",
+  "studentId": "S120",
+  "submittedOn": "2026-10-05",
+  "fileName": "2023-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0658",
+  "assignmentId": "AG038",
+  "studentId": "S091",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-01_assignment2.pdf"
+ },
+ {
+  "id": "SB0659",
+  "assignmentId": "AG038",
+  "studentId": "S094",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-04_assignment2.pdf"
+ },
+ {
+  "id": "SB0660",
+  "assignmentId": "AG038",
+  "studentId": "S096",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-06_assignment2.pdf"
+ },
+ {
+  "id": "SB0661",
+  "assignmentId": "AG038",
+  "studentId": "S097",
+  "submittedOn": "2026-12-16",
+  "fileName": "2023-FLC-07_assignment2.pdf"
+ },
+ {
+  "id": "SB0662",
+  "assignmentId": "AG038",
+  "studentId": "S098",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-08_assignment2.pdf"
+ },
+ {
+  "id": "SB0663",
+  "assignmentId": "AG038",
+  "studentId": "S099",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-09_assignment2.pdf"
+ },
+ {
+  "id": "SB0664",
+  "assignmentId": "AG038",
+  "studentId": "S103",
+  "submittedOn": "2026-12-16",
+  "fileName": "2023-FLC-13_assignment2.pdf"
+ },
+ {
+  "id": "SB0665",
+  "assignmentId": "AG038",
+  "studentId": "S105",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0666",
+  "assignmentId": "AG038",
+  "studentId": "S107",
+  "submittedOn": "2026-12-17",
+  "fileName": "2023-FLC-17_assignment2.pdf"
+ },
+ {
+  "id": "SB0667",
+  "assignmentId": "AG038",
+  "studentId": "S116",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-26_assignment2.pdf"
+ },
+ {
+  "id": "SB0668",
+  "assignmentId": "AG038",
+  "studentId": "S117",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-27_assignment2.pdf"
+ },
+ {
+  "id": "SB0669",
+  "assignmentId": "AG038",
+  "studentId": "S118",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-28_assignment2.pdf"
+ },
+ {
+  "id": "SB0670",
+  "assignmentId": "AG039",
+  "studentId": "S091",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0671",
+  "assignmentId": "AG039",
+  "studentId": "S092",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0672",
+  "assignmentId": "AG039",
+  "studentId": "S093",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0673",
+  "assignmentId": "AG039",
+  "studentId": "S094",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0674",
+  "assignmentId": "AG039",
+  "studentId": "S095",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0675",
+  "assignmentId": "AG039",
+  "studentId": "S096",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0676",
+  "assignmentId": "AG039",
+  "studentId": "S097",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0677",
+  "assignmentId": "AG039",
+  "studentId": "S099",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0678",
+  "assignmentId": "AG039",
+  "studentId": "S100",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0679",
+  "assignmentId": "AG039",
+  "studentId": "S101",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0680",
+  "assignmentId": "AG039",
+  "studentId": "S102",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0681",
+  "assignmentId": "AG039",
+  "studentId": "S103",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0682",
+  "assignmentId": "AG039",
+  "studentId": "S104",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0683",
+  "assignmentId": "AG039",
+  "studentId": "S105",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0684",
+  "assignmentId": "AG039",
+  "studentId": "S106",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0685",
+  "assignmentId": "AG039",
+  "studentId": "S107",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0686",
+  "assignmentId": "AG039",
+  "studentId": "S109",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0687",
+  "assignmentId": "AG039",
+  "studentId": "S110",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0688",
+  "assignmentId": "AG039",
+  "studentId": "S111",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0689",
+  "assignmentId": "AG039",
+  "studentId": "S112",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0690",
+  "assignmentId": "AG039",
+  "studentId": "S113",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0691",
+  "assignmentId": "AG039",
+  "studentId": "S114",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0692",
+  "assignmentId": "AG039",
+  "studentId": "S117",
+  "submittedOn": "2026-10-06",
+  "fileName": "2023-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0693",
+  "assignmentId": "AG039",
+  "studentId": "S118",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0694",
+  "assignmentId": "AG039",
+  "studentId": "S119",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0695",
+  "assignmentId": "AG039",
+  "studentId": "S120",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0696",
+  "assignmentId": "AG040",
+  "studentId": "S091",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-01_assignment2.pdf"
+ },
+ {
+  "id": "SB0697",
+  "assignmentId": "AG040",
+  "studentId": "S096",
+  "submittedOn": "2026-12-16",
+  "fileName": "2023-FLC-06_assignment2.pdf"
+ },
+ {
+  "id": "SB0698",
+  "assignmentId": "AG040",
+  "studentId": "S104",
+  "submittedOn": "2026-12-16",
+  "fileName": "2023-FLC-14_assignment2.pdf"
+ },
+ {
+  "id": "SB0699",
+  "assignmentId": "AG040",
+  "studentId": "S108",
+  "submittedOn": "2026-12-19",
+  "fileName": "2023-FLC-18_assignment2.pdf"
+ },
+ {
+  "id": "SB0700",
+  "assignmentId": "AG040",
+  "studentId": "S111",
+  "submittedOn": "2026-12-17",
+  "fileName": "2023-FLC-21_assignment2.pdf"
+ },
+ {
+  "id": "SB0701",
+  "assignmentId": "AG040",
+  "studentId": "S112",
+  "submittedOn": "2026-12-19",
+  "fileName": "2023-FLC-22_assignment2.pdf"
+ },
+ {
+  "id": "SB0702",
+  "assignmentId": "AG040",
+  "studentId": "S116",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-26_assignment2.pdf"
+ },
+ {
+  "id": "SB0703",
+  "assignmentId": "AG040",
+  "studentId": "S118",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-28_assignment2.pdf"
+ },
+ {
+  "id": "SB0704",
+  "assignmentId": "AG040",
+  "studentId": "S119",
+  "submittedOn": "2026-12-17",
+  "fileName": "2023-FLC-29_assignment2.pdf"
+ },
+ {
+  "id": "SB0705",
+  "assignmentId": "AG041",
+  "studentId": "S091",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0706",
+  "assignmentId": "AG041",
+  "studentId": "S092",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0707",
+  "assignmentId": "AG041",
+  "studentId": "S093",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0708",
+  "assignmentId": "AG041",
+  "studentId": "S094",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0709",
+  "assignmentId": "AG041",
+  "studentId": "S095",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0710",
+  "assignmentId": "AG041",
+  "studentId": "S097",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0711",
+  "assignmentId": "AG041",
+  "studentId": "S098",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0712",
+  "assignmentId": "AG041",
+  "studentId": "S099",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0713",
+  "assignmentId": "AG041",
+  "studentId": "S100",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0714",
+  "assignmentId": "AG041",
+  "studentId": "S101",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0715",
+  "assignmentId": "AG041",
+  "studentId": "S102",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0716",
+  "assignmentId": "AG041",
+  "studentId": "S103",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0717",
+  "assignmentId": "AG041",
+  "studentId": "S104",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0718",
+  "assignmentId": "AG041",
+  "studentId": "S106",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0719",
+  "assignmentId": "AG041",
+  "studentId": "S107",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0720",
+  "assignmentId": "AG041",
+  "studentId": "S108",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0721",
+  "assignmentId": "AG041",
+  "studentId": "S109",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0722",
+  "assignmentId": "AG041",
+  "studentId": "S110",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0723",
+  "assignmentId": "AG041",
+  "studentId": "S111",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0724",
+  "assignmentId": "AG041",
+  "studentId": "S114",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0725",
+  "assignmentId": "AG041",
+  "studentId": "S115",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0726",
+  "assignmentId": "AG041",
+  "studentId": "S116",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0727",
+  "assignmentId": "AG041",
+  "studentId": "S117",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0728",
+  "assignmentId": "AG041",
+  "studentId": "S118",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0729",
+  "assignmentId": "AG041",
+  "studentId": "S119",
+  "submittedOn": "2026-10-07",
+  "fileName": "2023-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0730",
+  "assignmentId": "AG041",
+  "studentId": "S120",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0731",
+  "assignmentId": "AG042",
+  "studentId": "S097",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-07_assignment2.pdf"
+ },
+ {
+  "id": "SB0732",
+  "assignmentId": "AG042",
+  "studentId": "S098",
+  "submittedOn": "2026-12-13",
+  "fileName": "2023-FLC-08_assignment2.pdf"
+ },
+ {
+  "id": "SB0733",
+  "assignmentId": "AG042",
+  "studentId": "S100",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-10_assignment2.pdf"
+ },
+ {
+  "id": "SB0734",
+  "assignmentId": "AG042",
+  "studentId": "S110",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-20_assignment2.pdf"
+ },
+ {
+  "id": "SB0735",
+  "assignmentId": "AG042",
+  "studentId": "S113",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-23_assignment2.pdf"
+ },
+ {
+  "id": "SB0736",
+  "assignmentId": "AG042",
+  "studentId": "S115",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-25_assignment2.pdf"
+ },
+ {
+  "id": "SB0737",
+  "assignmentId": "AG043",
+  "studentId": "S091",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0738",
+  "assignmentId": "AG043",
+  "studentId": "S092",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0739",
+  "assignmentId": "AG043",
+  "studentId": "S093",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0740",
+  "assignmentId": "AG043",
+  "studentId": "S094",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0741",
+  "assignmentId": "AG043",
+  "studentId": "S095",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0742",
+  "assignmentId": "AG043",
+  "studentId": "S096",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0743",
+  "assignmentId": "AG043",
+  "studentId": "S098",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0744",
+  "assignmentId": "AG043",
+  "studentId": "S099",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0745",
+  "assignmentId": "AG043",
+  "studentId": "S100",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0746",
+  "assignmentId": "AG043",
+  "studentId": "S101",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0747",
+  "assignmentId": "AG043",
+  "studentId": "S102",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0748",
+  "assignmentId": "AG043",
+  "studentId": "S103",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0749",
+  "assignmentId": "AG043",
+  "studentId": "S104",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0750",
+  "assignmentId": "AG043",
+  "studentId": "S105",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0751",
+  "assignmentId": "AG043",
+  "studentId": "S106",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0752",
+  "assignmentId": "AG043",
+  "studentId": "S107",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0753",
+  "assignmentId": "AG043",
+  "studentId": "S108",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0754",
+  "assignmentId": "AG043",
+  "studentId": "S109",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0755",
+  "assignmentId": "AG043",
+  "studentId": "S110",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0756",
+  "assignmentId": "AG043",
+  "studentId": "S111",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0757",
+  "assignmentId": "AG043",
+  "studentId": "S112",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0758",
+  "assignmentId": "AG043",
+  "studentId": "S113",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0759",
+  "assignmentId": "AG043",
+  "studentId": "S114",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0760",
+  "assignmentId": "AG043",
+  "studentId": "S115",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0761",
+  "assignmentId": "AG043",
+  "studentId": "S116",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0762",
+  "assignmentId": "AG043",
+  "studentId": "S117",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0763",
+  "assignmentId": "AG043",
+  "studentId": "S118",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0764",
+  "assignmentId": "AG043",
+  "studentId": "S119",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0765",
+  "assignmentId": "AG043",
+  "studentId": "S120",
+  "submittedOn": "2026-10-08",
+  "fileName": "2023-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0766",
+  "assignmentId": "AG044",
+  "studentId": "S091",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-01_assignment2.pdf"
+ },
+ {
+  "id": "SB0767",
+  "assignmentId": "AG044",
+  "studentId": "S093",
+  "submittedOn": "2026-12-16",
+  "fileName": "2023-FLC-03_assignment2.pdf"
+ },
+ {
+  "id": "SB0768",
+  "assignmentId": "AG044",
+  "studentId": "S101",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-11_assignment2.pdf"
+ },
+ {
+  "id": "SB0769",
+  "assignmentId": "AG044",
+  "studentId": "S103",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-13_assignment2.pdf"
+ },
+ {
+  "id": "SB0770",
+  "assignmentId": "AG044",
+  "studentId": "S108",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-18_assignment2.pdf"
+ },
+ {
+  "id": "SB0771",
+  "assignmentId": "AG044",
+  "studentId": "S109",
+  "submittedOn": "2026-12-13",
+  "fileName": "2023-FLC-19_assignment2.pdf"
+ },
+ {
+  "id": "SB0772",
+  "assignmentId": "AG044",
+  "studentId": "S113",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-23_assignment2.pdf"
+ },
+ {
+  "id": "SB0773",
+  "assignmentId": "AG044",
+  "studentId": "S114",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0774",
+  "assignmentId": "AG044",
+  "studentId": "S117",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-27_assignment2.pdf"
+ },
+ {
+  "id": "SB0775",
+  "assignmentId": "AG044",
+  "studentId": "S118",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-28_assignment2.pdf"
+ },
+ {
+  "id": "SB0776",
+  "assignmentId": "AG044",
+  "studentId": "S119",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-29_assignment2.pdf"
+ },
+ {
+  "id": "SB0777",
+  "assignmentId": "AG045",
+  "studentId": "S091",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0778",
+  "assignmentId": "AG045",
+  "studentId": "S092",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0779",
+  "assignmentId": "AG045",
+  "studentId": "S094",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0780",
+  "assignmentId": "AG045",
+  "studentId": "S096",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-06_assignment1.pdf"
+ },
+ {
+  "id": "SB0781",
+  "assignmentId": "AG045",
+  "studentId": "S097",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0782",
+  "assignmentId": "AG045",
+  "studentId": "S098",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0783",
+  "assignmentId": "AG045",
+  "studentId": "S099",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0784",
+  "assignmentId": "AG045",
+  "studentId": "S100",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0785",
+  "assignmentId": "AG045",
+  "studentId": "S101",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0786",
+  "assignmentId": "AG045",
+  "studentId": "S102",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0787",
+  "assignmentId": "AG045",
+  "studentId": "S103",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0788",
+  "assignmentId": "AG045",
+  "studentId": "S104",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0789",
+  "assignmentId": "AG045",
+  "studentId": "S105",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-15_assignment1.pdf"
+ },
+ {
+  "id": "SB0790",
+  "assignmentId": "AG045",
+  "studentId": "S106",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0791",
+  "assignmentId": "AG045",
+  "studentId": "S107",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0792",
+  "assignmentId": "AG045",
+  "studentId": "S108",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0793",
+  "assignmentId": "AG045",
+  "studentId": "S109",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0794",
+  "assignmentId": "AG045",
+  "studentId": "S111",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0795",
+  "assignmentId": "AG045",
+  "studentId": "S112",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0796",
+  "assignmentId": "AG045",
+  "studentId": "S113",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0797",
+  "assignmentId": "AG045",
+  "studentId": "S114",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0798",
+  "assignmentId": "AG045",
+  "studentId": "S115",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0799",
+  "assignmentId": "AG045",
+  "studentId": "S116",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0800",
+  "assignmentId": "AG045",
+  "studentId": "S117",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0801",
+  "assignmentId": "AG045",
+  "studentId": "S118",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0802",
+  "assignmentId": "AG045",
+  "studentId": "S119",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0803",
+  "assignmentId": "AG045",
+  "studentId": "S120",
+  "submittedOn": "2026-10-09",
+  "fileName": "2023-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0804",
+  "assignmentId": "AG046",
+  "studentId": "S096",
+  "submittedOn": "2026-12-16",
+  "fileName": "2023-FLC-06_assignment2.pdf"
+ },
+ {
+  "id": "SB0805",
+  "assignmentId": "AG046",
+  "studentId": "S100",
+  "submittedOn": "2026-12-17",
+  "fileName": "2023-FLC-10_assignment2.pdf"
+ },
+ {
+  "id": "SB0806",
+  "assignmentId": "AG046",
+  "studentId": "S102",
+  "submittedOn": "2026-12-17",
+  "fileName": "2023-FLC-12_assignment2.pdf"
+ },
+ {
+  "id": "SB0807",
+  "assignmentId": "AG046",
+  "studentId": "S103",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-13_assignment2.pdf"
+ },
+ {
+  "id": "SB0808",
+  "assignmentId": "AG046",
+  "studentId": "S104",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-14_assignment2.pdf"
+ },
+ {
+  "id": "SB0809",
+  "assignmentId": "AG046",
+  "studentId": "S106",
+  "submittedOn": "2026-12-17",
+  "fileName": "2023-FLC-16_assignment2.pdf"
+ },
+ {
+  "id": "SB0810",
+  "assignmentId": "AG046",
+  "studentId": "S107",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-17_assignment2.pdf"
+ },
+ {
+  "id": "SB0811",
+  "assignmentId": "AG046",
+  "studentId": "S110",
+  "submittedOn": "2026-12-16",
+  "fileName": "2023-FLC-20_assignment2.pdf"
+ },
+ {
+  "id": "SB0812",
+  "assignmentId": "AG046",
+  "studentId": "S111",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-21_assignment2.pdf"
+ },
+ {
+  "id": "SB0813",
+  "assignmentId": "AG046",
+  "studentId": "S113",
+  "submittedOn": "2026-12-17",
+  "fileName": "2023-FLC-23_assignment2.pdf"
+ },
+ {
+  "id": "SB0814",
+  "assignmentId": "AG046",
+  "studentId": "S114",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-24_assignment2.pdf"
+ },
+ {
+  "id": "SB0815",
+  "assignmentId": "AG046",
+  "studentId": "S115",
+  "submittedOn": "2026-12-14",
+  "fileName": "2023-FLC-25_assignment2.pdf"
+ },
+ {
+  "id": "SB0816",
+  "assignmentId": "AG046",
+  "studentId": "S120",
+  "submittedOn": "2026-12-17",
+  "fileName": "2023-FLC-30_assignment2.pdf"
+ },
+ {
+  "id": "SB0817",
+  "assignmentId": "AG047",
+  "studentId": "S091",
+  "submittedOn": "2026-10-13",
+  "fileName": "2023-FLC-01_assignment1.pdf"
+ },
+ {
+  "id": "SB0818",
+  "assignmentId": "AG047",
+  "studentId": "S092",
+  "submittedOn": "2026-10-13",
+  "fileName": "2023-FLC-02_assignment1.pdf"
+ },
+ {
+  "id": "SB0819",
+  "assignmentId": "AG047",
+  "studentId": "S093",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-03_assignment1.pdf"
+ },
+ {
+  "id": "SB0820",
+  "assignmentId": "AG047",
+  "studentId": "S094",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-04_assignment1.pdf"
+ },
+ {
+  "id": "SB0821",
+  "assignmentId": "AG047",
+  "studentId": "S095",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-05_assignment1.pdf"
+ },
+ {
+  "id": "SB0822",
+  "assignmentId": "AG047",
+  "studentId": "S097",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-07_assignment1.pdf"
+ },
+ {
+  "id": "SB0823",
+  "assignmentId": "AG047",
+  "studentId": "S098",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-08_assignment1.pdf"
+ },
+ {
+  "id": "SB0824",
+  "assignmentId": "AG047",
+  "studentId": "S099",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-09_assignment1.pdf"
+ },
+ {
+  "id": "SB0825",
+  "assignmentId": "AG047",
+  "studentId": "S100",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-10_assignment1.pdf"
+ },
+ {
+  "id": "SB0826",
+  "assignmentId": "AG047",
+  "studentId": "S101",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-11_assignment1.pdf"
+ },
+ {
+  "id": "SB0827",
+  "assignmentId": "AG047",
+  "studentId": "S102",
+  "submittedOn": "2026-10-13",
+  "fileName": "2023-FLC-12_assignment1.pdf"
+ },
+ {
+  "id": "SB0828",
+  "assignmentId": "AG047",
+  "studentId": "S103",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-13_assignment1.pdf"
+ },
+ {
+  "id": "SB0829",
+  "assignmentId": "AG047",
+  "studentId": "S104",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-14_assignment1.pdf"
+ },
+ {
+  "id": "SB0830",
+  "assignmentId": "AG047",
+  "studentId": "S106",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-16_assignment1.pdf"
+ },
+ {
+  "id": "SB0831",
+  "assignmentId": "AG047",
+  "studentId": "S107",
+  "submittedOn": "2026-10-13",
+  "fileName": "2023-FLC-17_assignment1.pdf"
+ },
+ {
+  "id": "SB0832",
+  "assignmentId": "AG047",
+  "studentId": "S108",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-18_assignment1.pdf"
+ },
+ {
+  "id": "SB0833",
+  "assignmentId": "AG047",
+  "studentId": "S109",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-19_assignment1.pdf"
+ },
+ {
+  "id": "SB0834",
+  "assignmentId": "AG047",
+  "studentId": "S110",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-20_assignment1.pdf"
+ },
+ {
+  "id": "SB0835",
+  "assignmentId": "AG047",
+  "studentId": "S111",
+  "submittedOn": "2026-10-13",
+  "fileName": "2023-FLC-21_assignment1.pdf"
+ },
+ {
+  "id": "SB0836",
+  "assignmentId": "AG047",
+  "studentId": "S112",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-22_assignment1.pdf"
+ },
+ {
+  "id": "SB0837",
+  "assignmentId": "AG047",
+  "studentId": "S113",
+  "submittedOn": "2026-10-13",
+  "fileName": "2023-FLC-23_assignment1.pdf"
+ },
+ {
+  "id": "SB0838",
+  "assignmentId": "AG047",
+  "studentId": "S114",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-24_assignment1.pdf"
+ },
+ {
+  "id": "SB0839",
+  "assignmentId": "AG047",
+  "studentId": "S115",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-25_assignment1.pdf"
+ },
+ {
+  "id": "SB0840",
+  "assignmentId": "AG047",
+  "studentId": "S116",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-26_assignment1.pdf"
+ },
+ {
+  "id": "SB0841",
+  "assignmentId": "AG047",
+  "studentId": "S117",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-27_assignment1.pdf"
+ },
+ {
+  "id": "SB0842",
+  "assignmentId": "AG047",
+  "studentId": "S118",
+  "submittedOn": "2026-10-10",
+  "fileName": "2023-FLC-28_assignment1.pdf"
+ },
+ {
+  "id": "SB0843",
+  "assignmentId": "AG047",
+  "studentId": "S119",
+  "submittedOn": "2026-10-11",
+  "fileName": "2023-FLC-29_assignment1.pdf"
+ },
+ {
+  "id": "SB0844",
+  "assignmentId": "AG047",
+  "studentId": "S120",
+  "submittedOn": "2026-10-12",
+  "fileName": "2023-FLC-30_assignment1.pdf"
+ },
+ {
+  "id": "SB0845",
+  "assignmentId": "AG048",
+  "studentId": "S094",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-04_assignment2.pdf"
+ },
+ {
+  "id": "SB0846",
+  "assignmentId": "AG048",
+  "studentId": "S095",
+  "submittedOn": "2026-12-16",
+  "fileName": "2023-FLC-05_assignment2.pdf"
+ },
+ {
+  "id": "SB0847",
+  "assignmentId": "AG048",
+  "studentId": "S105",
+  "submittedOn": "2026-12-17",
+  "fileName": "2023-FLC-15_assignment2.pdf"
+ },
+ {
+  "id": "SB0848",
+  "assignmentId": "AG048",
+  "studentId": "S106",
+  "submittedOn": "2026-12-18",
+  "fileName": "2023-FLC-16_assignment2.pdf"
+ },
+ {
+  "id": "SB0849",
+  "assignmentId": "AG048",
+  "studentId": "S110",
+  "submittedOn": "2026-12-17",
+  "fileName": "2023-FLC-20_assignment2.pdf"
+ },
+ {
+  "id": "SB0850",
+  "assignmentId": "AG048",
+  "studentId": "S117",
+  "submittedOn": "2026-12-16",
+  "fileName": "2023-FLC-27_assignment2.pdf"
+ },
+ {
+  "id": "SB0851",
+  "assignmentId": "AG048",
+  "studentId": "S118",
+  "submittedOn": "2026-12-15",
+  "fileName": "2023-FLC-28_assignment2.pdf"
+ },
+ {
+  "id": "SB0852",
+  "assignmentId": "AG048",
+  "studentId": "S120",
+  "submittedOn": "2026-12-16",
+  "fileName": "2023-FLC-30_assignment2.pdf"
+ }
+]

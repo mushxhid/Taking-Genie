@@ -1,0 +1,402 @@
+[
+ {
+  "id": "T01",
+  "name": "Dr. Imran Haider",
+  "gender": "Male",
+  "designation": "Professor & HOD",
+  "qualification": "PhD Computer Science",
+  "department": "Information Technology",
+  "email": "imran.haider@campus.demo",
+  "phone": "0305-9430815",
+  "officeRoom": "Faculty Block, Room F-10",
+  "officeHours": [
+   {
+    "day": "Monday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Wednesday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2010-01-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T02",
+  "name": "Mr. Ali Raza",
+  "gender": "Male",
+  "designation": "Assistant Professor",
+  "qualification": "MS Computer Science",
+  "department": "Information Technology",
+  "email": "ali.raza@campus.demo",
+  "phone": "0341-4746093",
+  "officeRoom": "Faculty Block, Room F-11",
+  "officeHours": [
+   {
+    "day": "Tuesday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Thursday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2011-02-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T03",
+  "name": "Ms. Sadia Rehman",
+  "gender": "Female",
+  "designation": "Lecturer",
+  "qualification": "MS Computer Science",
+  "department": "Information Technology",
+  "email": "sadia.rehman@campus.demo",
+  "phone": "0349-8056747",
+  "officeRoom": "Faculty Block, Room F-12",
+  "officeHours": [
+   {
+    "day": "Wednesday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Friday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2012-03-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T04",
+  "name": "Mr. Usman Tariq",
+  "gender": "Male",
+  "designation": "Lecturer",
+  "qualification": "MS Software Engineering",
+  "department": "Information Technology",
+  "email": "usman.tariq@campus.demo",
+  "phone": "0348-9236009",
+  "officeRoom": "Faculty Block, Room F-13",
+  "officeHours": [
+   {
+    "day": "Thursday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Monday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2013-04-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T05",
+  "name": "Dr. Nadia Farooq",
+  "gender": "Female",
+  "designation": "Assistant Professor",
+  "qualification": "PhD Data Science",
+  "department": "Information Technology",
+  "email": "nadia.farooq@campus.demo",
+  "phone": "0347-5025425",
+  "officeRoom": "Faculty Block, Room F-14",
+  "officeHours": [
+   {
+    "day": "Friday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Tuesday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2014-05-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T06",
+  "name": "Ms. Hina Javed",
+  "gender": "Female",
+  "designation": "Lecturer",
+  "qualification": "MS Information Technology",
+  "department": "Information Technology",
+  "email": "hina.javed@campus.demo",
+  "phone": "0309-2354318",
+  "officeRoom": "Faculty Block, Room F-15",
+  "officeHours": [
+   {
+    "day": "Monday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Wednesday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2015-06-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T07",
+  "name": "Mr. Kamran Shahid",
+  "gender": "Male",
+  "designation": "Lecturer",
+  "qualification": "MSc Computer Science",
+  "department": "Information Technology",
+  "email": "kamran.shahid@campus.demo",
+  "phone": "0304-2645033",
+  "officeRoom": "Faculty Block, Room F-16",
+  "officeHours": [
+   {
+    "day": "Tuesday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Thursday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2016-07-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T08",
+  "name": "Ms. Rabia Saleem",
+  "gender": "Female",
+  "designation": "Lecturer",
+  "qualification": "MS Information Security",
+  "department": "Information Technology",
+  "email": "rabia.saleem@campus.demo",
+  "phone": "0330-9225646",
+  "officeRoom": "Faculty Block, Room F-17",
+  "officeHours": [
+   {
+    "day": "Wednesday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Friday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2017-08-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T09",
+  "name": "Mr. Faisal Mehmood",
+  "gender": "Male",
+  "designation": "Assistant Professor",
+  "qualification": "MS Software Engineering",
+  "department": "Information Technology",
+  "email": "faisal.mehmood@campus.demo",
+  "phone": "0323-7664202",
+  "officeRoom": "Faculty Block, Room F-18",
+  "officeHours": [
+   {
+    "day": "Thursday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Monday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2018-09-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T10",
+  "name": "Ms. Ammara Iqbal",
+  "gender": "Female",
+  "designation": "Lecturer",
+  "qualification": "MS Computer Networks",
+  "department": "Information Technology",
+  "email": "ammara.iqbal@campus.demo",
+  "phone": "0325-6983360",
+  "officeRoom": "Faculty Block, Room F-19",
+  "officeHours": [
+   {
+    "day": "Friday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Tuesday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2019-01-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T11",
+  "name": "Mr. Waqas Ahmed",
+  "gender": "Male",
+  "designation": "Lecturer",
+  "qualification": "MS Computer Science",
+  "department": "Information Technology",
+  "email": "waqas.ahmed@campus.demo",
+  "phone": "0338-2280435",
+  "officeRoom": "Faculty Block, Room F-20",
+  "officeHours": [
+   {
+    "day": "Monday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Wednesday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2020-02-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T12",
+  "name": "Ms. Saima Akhtar",
+  "gender": "Female",
+  "designation": "Lecturer",
+  "qualification": "MBA",
+  "department": "Information Technology",
+  "email": "saima.akhtar@campus.demo",
+  "phone": "0321-5900991",
+  "officeRoom": "Faculty Block, Room F-21",
+  "officeHours": [
+   {
+    "day": "Tuesday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Thursday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2021-03-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T13",
+  "name": "Mr. Adnan Malik",
+  "gender": "Male",
+  "designation": "Lecturer",
+  "qualification": "MS Electrical Engineering",
+  "department": "Information Technology",
+  "email": "adnan.malik@campus.demo",
+  "phone": "0327-3363714",
+  "officeRoom": "Faculty Block, Room F-22",
+  "officeHours": [
+   {
+    "day": "Wednesday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Friday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2022-04-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T14",
+  "name": "Ms. Farah Naz",
+  "gender": "Female",
+  "designation": "Lecturer",
+  "qualification": "MA English",
+  "department": "Information Technology",
+  "email": "farah.naz@campus.demo",
+  "phone": "0344-1415056",
+  "officeRoom": "Faculty Block, Room F-23",
+  "officeHours": [
+   {
+    "day": "Thursday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Monday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2010-05-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T15",
+  "name": "Mr. Zubair Hussain",
+  "gender": "Male",
+  "designation": "Lecturer",
+  "qualification": "MSc Mathematics",
+  "department": "Information Technology",
+  "email": "zubair.hussain@campus.demo",
+  "phone": "0325-8735513",
+  "officeRoom": "Faculty Block, Room F-24",
+  "officeHours": [
+   {
+    "day": "Friday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Tuesday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2011-06-01",
+  "password": "teacher123"
+ },
+ {
+  "id": "T16",
+  "name": "Ms. Uzma Qureshi",
+  "gender": "Female",
+  "designation": "Lecturer",
+  "qualification": "MA Islamic Studies",
+  "department": "Information Technology",
+  "email": "uzma.qureshi@campus.demo",
+  "phone": "0331-7690306",
+  "officeRoom": "Faculty Block, Room F-25",
+  "officeHours": [
+   {
+    "day": "Monday",
+    "startTime": "13:00",
+    "endTime": "14:00"
+   },
+   {
+    "day": "Wednesday",
+    "startTime": "11:30",
+    "endTime": "12:30"
+   }
+  ],
+  "joiningDate": "2012-07-01",
+  "password": "teacher123"
+ }
+]

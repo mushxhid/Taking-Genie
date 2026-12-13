@@ -1,0 +1,578 @@
+[
+ {
+  "id": "Q01",
+  "topic": "sorting",
+  "question": "What is the worst-case time complexity of Bubble Sort?",
+  "options": [
+   "O(n)",
+   "O(n log n)",
+   "O(n^2)",
+   "O(log n)"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "id": "Q02",
+  "topic": "sorting",
+  "question": "Which sorting algorithm uses the divide and conquer approach?",
+  "options": [
+   "Bubble Sort",
+   "Merge Sort",
+   "Selection Sort",
+   "Insertion Sort"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q03",
+  "topic": "sorting",
+  "question": "What is the time complexity of Merge Sort in all cases?",
+  "options": [
+   "O(n^2)",
+   "O(n log n)",
+   "O(n)",
+   "O(1)"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q04",
+  "topic": "sorting",
+  "question": "Which sort works best when the array is already almost sorted?",
+  "options": [
+   "Insertion Sort",
+   "Selection Sort",
+   "Quick Sort",
+   "Heap Sort"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q05",
+  "topic": "sorting",
+  "question": "In Quick Sort, the element used to divide the array is called the:",
+  "options": [
+   "Key",
+   "Pivot",
+   "Root",
+   "Index"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q06",
+  "topic": "sorting",
+  "question": "Which sorting algorithm is NOT stable by default?",
+  "options": [
+   "Merge Sort",
+   "Insertion Sort",
+   "Bubble Sort",
+   "Selection Sort"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "id": "Q07",
+  "topic": "stack",
+  "question": "Which principle does a Stack follow?",
+  "options": [
+   "FIFO",
+   "LIFO",
+   "Random",
+   "Priority"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q08",
+  "topic": "stack",
+  "question": "Which operation adds an element to a stack?",
+  "options": [
+   "Push",
+   "Pop",
+   "Peek",
+   "Enqueue"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q09",
+  "topic": "stack",
+  "question": "A Queue follows which principle?",
+  "options": [
+   "LIFO",
+   "FIFO",
+   "Random",
+   "None"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q10",
+  "topic": "stack",
+  "question": "Which data structure is used to manage function calls (recursion)?",
+  "options": [
+   "Queue",
+   "Stack",
+   "Tree",
+   "Graph"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q11",
+  "topic": "stack",
+  "question": "In a singly linked list, each node contains data and:",
+  "options": [
+   "Two pointers",
+   "A pointer to the next node",
+   "An index number",
+   "Nothing else"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q12",
+  "topic": "stack",
+  "question": "What is the time needed to insert at the head of a linked list?",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n^2)"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q13",
+  "topic": "database",
+  "question": "Which SQL command is used to get data from a table?",
+  "options": [
+   "INSERT",
+   "UPDATE",
+   "SELECT",
+   "DELETE"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "id": "Q14",
+  "topic": "database",
+  "question": "A primary key must be:",
+  "options": [
+   "Unique and not null",
+   "Always a number",
+   "Repeated",
+   "Optional"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q15",
+  "topic": "database",
+  "question": "Which normal form removes partial dependency?",
+  "options": [
+   "1NF",
+   "2NF",
+   "3NF",
+   "BCNF"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q16",
+  "topic": "database",
+  "question": "Which clause is used to filter rows in SQL?",
+  "options": [
+   "ORDER BY",
+   "GROUP BY",
+   "WHERE",
+   "JOIN"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "id": "Q17",
+  "topic": "database",
+  "question": "A foreign key is used to:",
+  "options": [
+   "Link two tables",
+   "Sort data",
+   "Delete a table",
+   "Make a backup"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q18",
+  "topic": "database",
+  "question": "Which SQL keyword removes duplicate rows from a result?",
+  "options": [
+   "UNIQUE",
+   "DISTINCT",
+   "DIFFERENT",
+   "SINGLE"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q19",
+  "topic": "web",
+  "question": "HTML stands for:",
+  "options": [
+   "Hyper Text Markup Language",
+   "High Text Machine Language",
+   "Hyper Tool Multi Language",
+   "Home Text Markup Language"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q20",
+  "topic": "web",
+  "question": "Which HTML tag creates a hyperlink?",
+  "options": [
+   "<link>",
+   "<a>",
+   "<href>",
+   "<url>"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q21",
+  "topic": "web",
+  "question": "In React, which hook stores state in a function component?",
+  "options": [
+   "useEffect",
+   "useState",
+   "useRoute",
+   "useData"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q22",
+  "topic": "web",
+  "question": "Which CSS property changes the text color?",
+  "options": [
+   "font-color",
+   "text-color",
+   "color",
+   "background"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "id": "Q23",
+  "topic": "web",
+  "question": "Which HTTP method is normally used to send form data to create a record?",
+  "options": [
+   "GET",
+   "POST",
+   "HEAD",
+   "TRACE"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q24",
+  "topic": "web",
+  "question": "JSON stands for:",
+  "options": [
+   "Java Source Open Network",
+   "JavaScript Object Notation",
+   "Joined Simple Object Names",
+   "Java Standard Output Notation"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q25",
+  "topic": "ai",
+  "question": "Which search algorithm uses a queue?",
+  "options": [
+   "Depth First Search",
+   "Breadth First Search",
+   "Hill Climbing",
+   "Minimax"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q26",
+  "topic": "ai",
+  "question": "A* search uses the formula f(n) =",
+  "options": [
+   "g(n) only",
+   "h(n) only",
+   "g(n) + h(n)",
+   "g(n) - h(n)"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "id": "Q27",
+  "topic": "ai",
+  "question": "The Turing Test is used to check:",
+  "options": [
+   "Machine intelligence",
+   "Network speed",
+   "Memory size",
+   "Program errors"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q28",
+  "topic": "ai",
+  "question": "An agent that only reacts to the current percept is called a:",
+  "options": [
+   "Simple reflex agent",
+   "Learning agent",
+   "Goal-based agent",
+   "Utility-based agent"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q29",
+  "topic": "ai",
+  "question": "Which of these is an example of supervised learning?",
+  "options": [
+   "Clustering",
+   "Classification",
+   "Association rules",
+   "Dimensionality reduction"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q30",
+  "topic": "ai",
+  "question": "The Minimax algorithm is mainly used for:",
+  "options": [
+   "Two-player games",
+   "Sorting",
+   "Databases",
+   "Networking"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q31",
+  "topic": "security",
+  "question": "Which of these is the strongest password?",
+  "options": [
+   "123456",
+   "password",
+   "Ali2005",
+   "T@lk!y#2026Gen"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "id": "Q32",
+  "topic": "security",
+  "question": "Phishing is an attack that mainly tries to:",
+  "options": [
+   "Steal information by tricking users",
+   "Cool down the CPU",
+   "Speed up the network",
+   "Compress files"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q33",
+  "topic": "security",
+  "question": "HTTPS uses which protocol for encryption?",
+  "options": [
+   "FTP",
+   "TLS/SSL",
+   "SMTP",
+   "UDP"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q34",
+  "topic": "security",
+  "question": "A firewall is used to:",
+  "options": [
+   "Control network traffic",
+   "Print documents",
+   "Store passwords",
+   "Increase RAM"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q35",
+  "topic": "security",
+  "question": "Which malware locks your files and asks for money?",
+  "options": [
+   "Worm",
+   "Spyware",
+   "Ransomware",
+   "Adware"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "id": "Q36",
+  "topic": "security",
+  "question": "Two-factor authentication adds:",
+  "options": [
+   "A second verification step",
+   "A second monitor",
+   "A faster CPU",
+   "More storage"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q37",
+  "topic": "programming",
+  "question": "Which loop runs at least once even if the condition is false?",
+  "options": [
+   "for",
+   "while",
+   "do-while",
+   "None"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "id": "Q38",
+  "topic": "programming",
+  "question": "What is the index of the first element of an array in C++?",
+  "options": [
+   "1",
+   "0",
+   "-1",
+   "It depends"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q39",
+  "topic": "programming",
+  "question": "Which operator compares two values for equality in C++?",
+  "options": [
+   "=",
+   "==",
+   ":=",
+   "=>"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q40",
+  "topic": "programming",
+  "question": "A function that calls itself is called a:",
+  "options": [
+   "Recursive function",
+   "Inline function",
+   "Static function",
+   "Virtual function"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q41",
+  "topic": "programming",
+  "question": "Which data type stores a single character in C++?",
+  "options": [
+   "int",
+   "char",
+   "string",
+   "bool"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q42",
+  "topic": "programming",
+  "question": "What is the result of 7 % 3?",
+  "options": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q43",
+  "topic": "sdlc",
+  "question": "SDLC stands for:",
+  "options": [
+   "Software Development Life Cycle",
+   "System Design Logic Code",
+   "Software Data Link Control",
+   "Simple Development Life Code"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q44",
+  "topic": "sdlc",
+  "question": "Which model completes phases one after another without going back?",
+  "options": [
+   "Agile",
+   "Waterfall",
+   "Spiral",
+   "Prototype"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q45",
+  "topic": "sdlc",
+  "question": "In Scrum, a short fixed period of work is called a:",
+  "options": [
+   "Phase",
+   "Sprint",
+   "Milestone",
+   "Release"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q46",
+  "topic": "sdlc",
+  "question": "Which diagram shows actors and how they use a system?",
+  "options": [
+   "Use Case Diagram",
+   "ER Diagram",
+   "Gantt Chart",
+   "Flowchart"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "id": "Q47",
+  "topic": "sdlc",
+  "question": "Testing individual functions or modules is called:",
+  "options": [
+   "System testing",
+   "Unit testing",
+   "Acceptance testing",
+   "Beta testing"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "id": "Q48",
+  "topic": "sdlc",
+  "question": "'The system must respond within 2 seconds' is which type of requirement?",
+  "options": [
+   "Functional",
+   "Non-functional",
+   "Business rule",
+   "Use case"
+  ],
+  "answerIndex": 1
+ }
+]

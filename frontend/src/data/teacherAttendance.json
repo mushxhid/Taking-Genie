@@ -1,0 +1,6626 @@
+[
+ {
+  "teacherId": "T01",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-07",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-07",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-08",
+  "status": "Late",
+  "checkIn": "08:51"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-08",
+  "status": "Late",
+  "checkIn": "08:50"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-08",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-08",
+  "status": "Late",
+  "checkIn": "08:53"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-09",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-09",
+  "status": "Late",
+  "checkIn": "08:58"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-09",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-10",
+  "status": "Late",
+  "checkIn": "08:55"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-10",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-11",
+  "status": "Late",
+  "checkIn": "08:48"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-11",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-14",
+  "status": "Late",
+  "checkIn": "08:54"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-14",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-14",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-14",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-15",
+  "status": "Late",
+  "checkIn": "08:50"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-15",
+  "status": "Late",
+  "checkIn": "08:54"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-15",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-15",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-16",
+  "status": "Late",
+  "checkIn": "08:57"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-16",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-16",
+  "status": "Late",
+  "checkIn": "08:49"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-16",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-17",
+  "status": "Late",
+  "checkIn": "08:55"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-17",
+  "status": "Late",
+  "checkIn": "08:47"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-17",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-17",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-18",
+  "status": "Late",
+  "checkIn": "08:58"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-18",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-21",
+  "status": "Late",
+  "checkIn": "08:51"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-21",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-21",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-22",
+  "status": "Late",
+  "checkIn": "08:53"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-22",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-22",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-23",
+  "status": "Late",
+  "checkIn": "08:47"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-23",
+  "status": "Late",
+  "checkIn": "08:51"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-23",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-24",
+  "status": "Late",
+  "checkIn": "08:52"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-24",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-25",
+  "status": "Late",
+  "checkIn": "08:58"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-25",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-28",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-28",
+  "status": "Late",
+  "checkIn": "08:50"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-28",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-29",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-29",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-09-30",
+  "status": "Late",
+  "checkIn": "08:52"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-09-30",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-01",
+  "status": "Late",
+  "checkIn": "08:54"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-01",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-02",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-05",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-05",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-06",
+  "status": "Late",
+  "checkIn": "08:50"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-06",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-06",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-06",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-07",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-07",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-07",
+  "status": "Late",
+  "checkIn": "08:46"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-07",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-07",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-08",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-08",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-08",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-08",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-09",
+  "status": "Late",
+  "checkIn": "08:47"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-09",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-12",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-12",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-12",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-13",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-13",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-13",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-14",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-14",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-15",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-15",
+  "status": "Late",
+  "checkIn": "08:58"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-15",
+  "status": "Late",
+  "checkIn": "08:52"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-15",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-16",
+  "status": "Late",
+  "checkIn": "08:50"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-16",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-16",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-19",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-19",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-20",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-20",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-21",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-22",
+  "status": "Late",
+  "checkIn": "08:46"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-22",
+  "status": "Late",
+  "checkIn": "08:52"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-22",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-22",
+  "status": "Late",
+  "checkIn": "08:49"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-22",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-23",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-26",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-26",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-27",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-27",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-27",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-28",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-28",
+  "status": "Late",
+  "checkIn": "08:50"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-28",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-29",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-29",
+  "status": "Late",
+  "checkIn": "08:55"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-29",
+  "status": "Late",
+  "checkIn": "08:46"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-29",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-29",
+  "status": "Late",
+  "checkIn": "08:55"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-10-30",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-02",
+  "status": "Late",
+  "checkIn": "08:46"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-02",
+  "status": "Late",
+  "checkIn": "08:45"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-02",
+  "status": "Late",
+  "checkIn": "08:59"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-02",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-03",
+  "status": "Late",
+  "checkIn": "08:45"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-03",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-03",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-04",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-04",
+  "status": "Late",
+  "checkIn": "08:59"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-04",
+  "status": "Late",
+  "checkIn": "08:48"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-04",
+  "status": "Late",
+  "checkIn": "08:55"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-04",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-05",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-06",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-10",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-11",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-12",
+  "status": "Late",
+  "checkIn": "08:51"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-12",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-12",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-12",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-12",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-13",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-13",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-16",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-16",
+  "status": "Late",
+  "checkIn": "08:50"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-16",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-16",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-17",
+  "status": "Late",
+  "checkIn": "08:59"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-17",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-17",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-18",
+  "status": "Late",
+  "checkIn": "08:55"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-18",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-18",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-18",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-18",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-19",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-19",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-19",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-20",
+  "status": "Late",
+  "checkIn": "08:46"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-20",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-20",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-23",
+  "status": "Late",
+  "checkIn": "08:52"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-23",
+  "status": "Late",
+  "checkIn": "08:47"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-23",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-24",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-24",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-25",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-26",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-27",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-27",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-11-30",
+  "status": "Late",
+  "checkIn": "08:57"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-11-30",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-11-30",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-12-01",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-12-01",
+  "status": "Absent",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-12-01",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-12-01",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-12-01",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:19"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-12-02",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:13"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-12-03",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:20"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-12-03",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-12-04",
+  "status": "Late",
+  "checkIn": "08:54"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-12-04",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:28"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:27"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:16"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-12-07",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:14"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:18"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:04"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-12-08",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:11"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:02"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-12-09",
+  "status": "Late",
+  "checkIn": "08:51"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:24"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-12-09",
+  "status": "Present",
+  "checkIn": "08:03"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:01"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:06"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:09"
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:17"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:07"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-12-10",
+  "status": "Present",
+  "checkIn": "08:15"
+ },
+ {
+  "teacherId": "T01",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T02",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:10"
+ },
+ {
+  "teacherId": "T03",
+  "date": "2026-12-11",
+  "status": "Late",
+  "checkIn": "08:53"
+ },
+ {
+  "teacherId": "T04",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:08"
+ },
+ {
+  "teacherId": "T05",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T06",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:26"
+ },
+ {
+  "teacherId": "T07",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:22"
+ },
+ {
+  "teacherId": "T08",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:12"
+ },
+ {
+  "teacherId": "T09",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:23"
+ },
+ {
+  "teacherId": "T10",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:21"
+ },
+ {
+  "teacherId": "T11",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:05"
+ },
+ {
+  "teacherId": "T12",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:25"
+ },
+ {
+  "teacherId": "T13",
+  "date": "2026-12-11",
+  "status": "Leave",
+  "checkIn": ""
+ },
+ {
+  "teacherId": "T14",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:29"
+ },
+ {
+  "teacherId": "T15",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:00"
+ },
+ {
+  "teacherId": "T16",
+  "date": "2026-12-11",
+  "status": "Present",
+  "checkIn": "08:29"
+ }
+]

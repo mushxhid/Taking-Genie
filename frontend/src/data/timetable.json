@@ -1,0 +1,434 @@
+[
+ {
+  "id": "TT001",
+  "offeringId": "OF01",
+  "day": "Monday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT002",
+  "offeringId": "OF01",
+  "day": "Thursday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT003",
+  "offeringId": "OF02",
+  "day": "Monday",
+  "startTime": "13:30",
+  "endTime": "15:00",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT004",
+  "offeringId": "OF02",
+  "day": "Thursday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "L1",
+  "type": "Lab"
+ },
+ {
+  "id": "TT005",
+  "offeringId": "OF03",
+  "day": "Thursday",
+  "startTime": "13:30",
+  "endTime": "15:00",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT006",
+  "offeringId": "OF03",
+  "day": "Friday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT007",
+  "offeringId": "OF04",
+  "day": "Wednesday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT008",
+  "offeringId": "OF04",
+  "day": "Monday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT009",
+  "offeringId": "OF05",
+  "day": "Wednesday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT010",
+  "offeringId": "OF05",
+  "day": "Friday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT011",
+  "offeringId": "OF06",
+  "day": "Friday",
+  "startTime": "13:30",
+  "endTime": "15:00",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT012",
+  "offeringId": "OF06",
+  "day": "Tuesday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R101",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT013",
+  "offeringId": "OF07",
+  "day": "Friday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R102",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT014",
+  "offeringId": "OF07",
+  "day": "Wednesday",
+  "startTime": "13:30",
+  "endTime": "15:00",
+  "roomId": "L1",
+  "type": "Lab"
+ },
+ {
+  "id": "TT015",
+  "offeringId": "OF08",
+  "day": "Monday",
+  "startTime": "13:30",
+  "endTime": "15:00",
+  "roomId": "R102",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT016",
+  "offeringId": "OF08",
+  "day": "Thursday",
+  "startTime": "13:30",
+  "endTime": "15:00",
+  "roomId": "L1",
+  "type": "Lab"
+ },
+ {
+  "id": "TT017",
+  "offeringId": "OF09",
+  "day": "Tuesday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "R102",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT018",
+  "offeringId": "OF09",
+  "day": "Friday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R102",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT019",
+  "offeringId": "OF10",
+  "day": "Tuesday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R102",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT020",
+  "offeringId": "OF10",
+  "day": "Thursday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R102",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT021",
+  "offeringId": "OF11",
+  "day": "Monday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "R102",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT022",
+  "offeringId": "OF11",
+  "day": "Wednesday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R102",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT023",
+  "offeringId": "OF12",
+  "day": "Tuesday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R102",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT024",
+  "offeringId": "OF12",
+  "day": "Monday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R102",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT025",
+  "offeringId": "OF13",
+  "day": "Monday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R103",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT026",
+  "offeringId": "OF13",
+  "day": "Wednesday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "L1",
+  "type": "Lab"
+ },
+ {
+  "id": "TT027",
+  "offeringId": "OF14",
+  "day": "Monday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R103",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT028",
+  "offeringId": "OF14",
+  "day": "Thursday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "R103",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT029",
+  "offeringId": "OF15",
+  "day": "Friday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R103",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT030",
+  "offeringId": "OF15",
+  "day": "Tuesday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "L1",
+  "type": "Lab"
+ },
+ {
+  "id": "TT031",
+  "offeringId": "OF16",
+  "day": "Wednesday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "R103",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT032",
+  "offeringId": "OF16",
+  "day": "Thursday",
+  "startTime": "13:30",
+  "endTime": "15:00",
+  "roomId": "R103",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT033",
+  "offeringId": "OF17",
+  "day": "Friday",
+  "startTime": "13:30",
+  "endTime": "15:00",
+  "roomId": "R103",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT034",
+  "offeringId": "OF17",
+  "day": "Tuesday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R103",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT035",
+  "offeringId": "OF18",
+  "day": "Tuesday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R103",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT036",
+  "offeringId": "OF18",
+  "day": "Wednesday",
+  "startTime": "13:30",
+  "endTime": "15:00",
+  "roomId": "R103",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT037",
+  "offeringId": "OF19",
+  "day": "Tuesday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT038",
+  "offeringId": "OF19",
+  "day": "Thursday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT039",
+  "offeringId": "OF20",
+  "day": "Thursday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT040",
+  "offeringId": "OF20",
+  "day": "Wednesday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT041",
+  "offeringId": "OF21",
+  "day": "Tuesday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT042",
+  "offeringId": "OF21",
+  "day": "Monday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT043",
+  "offeringId": "OF22",
+  "day": "Friday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT044",
+  "offeringId": "OF22",
+  "day": "Wednesday",
+  "startTime": "13:30",
+  "endTime": "15:00",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT045",
+  "offeringId": "OF23",
+  "day": "Wednesday",
+  "startTime": "10:00",
+  "endTime": "11:30",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT046",
+  "offeringId": "OF23",
+  "day": "Monday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT047",
+  "offeringId": "OF24",
+  "day": "Wednesday",
+  "startTime": "11:30",
+  "endTime": "13:00",
+  "roomId": "R104",
+  "type": "Lecture"
+ },
+ {
+  "id": "TT048",
+  "offeringId": "OF24",
+  "day": "Friday",
+  "startTime": "08:30",
+  "endTime": "10:00",
+  "roomId": "R104",
+  "type": "Lecture"
+ }
+]
