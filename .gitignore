@@ -10,6 +10,8 @@ dist/
 # Secret keys (API keys go ONLY in .env, never on GitHub)
 .env
 .env.*
+# ...but the example file (no real keys) must be on GitHub
+!.env.example
 
 # Python cache files
 __pycache__/
@@ -22,3 +24,8 @@ Thumbs.db
 
 # Project proposal (kept on the computer, not in the code repo)
 *.pdf
+
+# Backend: private Python packages, settings with keys, and the data made while running
+full-project/backend/.venv/
+full-project/backend/storage/
+full-project/backend.log

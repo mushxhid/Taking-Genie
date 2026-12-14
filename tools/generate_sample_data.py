@@ -14,7 +14,7 @@ from datetime import date, timedelta
 random.seed(2026)
 
 TOOLS_FOLDER = os.path.dirname(os.path.abspath(__file__))
-OUTPUT_FOLDER = os.path.join(TOOLS_FOLDER, "..", "frontend", "src", "data")
+OUTPUT_FOLDER = os.path.join(TOOLS_FOLDER, "..", "frontend-only-demo", "src", "data")
 
 # ---------------------------------------------------------------------------
 # 1. Basic settings of our sample college
@@ -639,7 +639,7 @@ def copy_json_file(file_name):
     return data
 
 
-# Copies the hand-written JSON files, runs all the "make_" functions above and saves each result as a JSON file in frontend/src/data/.
+# Copies the hand-written JSON files, runs all the "make_" functions above and saves each result as a JSON file in frontend-only-demo/src/data/.
 def main():
     os.makedirs(OUTPUT_FOLDER, exist_ok=True)
 
